@@ -36,7 +36,11 @@ const read = (path: string) => JSON.parse(readFileSync(dataDir + path, "utf8"));
 
 const generic: Record<string, RawGeneric> = read("dtc_generic.json").codes;
 const genericRo: Record<string, RawText> = read("dtc_generic_ro.json").codes;
-const hyundai: Record<string, { f?: string[]; en: RawText; ro: RawText }> = read("dtc/brands/hyundai-kia.json").codes;
+// The brand pack holds the English text; its Romanian is in the _ro file next to it.
+const hyundai: Record<Lang, Record<string, RawText>> = {
+  en: read("dtc/brands/hyundai-kia.json").codes,
+  ro: read("dtc/brands/hyundai-kia_ro.json").codes,
+};
 
 // The demo car (src/core/transport/SimulatedTransport.cpp): P0420 stored and
 // permanent, P0133 stored, P0171 pending, and C1203 in the ABS module.
@@ -61,9 +65,8 @@ function shown(lang: Lang): ShownCode[] {
         source: "obdex",
       };
     }
-    const b = hyundai[code];
-    if (!b) throw new Error(`${code} isn't in the app's databases`);
-    const text = b[lang] ?? b.en;
+    const text = hyundai[lang][code] ?? hyundai.en[code];
+    if (!text) throw new Error(`${code} isn't in the app's databases`);
     return {
       code, kinds: [...kinds], lamp, module: "abs", title: text.t,
       symptoms: text.s ?? [], causes: text.c ?? [],

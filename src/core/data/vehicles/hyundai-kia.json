@@ -4,7 +4,6 @@
   "makes": ["Hyundai", "Kia", "Genesis"],
   "wmi": ["KMH", "KMF", "KMJ", "TMA", "NLH", "MAL", "5NP", "5NM", "KNA", "KND", "KNE", "U5Y", "U6Y", "5XY", "5XX", "KMT"],
   "notes": "Pre-2016 modules mostly speak KWP2000 on CAN (0x18 / 0x21); newer ones UDS (0x19 / 0x22). Every answer comes on request ID + 8.",
-  "notes_ro": "Modulele de dinainte de 2016 folosesc mai ales KWP2000 pe CAN (0x18 / 0x21); cele noi UDS (0x19 / 0x22). Fiecare răspuns vine pe adresa cererii + 8.",
   "modules": [
     {"id": "hk-engine", "category": "engine", "tx": "7E0", "rx": "7E8", "dtc": "kwp", "verified": true, "source": "OBDb Hyundai-Elantra"},
     {"id": "hk-transmission", "category": "transmission", "tx": "7E1", "rx": "7E9", "dtc": "kwp", "verified": true, "source": "OBDb Hyundai-Elantra"},

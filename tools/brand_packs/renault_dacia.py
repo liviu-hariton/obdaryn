@@ -7,7 +7,9 @@ Source of the Renault/Dacia trouble-code pack.
     python3 tools/check_brand_pack.py src/core/data/dtc/brands/renault-dacia.json
 
 Edit THIS file, not the JSON. Families of codes (wheel-speed sensors, ...) are
-written once and expanded, so English and Romanian stay consistent.
+written once and expanded, so their texts stay consistent.
+Translations live in src/core/data/dtc/brands/renault-dacia_<lang>.json (see
+docs/TRANSLATING.md) and are not edited here.
 
 Scope: 2010-2020 Dacia Logan, Sandero, Duster, Lodgy, Dokker and Renault Clio,
 Megane, Captur, Kangoo (K7M, K9K dCi, H4Bt/H5Ft TCe and K4M engines).
@@ -78,8 +80,8 @@ OFFICIAL = set()
 PACK = {}
 
 
-def add(code, module, confidence, src, en, ro, flags=(), key=None):
-    """en / ro: dict(t=title, d=description, c=[(likelihood, cause)], s=[symptoms])."""
+def add(code, module, confidence, src, en, flags=(), key=None):
+    """en: dict(t=title, d=description, c=[(likelihood, cause)], s=[symptoms])."""
     def text(x):
         out = {"t": x["t"], "d": x["d"]}
         if x.get("c"):
@@ -98,7 +100,7 @@ def add(code, module, confidence, src, en, ro, flags=(), key=None):
     else:
         assert len(refs) >= 2, f"{k}: 'two-sources' needs two references"
     PACK[k] = {"module": module, "confidence": confidence, "src": refs,
-               "f": list(flags), "en": text(en), "ro": text(ro)}
+               "f": list(flags), **text(en)}
 
 
 LAMP = ("warning_lamp",)
@@ -114,13 +116,6 @@ add("P1525", "engine", "two-sources", [DEKRA_LOGAN2_A, DEKRA_CLIO4, DEKRA_DUSTER
          c=[("medium", "Another stored fault that makes the cruise-control data invalid (CAN network, ABS or engine fault)"),
             ("low", "Faulty cruise control / speed limiter switch, or brake or clutch pedal switch")],
          s=["Cruise control and speed limiter not available"]),
-    dict(t="Pilot automat / limitator de viteză: date incoerente pe rețea",
-         d="Calculatorul motorului a primit pe rețeaua CAN date pentru pilotul automat sau limitatorul de viteză care nu "
-           "au sens, așa că dezactivează ambele funcții. Apare des ca urmare a altui defect memorat (rețea, ABS sau motor), "
-           "deci citește toate modulele, repară întâi celelalte defecte și apoi șterge codurile.",
-         c=[("medium", "Alt defect memorat care face invalide datele pilotului automat (rețea CAN, ABS sau motor)"),
-            ("low", "Comutator defect al pilotului automat / limitatorului sau contactor defect la pedala de frână ori de ambreiaj")],
-         s=["Pilotul automat și limitatorul de viteză nu sunt disponibile"]),
     key="P1525@engine")
 
 add("P1560", "engine", "two-sources", [DEKRA_LOGAN2_A, ELEKTRODA_P1560],
@@ -132,15 +127,6 @@ add("P1560", "engine", "two-sources", [DEKRA_LOGAN2_A, ELEKTRODA_P1560],
          c=[("medium", "Broken wire or poor connector between the valve, the fuse/relay box and the engine computer"),
             ("medium", "No +12 V supply at the valve connector"),
             ("low", "Failed oil pump solenoid valve")]),
-    dict(t="Circuitul electrovalvei pompei de ulei",
-         d="La motoarele pe benzină cu pompă de ulei cu presiune variabilă (cum sunt motoarele TCe și SCe), calculatorul "
-           "motorului comandă pompa printr-o electrovalvă. Calculatorul a găsit un defect electric în acest circuit, cel "
-           "mai des un circuit întrerupt. Electrovalva primește +12 V de la cutia de siguranțe și relee, iar calculatorul "
-           "motorului îi comandă masa. Calculatoarele diesel mai vechi, din afara acestui pachet, foloseau P1560 pentru un "
-           "defect de tensiune de alimentare.",
-         c=[("medium", "Fir întrerupt sau conector cu contact slab între electrovalvă, cutia de siguranțe/relee și calculatorul motorului"),
-            ("medium", "Lipsește alimentarea de +12 V la conectorul electrovalvei"),
-            ("low", "Electrovalva pompei de ulei defectă")]),
     key="P1560@engine")
 
 # Without module context (e.g. a manual lookup) the same text applies.
@@ -153,17 +139,13 @@ for _code in ("P1525", "P1560"):
 ABS_EN = ("This meaning comes from Renault's tables for its older Bosch ABS/ESP 8.0 units; newer ABS units (for example "
           "on Logan II and Clio IV) report wheel faults under other codes. While the fault is present, ABS (and ESP, if "
           "fitted) is usually switched off; normal braking still works.")
-ABS_RO = ("Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de "
-          "exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, "
-          "ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.")
 ABS_S_EN = ["ABS (and ESP) warning light", "ABS does not work"]
-ABS_S_RO = ["Martorul ABS (și ESP) aprins", "ABS-ul nu funcționează"]
 
-WHEELS = [  # (sensor circuit code, target code, English, Romanian)
-    ("500F", "5041", "front-right", "față dreapta"),
-    ("501F", "5042", "front-left", "față stânga"),
-    ("502F", "5043", "rear-right", "spate dreapta"),
-    ("503F", "5044", "rear-left", "spate stânga"),
+WHEELS = [  # (sensor circuit code, target code, wheel)
+    ("500F", "5041", "front-right"),
+    ("501F", "5042", "front-left"),
+    ("502F", "5043", "rear-right"),
+    ("503F", "5044", "rear-left"),
 ]
 
 
@@ -173,7 +155,7 @@ def reader(hexcode):
     return "PCBU"[n >> 14] + str((n >> 12) & 3) + hexcode[1:].upper()
 
 
-for circuit, target, wen, wro in WHEELS:
+for circuit, target, wen in WHEELS:
     code = reader(circuit)
     add(code, "abs", "two-sources", [AUTODIAG, autoxuga(circuit)],
         dict(t=f"Wheel-speed sensor {wen}: circuit fault",
@@ -181,11 +163,6 @@ for circuit, target, wen, wro in WHEELS:
              c=[("medium", "Damaged sensor wire or connector (chafing, corrosion)"), ("medium", "Failed sensor"),
                 ("low", "ABS unit fault")],
              s=ABS_S_EN),
-        dict(t=f"Senzor de turație roată {wro}: defect de circuit",
-             d=f"Unitatea ABS vede un defect electric în circuitul senzorului de turație al roții {wro}. " + ABS_RO,
-             c=[("medium", "Fir sau conector al senzorului deteriorat (frecare, coroziune)"), ("medium", "Senzor defect"),
-                ("low", "Defect al unității ABS")],
-             s=ABS_S_RO),
         LAMP, key=code + "@abs")
     code = reader(target)
     add(code, "abs", "two-sources", [AUTODIAG, autoxuga(target)],
@@ -195,156 +172,96 @@ for circuit, target, wen, wro in WHEELS:
              c=[("medium", "Damaged, dirty or rusted tone ring"), ("medium", "Loose sensor or too large a gap to the ring"),
                 ("low", "Wheel bearing play")],
              s=ABS_S_EN),
-        dict(t=f"Semnal de turație roată {wro}: defect la ținta senzorului (inel dințat)",
-             d=f"Semnalul de turație al roții {wro} nu este plauzibil. Tabelele Renault leagă acest cod de ținta senzorului, "
-               "inelul dințat sau magnetic pe care îl citește senzorul. " + ABS_RO,
-             c=[("medium", "Inel dințat deteriorat, murdar sau ruginit"), ("medium", "Senzor slăbit sau distanță prea mare față de inel"),
-                ("low", "Joc la rulmentul roții")],
-             s=ABS_S_RO),
         LAMP, key=code + "@abs")
 
 ABS_OTHER = [
     ("5046",
      "Wheel speeds inconsistent",
      "The speeds measured at the four wheels do not agree with each other.",
-     [("medium", "Mixed tyre sizes, or one tyre very worn or under-inflated"), ("medium", "Wheel-speed sensor or tone ring problem")],
-     "Turațiile roților sunt incoerente",
-     "Turațiile măsurate la cele patru roți nu se potrivesc între ele.",
-     [("medium", "Anvelope de dimensiuni diferite sau o anvelopă foarte uzată ori dezumflată"), ("medium", "Problemă la un senzor de turație sau la un inel dințat")]),
+     [("medium", "Mixed tyre sizes, or one tyre very worn or under-inflated"), ("medium", "Wheel-speed sensor or tone ring problem")]),
     ("50C3",
      "ABS/ESP computer fault or configuration missing",
      "The ABS/ESP computer reports an internal fault, or that its configuration (such as the tyre-size index or other "
      "vehicle parameters) has not been programmed. A workshop with Renault-compatible software can check and program it.",
-     [("medium", "Configuration not programmed after the ABS unit was replaced"), ("low", "ABS/ESP computer internal fault")],
-     "Defect al calculatorului ABS/ESP sau configurare lipsă",
-     "Calculatorul ABS/ESP raportează un defect intern sau faptul că nu i s-a programat configurarea (de exemplu indicele "
-     "de dimensiune a anvelopelor sau alți parametri ai mașinii). Un service cu soft compatibil Renault îl poate verifica "
-     "și programa.",
-     [("medium", "Configurarea nu a fost programată după înlocuirea unității ABS"), ("low", "Defect intern al calculatorului ABS/ESP")]),
+     [("medium", "Configuration not programmed after the ABS unit was replaced"), ("low", "ABS/ESP computer internal fault")]),
     ("50C6",
      "Brake light switch circuit",
      "The ABS/ESP unit sees a fault in the brake light switch signal.",
-     [("medium", "Badly adjusted or failed brake light switch"), ("low", "Wiring or connector at the brake pedal")],
-     "Circuitul contactorului lămpilor de frână",
-     "Unitatea ABS/ESP vede un defect la semnalul contactorului lămpilor de frână.",
-     [("medium", "Contactorul lămpilor de frână dereglat sau defect"), ("low", "Cablaj sau conector la pedala de frână")]),
+     [("medium", "Badly adjusted or failed brake light switch"), ("low", "Wiring or connector at the brake pedal")]),
     ("50CC",
      "ABS/ESP supply voltage fault",
      "The supply voltage of the ABS/ESP unit is out of range.",
-     [("medium", "Weak battery or charging-system fault"), ("low", "Corroded ground or supply connection, or a blown fuse")],
-     "Defect la tensiunea de alimentare ABS/ESP",
-     "Tensiunea de alimentare a unității ABS/ESP este în afara limitelor.",
-     [("medium", "Baterie slabă sau defect la sistemul de încărcare"), ("low", "Masă sau alimentare oxidată, ori o siguranță arsă")]),
+     [("medium", "Weak battery or charging-system fault"), ("low", "Corroded ground or supply connection, or a blown fuse")]),
     ("50E6",
      "ABS/ESP network (CAN) fault",
      "The ABS/ESP unit reports a fault on the CAN network it uses to talk to the other computers.",
-     [("medium", "CAN wiring or connector fault"), ("low", "Another computer on the network disturbing it")],
-     "Defect de rețea (CAN) la ABS/ESP",
-     "Unitatea ABS/ESP raportează un defect pe rețeaua CAN prin care comunică cu celelalte calculatoare.",
-     [("medium", "Defect de cablaj sau de conector pe rețeaua CAN"), ("low", "Alt calculator din rețea care o perturbă")]),
+     [("medium", "CAN wiring or connector fault"), ("low", "Another computer on the network disturbing it")]),
     ("50F4",
      "ESP yaw-rate / lateral-acceleration sensor fault",
      "The combined sensor that measures how fast the car turns and how hard it is pushed sideways gives an implausible "
      "signal or has a circuit fault. Stability control needs it, so ESP is switched off.",
-     [("medium", "Sensor wiring or connector"), ("medium", "Failed combined sensor"), ("low", "Sensor loose on its mounting")],
-     "Defect la senzorul de rotire / accelerație laterală ESP",
-     "Senzorul combinat care măsoară cât de repede se rotește mașina și cât de tare este împinsă lateral dă un semnal "
-     "neplauzibil sau are un defect de circuit. Controlul stabilității are nevoie de el, așa că ESP-ul se dezactivează.",
-     [("medium", "Cablajul sau conectorul senzorului"), ("medium", "Senzor combinat defect"), ("low", "Senzor slăbit pe suport")]),
+     [("medium", "Sensor wiring or connector"), ("medium", "Failed combined sensor"), ("low", "Sensor loose on its mounting")]),
     ("5180",
      "No engine-computer data on the network",
      "The ABS/ESP unit is not receiving the messages the engine computer sends over the CAN network. Check the engine "
      "computer for its own faults first.",
      [("medium", "CAN wiring fault between the ABS unit and the engine computer"), ("medium", "Engine computer fault or unpowered"),
-      ("low", "Battery voltage dropped during starting")],
-     "Lipsesc datele calculatorului de motor din rețea",
-     "Unitatea ABS/ESP nu primește mesajele pe care calculatorul motorului le trimite pe rețeaua CAN. Verifică întâi "
-     "defectele memorate în calculatorul motorului.",
-     [("medium", "Defect de cablaj CAN între unitatea ABS și calculatorul motorului"), ("medium", "Calculatorul motorului defect sau nealimentat"),
-      ("low", "Tensiunea bateriei a scăzut la pornire")]),
+      ("low", "Battery voltage dropped during starting")]),
 ]
-for hexcode, t_en, d_en, c_en, t_ro, d_ro, c_ro in ABS_OTHER:
+for hexcode, t_en, d_en, c_en in ABS_OTHER:
     code = reader(hexcode)
     add(code, "abs", "two-sources", [AUTODIAG, autoxuga(hexcode)],
-        dict(t=t_en, d=d_en + " " + ABS_EN, c=c_en, s=ABS_S_EN),
-        dict(t=t_ro, d=d_ro + " " + ABS_RO, c=c_ro, s=ABS_S_RO), LAMP, key=code + "@abs")
+        dict(t=t_en, d=d_en + " " + ABS_EN, c=c_en, s=ABS_S_EN), LAMP, key=code + "@abs")
 
 # ============================================================================
 # Airbag (SRS)
 # ============================================================================
 SRS_EN = ("While an airbag fault is stored, the affected airbag or pretensioner may not deploy in a crash. "
           "Have it repaired before relying on it. Never probe airbag connectors with a meter: that can fire the airbag.")
-SRS_RO = ("Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. "
-          "Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.")
 SRS_LAMP_EN = ["Airbag warning light"]
-SRS_LAMP_RO = ["Martorul airbag aprins"]
 
 
-def srs(code, src, title_en, title_ro, d_en, d_ro, causes_en, causes_ro):
+def srs(code, src, title_en, d_en, causes_en):
     add(code, "airbag", "two-sources", list(src),
-        dict(t=title_en, d=d_en + " " + SRS_EN, c=causes_en, s=SRS_LAMP_EN),
-        dict(t=title_ro, d=d_ro + " " + SRS_RO, c=causes_ro, s=SRS_LAMP_RO), LAMP, key=code + "@airbag")
+        dict(t=title_en, d=d_en + " " + SRS_EN, c=causes_en, s=SRS_LAMP_EN), LAMP, key=code + "@airbag")
 
 
 srs("B1040", [AUTODIAG, autoxuga("9040"), CLIOSPORT_9040],
-    "Airbag warning light circuit fault", "Defect la circuitul martorului airbag",
+    "Airbag warning light circuit fault",
     "The airbag computer found a fault in the circuit of the airbag warning light, so the light may not warn you about "
     "other airbag faults. Seen on airbag units such as the first-generation Duster; on Logan II and Clio IV a warning-light "
     "fault is reported as B00D2 instead.",
-    "Calculatorul airbag a găsit un defect la circuitul martorului airbag, așa că martorul s-ar putea să nu te avertizeze "
-    "despre alte defecte de airbag. Apare la unități airbag precum cea a primei generații Duster; pe Logan II și Clio IV "
-    "un defect al martorului este raportat în schimb ca B00D2.",
     [("medium", "Warning light or its wiring in the instrument cluster faulty, or the light removed"),
-     ("low", "Instrument cluster or airbag computer fault")],
-    [("medium", "Martorul sau cablajul lui din bordul de instrumente defect, ori martorul scos"),
-     ("low", "Defect al bordului de instrumente sau al calculatorului airbag")])
+     ("low", "Instrument cluster or airbag computer fault")])
 srs("B107E", [AUTODIAG, autoxuga("907E"), THINKCAR_LOGAN2, CRASHDATA_907F],
-    "Airbag computer locked", "Calculatorul airbag blocat",
+    "Airbag computer locked",
     "The airbag computer reports that it is locked. Renault workshops lock it with the diagnostic tool before working on "
     "the airbag system, and it has to be unlocked with a Renault-compatible tool afterwards.",
-    "Calculatorul airbag raportează că este blocat. Service-urile Renault îl blochează cu aparatul de diagnoză înainte de "
-    "a lucra la sistemul airbag, iar după lucrare trebuie deblocat cu un aparat compatibil Renault.",
     [("medium", "Computer left locked after work on the airbags, steering wheel or seats"),
-     ("low", "Airbag computer internal fault")],
-    [("medium", "Calculatorul a rămas blocat după o lucrare la airbaguri, volan sau scaune"),
-     ("low", "Defect intern al calculatorului airbag")])
+     ("low", "Airbag computer internal fault")])
 srs("B107F", [AUTODIAG, autoxuga("907F"), CRASHDATA_907F],
-    "Crash recorded: airbag computer must be replaced", "Impact înregistrat: calculatorul airbag trebuie înlocuit",
+    "Crash recorded: airbag computer must be replaced",
     "The airbag computer has recorded a crash. Renault's rule is that the computer is replaced after an impact; until then "
     "the airbag system cannot be trusted. Have the whole system checked by a workshop.",
-    "Calculatorul airbag a înregistrat un impact. Regula Renault este ca după un impact calculatorul să fie înlocuit; "
-    "până atunci nu te poți baza pe sistemul airbag. Cere unui service să verifice tot sistemul.",
-    [("medium", "A crash in which airbags or pretensioners fired"), ("low", "Airbag computer internal fault")],
-    [("medium", "Un impact în care s-au declanșat airbaguri sau pretensionatoare"), ("low", "Defect intern al calculatorului airbag")])
+    [("medium", "A crash in which airbags or pretensioners fired"), ("low", "Airbag computer internal fault")])
 
 # ============================================================================
 # Electric power steering
 # ============================================================================
 EPS_EN = ("Steering assistance may be reduced or lost; the car can still be steered, but the wheel is much heavier. "
           "Battery or charging problems can set power-steering faults, so check them first.")
-EPS_RO = ("Asistența direcției poate fi redusă sau pierdută; mașina poate fi condusă în continuare, dar volanul devine mult mai greu. "
-          "Problemele de baterie sau de încărcare pot genera defecte la servodirecție, așa că verifică-le întâi.")
 EPS_S_EN = ["Power steering warning light", "Heavy steering"]
-EPS_S_RO = ["Martorul servodirecției aprins", "Volan greu"]
 
 add("C1607", "steering", "two-sources", [AUTODIAG, DEKRA_LOGAN2_A],
     dict(t="Power steering computer memory fault",
          d="The electric power steering computer reports an internal memory or electronic fault. " + EPS_EN,
          c=[("medium", "Power steering computer internal fault"), ("low", "Supply voltage dropped while the computer was working")],
-         s=EPS_S_EN),
-    dict(t="Defect de memorie al calculatorului servodirecției",
-         d="Calculatorul servodirecției electrice raportează un defect intern de memorie sau electronic. " + EPS_RO,
-         c=[("medium", "Defect intern al calculatorului servodirecției"), ("low", "Tensiunea de alimentare a scăzut în timp ce calculatorul funcționa")],
-         s=EPS_S_RO), LAMP, key="C1607@steering")
+         s=EPS_S_EN), LAMP, key="C1607@steering")
 add("C1608", "steering", "two-sources", [AUTODIAG, DEKRA_LOGAN2_B, DEKRA_LOGAN2_C],
     dict(t="Power steering computer fault",
          d="The electric power steering computer reports an internal electronic failure. " + EPS_EN,
          c=[("medium", "Power steering computer internal fault"), ("low", "Poor supply or ground connection at the computer")],
-         s=EPS_S_EN),
-    dict(t="Defect al calculatorului servodirecției",
-         d="Calculatorul servodirecției electrice raportează o defecțiune electronică internă. " + EPS_RO,
-         c=[("medium", "Defect intern al calculatorului servodirecției"), ("low", "Alimentare sau masă cu contact slab la calculator")],
-         s=EPS_S_RO), LAMP, key="C1608@steering")
+         s=EPS_S_EN), LAMP, key="C1608@steering")
 
 # ============================================================================
 # Instrument cluster
@@ -357,24 +274,12 @@ add("B1411", "cluster", "two-sources", [DEKRA_LOGAN2_A, DEKRA_LOGAN2_C, THINKCAR
          c=[("medium", "Damaged wire or connector at the oil-pressure sensor"), ("medium", "Failed oil-pressure sensor"),
             ("low", "Instrument cluster fault")],
          s=["Oil warning light stays on, or never comes on"]),
-    dict(t="Defect la circuitul senzorului de presiune a uleiului",
-         d="Bordul de instrumente, care afișează avertizarea de presiune a uleiului, a găsit un defect la circuitul "
-           "senzorului de presiune a uleiului (la mașinile verificate, un scurtcircuit la masă). Nu te poți baza pe martorul "
-           "de ulei până nu se repară: verifică nivelul uleiului și oprește motorul dacă martorul de ulei se aprinde în mers.",
-         c=[("medium", "Fir sau conector deteriorat la senzorul de presiune a uleiului"), ("medium", "Senzor de presiune a uleiului defect"),
-            ("low", "Defect al bordului de instrumente")],
-         s=["Martorul de ulei rămâne aprins sau nu se aprinde deloc"]),
     LAMP, key="B1411@cluster")
 add("B1408", "cluster", "two-sources", [DEKRA_CLIO4, DEKRA_CAPTUR, THINKCAR_SANDERO3],
     dict(t="Seat-belt warning light circuit fault",
          d="The instrument cluster found a fault on the circuit of the seat-belt reminder light, so the reminder may not work.",
          c=[("medium", "Wiring or connector fault"), ("low", "Instrument cluster fault")],
          s=["Seat-belt reminder light does not work correctly"]),
-    dict(t="Defect la circuitul martorului de centură",
-         d="Bordul de instrumente a găsit un defect la circuitul martorului de centură de siguranță, așa că avertizarea s-ar "
-           "putea să nu funcționeze.",
-         c=[("medium", "Defect de cablaj sau de conector"), ("low", "Defect al bordului de instrumente")],
-         s=["Martorul de centură nu funcționează corect"]),
     key="B1408@cluster")
 
 
@@ -382,7 +287,6 @@ def main():
     pack = {
         "brand": "renault-dacia",
         "label": "Obdaryn's Renault/Dacia pack",
-        "label_ro": "pachetul Obdaryn pentru Renault/Dacia",
         "brandName": "Renault/Dacia",
         "source": {
             "license": "GPL-3.0-or-later (text written for Obdaryn)",

@@ -1,0 +1,3 @@
+{
+  "notes": "Adrese UDS pentru mașinile din generația MQB (aprox. 2013+). Răspunsurile nu respectă regula +8, așa că adaptorului i se spune unde să trimită controlul de flux ISO-TP. Mașinile mai vechi, cu protocolul VW TP 2.0, nu sunt încă suportate."
+}

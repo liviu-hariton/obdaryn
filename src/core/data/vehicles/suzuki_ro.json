@@ -1,0 +1,3 @@
+{
+  "notes": "Deocamdată doar adresele OBD-II standard. Motorul (7E0) și cutia de viteze (7E1) răspund pe mașinile Suzuki înregistrate (OBDb: Swift, Jimny, Splash, Vitara), iar Swift 2019 răspunde și pe 7E4. ABS-ul, airbagul, caroseria și celelalte module Suzuki nu au încă adrese publice, așa că lipsesc până se înregistrează o mașină Suzuki reală. Swift și Jimny până pe la 2010 folosesc linia K în loc de CAN. Across și Swace, construite de Toyota, folosesc electronica Toyota."
+}

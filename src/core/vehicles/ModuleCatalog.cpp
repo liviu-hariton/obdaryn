@@ -5,6 +5,7 @@
 #include <QCoreApplication>
 #include <QDir>
 #include <QFile>
+#include <QHash>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
@@ -57,10 +58,6 @@ VehicleProfile ModuleCatalog::parse(const QByteArray &json)
     p.id = o.value(QStringLiteral("id")).toString();
     p.label = o.value(QStringLiteral("label")).toString();
     p.notes = o.value(QStringLiteral("notes")).toString();
-    for (auto it = o.begin(); it != o.end(); ++it) {
-        if (it.key().startsWith(QLatin1String("notes_")))
-            p.localizedNotes.insert(it.key().mid(6), it.value().toString());
-    }
     for (const QJsonValue &v : o.value(QStringLiteral("makes")).toArray())
         p.makes << v.toString();
     for (const QJsonValue &v : o.value(QStringLiteral("wmi")).toArray())
@@ -91,14 +88,26 @@ const QList<VehicleProfile> &ModuleCatalog::profiles()
     static const QList<VehicleProfile> all = [] {
         QList<VehicleProfile> list;
         const QDir dir(QStringLiteral(":/obdaryn/data/vehicles"));
+        // <id>.json is a profile; <id>_<language>.json holds its notes in that
+        // language. Profile ids never contain "_", so the first one separates
+        // the language ("pt_BR" keeps its own).
+        QHash<QString, QHash<QString, QString>> notes; // id → language → notes
         for (const QString &name : dir.entryList({QStringLiteral("*.json")}, QDir::Files, QDir::Name)) {
             QFile f(dir.filePath(name));
             if (!f.open(QIODevice::ReadOnly))
                 continue;
+            const QString stem = name.chopped(5); // drop ".json"
+            if (const qsizetype sep = stem.indexOf(QLatin1Char('_')); sep >= 0) {
+                const QJsonObject o = QJsonDocument::fromJson(f.readAll()).object();
+                notes[stem.left(sep)].insert(stem.mid(sep + 1), o.value(QStringLiteral("notes")).toString());
+                continue;
+            }
             VehicleProfile p = parse(f.readAll());
             if (!p.id.isEmpty())
                 list << p;
         }
+        for (VehicleProfile &p : list)
+            p.localizedNotes = notes.value(p.id);
         // Generic last: it's the fallback, not a brand.
         std::stable_sort(list.begin(), list.end(), [](const VehicleProfile &a, const VehicleProfile &b) {
             const bool ga = a.id == QLatin1String("generic"), gb = b.id == QLatin1String("generic");

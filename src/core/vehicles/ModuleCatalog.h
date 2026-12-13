@@ -48,7 +48,7 @@ struct VehicleProfile {
     QString id;          ///< "hyundai-kia", "generic", ...
     QString label;       ///< "Hyundai / Kia / Genesis"
     QString notes;       ///< caveats shown in the UI (English)
-    QHash<QString, QString> localizedNotes; ///< "ro" → notes in that language ("notes_ro" in JSON)
+    QHash<QString, QString> localizedNotes; ///< "ro" → notes in that language (from <id>_ro.json)
     /// Notes in the given language, falling back to English.
     QString notesFor(const QString &language) const { return localizedNotes.value(language, notes); }
     QStringList makes;   ///< manufacturer names as decoded from the VIN
@@ -62,6 +62,8 @@ struct VehicleProfile {
  * Profiles are plain JSON so contributors can add a brand without touching
  * C++. Addresses marked "verified": false come from community lists and are
  * shown as such in the UI until someone confirms them on a real car.
+ * The notes are in English; <id>_<language>.json next to a profile holds
+ * them in another language ({"notes": "..."}).
  */
 class ModuleCatalog
 {

@@ -6,8 +6,12 @@
 
 #include "i18n/Languages.h"
 #include "obd/DtcDatabase.h"
+#include "vehicles/ModuleCatalog.h"
 
+#include <QDir>
 #include <QFile>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QTemporaryDir>
 #include <QTest>
 
@@ -22,6 +26,9 @@ private slots:
     void resolve();
     void systemPreferences();
     void codeExplanationLayers();
+    void brandTranslationFiles();
+    void everyShippedTranslationIsUsed();
+    void vehicleNotesFiles();
 };
 
 void TestLanguages::foundFromTranslationFiles()
@@ -90,6 +97,103 @@ void TestLanguages::codeExplanationLayers()
     QCOMPARE(xx.title, QStringLiteral("xx title"));
     QCOMPARE(xx.language, QStringLiteral("en")); // only the title: the explanation stays English
     QVERIFY(db.lookup(QStringLiteral("P0420"), {}, QStringLiteral("en")).title != QStringLiteral("xx title"));
+}
+
+void TestLanguages::brandTranslationFiles()
+{
+    DtcDatabase &db = DtcDatabase::instance();
+    // A pack and its translation are separate files: <brand>.json and <brand>_<code>.json.
+    QTemporaryDir dir;
+    QVERIFY(dir.isValid());
+    auto write = [&dir](const char *name, const char *json) {
+        QFile f(dir.filePath(QString::fromLatin1(name)));
+        if (!f.open(QIODevice::WriteOnly))
+            return QString();
+        f.write(json);
+        return f.fileName();
+    };
+    const QString pack = write("testbrand.json", R"({"brand":"testbrand","label":"Test pack","brandName":"Test","codes":{
+        "P1000":{"module":"engine","confidence":"official","src":[{"u":"https://example.org","o":true}],"f":[],
+                 "t":"English title","d":"English text","c":[["high","Cause"]],"s":["Symptom"]},
+        "C1604@steering":{"module":"steering","confidence":"official","src":[{"u":"https://example.org","o":true}],"f":[],
+                 "t":"Steering title","d":"Steering text","c":[["high","Cause"],["low","Other"]]}}})");
+    const QString xx = write("testbrand_xx.json", R"({"label":"xx pack","codes":{
+        "P1000":{"t":"xx title","d":"xx text","c":[["high","xx cause"]],"s":["xx symptom"],"from":"00000000"},
+        "c1604@steering":{"t":"xx steering","d":"xx text","c":[["high","only one of two causes"]]}}})");
+    QVERIFY(db.loadBrandFile(pack));
+    QVERIFY(db.loadBrandTranslation(QStringLiteral("testbrand"), QStringLiteral("xx"), xx));
+    QCOMPARE(db.brandLanguages(QStringLiteral("testbrand")), QStringList({QStringLiteral("en"), QStringLiteral("xx")}));
+
+    const DtcInfo en = db.lookup(QStringLiteral("P1000"), QStringLiteral("testbrand"), QStringLiteral("en"));
+    QCOMPARE(en.title, QStringLiteral("English title"));
+    QCOMPARE(en.language, QStringLiteral("en"));
+    QCOMPARE(en.sourceLabel, QStringLiteral("Test pack"));
+
+    const DtcInfo t = db.lookup(QStringLiteral("P1000"), QStringLiteral("testbrand"), QStringLiteral("xx"));
+    QCOMPARE(t.title, QStringLiteral("xx title"));
+    QCOMPARE(t.symptoms, QStringList{QStringLiteral("xx symptom")});
+    QCOMPARE(t.language, QStringLiteral("xx"));
+    QCOMPARE(t.sourceLabel, QStringLiteral("xx pack"));
+    QCOMPARE(t.module, QStringLiteral("engine")); // facts still come from the pack
+
+    // A translation that misses a cause is not used: the whole entry stays English.
+    const DtcInfo half = db.lookup(QStringLiteral("C1604"), QStringLiteral("testbrand"), QStringLiteral("xx"),
+                                   QStringLiteral("steering"));
+    QCOMPARE(half.title, QStringLiteral("Steering title"));
+    QCOMPARE(half.language, QStringLiteral("en"));
+    QCOMPARE(half.causes.size(), 2);
+
+    // A language with no file for this brand falls back to English.
+    QCOMPARE(db.lookup(QStringLiteral("P1000"), QStringLiteral("testbrand"), QStringLiteral("yy")).language,
+             QStringLiteral("en"));
+
+    // The shipped Romanian files are found next to their packs.
+    const DtcInfo ro = db.lookup(QStringLiteral("P1510"), QStringLiteral("suzuki"), QStringLiteral("ro"));
+    QCOMPARE(ro.language, QStringLiteral("ro"));
+    QCOMPARE(ro.sourceLabel, QStringLiteral("pachetul Obdaryn pentru Suzuki"));
+}
+
+void TestLanguages::everyShippedTranslationIsUsed()
+{
+    // Every entry of every shipped <brand>_<code>.json reaches the user in that
+    // language: a key that matches no English entry, or an entry the app
+    // considers incomplete, fails here.
+    DtcDatabase &db = DtcDatabase::instance();
+    const QDir brands(QStringLiteral(":/obdaryn/data/dtc/brands"));
+    int checked = 0;
+    for (const QString &name : brands.entryList({QStringLiteral("*_*.json")}, QDir::Files)) {
+        const QString stem = name.chopped(5);
+        const QString brand = stem.section(QLatin1Char('_'), 0, 0);
+        const QString language = stem.section(QLatin1Char('_'), 1);
+        QFile f(brands.filePath(name));
+        QVERIFY(f.open(QIODevice::ReadOnly));
+        const QJsonObject codes = QJsonDocument::fromJson(f.readAll()).object().value(QStringLiteral("codes")).toObject();
+        QVERIFY2(!codes.isEmpty(), qPrintable(name));
+        for (auto it = codes.begin(); it != codes.end(); ++it) {
+            const QString code = it.key().section(QLatin1Char('@'), 0, 0);
+            QString module = it.key().section(QLatin1Char('@'), 1);
+            if (module.isEmpty()) // keyed by code only: ask for the module the English entry names
+                module = db.lookup(code, brand, QStringLiteral("en")).module;
+            const DtcInfo info = db.lookup(code, brand, language, module);
+            const QString where = name + QLatin1Char(' ') + it.key();
+            QVERIFY2(info.language == language, qPrintable(where));
+            QVERIFY2(info.title == it.value().toObject().value(QStringLiteral("t")).toString(), qPrintable(where));
+            ++checked;
+        }
+    }
+    QVERIFY(checked >= 484); // the Romanian files alone
+}
+
+void TestLanguages::vehicleNotesFiles()
+{
+    // <id>_<code>.json next to a profile holds its notes in that language, and is not a profile itself.
+    for (const VehicleProfile &p : ModuleCatalog::profiles()) {
+        QVERIFY2(!p.id.contains(QLatin1Char('_')), qPrintable(p.id));
+        QVERIFY2(!p.notes.isEmpty(), qPrintable(p.id));
+        QVERIFY2(!p.notesFor(QStringLiteral("ro")).isEmpty() && p.notesFor(QStringLiteral("ro")) != p.notes,
+                 qPrintable(p.id));
+        QCOMPARE(p.notesFor(QStringLiteral("yy")), p.notes);
+    }
 }
 
 QTEST_GUILESS_MAIN(TestLanguages)

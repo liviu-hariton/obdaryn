@@ -1,0 +1,341 @@
+{
+  "label": "pachetul Obdaryn pentru Renault/Dacia",
+  "codes": {
+    "B1040@airbag": {
+      "t": "Defect la circuitul martorului airbag",
+      "d": "Calculatorul airbag a găsit un defect la circuitul martorului airbag, așa că martorul s-ar putea să nu te avertizeze despre alte defecte de airbag. Apare la unități airbag precum cea a primei generații Duster; pe Logan II și Clio IV un defect al martorului este raportat în schimb ca B00D2. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Martorul sau cablajul lui din bordul de instrumente defect, ori martorul scos"],
+        ["low", "Defect al bordului de instrumente sau al calculatorului airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "6a6461c1"
+    },
+    "B107E@airbag": {
+      "t": "Calculatorul airbag blocat",
+      "d": "Calculatorul airbag raportează că este blocat. Service-urile Renault îl blochează cu aparatul de diagnoză înainte de a lucra la sistemul airbag, iar după lucrare trebuie deblocat cu un aparat compatibil Renault. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Calculatorul a rămas blocat după o lucrare la airbaguri, volan sau scaune"],
+        ["low", "Defect intern al calculatorului airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "0e1568dc"
+    },
+    "B107F@airbag": {
+      "t": "Impact înregistrat: calculatorul airbag trebuie înlocuit",
+      "d": "Calculatorul airbag a înregistrat un impact. Regula Renault este ca după un impact calculatorul să fie înlocuit; până atunci nu te poți baza pe sistemul airbag. Cere unui service să verifice tot sistemul. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Un impact în care s-au declanșat airbaguri sau pretensionatoare"],
+        ["low", "Defect intern al calculatorului airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "93481b0c"
+    },
+    "B1408@cluster": {
+      "t": "Defect la circuitul martorului de centură",
+      "d": "Bordul de instrumente a găsit un defect la circuitul martorului de centură de siguranță, așa că avertizarea s-ar putea să nu funcționeze.",
+      "c": [
+        ["medium", "Defect de cablaj sau de conector"],
+        ["low", "Defect al bordului de instrumente"]
+      ],
+      "s": [
+        "Martorul de centură nu funcționează corect"
+      ],
+      "from": "2801a32e"
+    },
+    "B1411@cluster": {
+      "t": "Defect la circuitul senzorului de presiune a uleiului",
+      "d": "Bordul de instrumente, care afișează avertizarea de presiune a uleiului, a găsit un defect la circuitul senzorului de presiune a uleiului (la mașinile verificate, un scurtcircuit la masă). Nu te poți baza pe martorul de ulei până nu se repară: verifică nivelul uleiului și oprește motorul dacă martorul de ulei se aprinde în mers.",
+      "c": [
+        ["medium", "Fir sau conector deteriorat la senzorul de presiune a uleiului"],
+        ["medium", "Senzor de presiune a uleiului defect"],
+        ["low", "Defect al bordului de instrumente"]
+      ],
+      "s": [
+        "Martorul de ulei rămâne aprins sau nu se aprinde deloc"
+      ],
+      "from": "26c54a16"
+    },
+    "C100F@abs": {
+      "t": "Senzor de turație roată față dreapta: defect de circuit",
+      "d": "Unitatea ABS vede un defect electric în circuitul senzorului de turație al roții față dreapta. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Fir sau conector al senzorului deteriorat (frecare, coroziune)"],
+        ["medium", "Senzor defect"],
+        ["low", "Defect al unității ABS"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "c0282425"
+    },
+    "C101F@abs": {
+      "t": "Senzor de turație roată față stânga: defect de circuit",
+      "d": "Unitatea ABS vede un defect electric în circuitul senzorului de turație al roții față stânga. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Fir sau conector al senzorului deteriorat (frecare, coroziune)"],
+        ["medium", "Senzor defect"],
+        ["low", "Defect al unității ABS"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "41174824"
+    },
+    "C102F@abs": {
+      "t": "Senzor de turație roată spate dreapta: defect de circuit",
+      "d": "Unitatea ABS vede un defect electric în circuitul senzorului de turație al roții spate dreapta. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Fir sau conector al senzorului deteriorat (frecare, coroziune)"],
+        ["medium", "Senzor defect"],
+        ["low", "Defect al unității ABS"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "84507bf0"
+    },
+    "C103F@abs": {
+      "t": "Senzor de turație roată spate stânga: defect de circuit",
+      "d": "Unitatea ABS vede un defect electric în circuitul senzorului de turație al roții spate stânga. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Fir sau conector al senzorului deteriorat (frecare, coroziune)"],
+        ["medium", "Senzor defect"],
+        ["low", "Defect al unității ABS"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "7ae441ed"
+    },
+    "C1041@abs": {
+      "t": "Semnal de turație roată față dreapta: defect la ținta senzorului (inel dințat)",
+      "d": "Semnalul de turație al roții față dreapta nu este plauzibil. Tabelele Renault leagă acest cod de ținta senzorului, inelul dințat sau magnetic pe care îl citește senzorul. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Inel dințat deteriorat, murdar sau ruginit"],
+        ["medium", "Senzor slăbit sau distanță prea mare față de inel"],
+        ["low", "Joc la rulmentul roții"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "a506bc2c"
+    },
+    "C1042@abs": {
+      "t": "Semnal de turație roată față stânga: defect la ținta senzorului (inel dințat)",
+      "d": "Semnalul de turație al roții față stânga nu este plauzibil. Tabelele Renault leagă acest cod de ținta senzorului, inelul dințat sau magnetic pe care îl citește senzorul. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Inel dințat deteriorat, murdar sau ruginit"],
+        ["medium", "Senzor slăbit sau distanță prea mare față de inel"],
+        ["low", "Joc la rulmentul roții"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "799dd5bc"
+    },
+    "C1043@abs": {
+      "t": "Semnal de turație roată spate dreapta: defect la ținta senzorului (inel dințat)",
+      "d": "Semnalul de turație al roții spate dreapta nu este plauzibil. Tabelele Renault leagă acest cod de ținta senzorului, inelul dințat sau magnetic pe care îl citește senzorul. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Inel dințat deteriorat, murdar sau ruginit"],
+        ["medium", "Senzor slăbit sau distanță prea mare față de inel"],
+        ["low", "Joc la rulmentul roții"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "97111cc3"
+    },
+    "C1044@abs": {
+      "t": "Semnal de turație roată spate stânga: defect la ținta senzorului (inel dințat)",
+      "d": "Semnalul de turație al roții spate stânga nu este plauzibil. Tabelele Renault leagă acest cod de ținta senzorului, inelul dințat sau magnetic pe care îl citește senzorul. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Inel dințat deteriorat, murdar sau ruginit"],
+        ["medium", "Senzor slăbit sau distanță prea mare față de inel"],
+        ["low", "Joc la rulmentul roții"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "2fada7c6"
+    },
+    "C1046@abs": {
+      "t": "Turațiile roților sunt incoerente",
+      "d": "Turațiile măsurate la cele patru roți nu se potrivesc între ele. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Anvelope de dimensiuni diferite sau o anvelopă foarte uzată ori dezumflată"],
+        ["medium", "Problemă la un senzor de turație sau la un inel dințat"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "937c97b4"
+    },
+    "C10C3@abs": {
+      "t": "Defect al calculatorului ABS/ESP sau configurare lipsă",
+      "d": "Calculatorul ABS/ESP raportează un defect intern sau faptul că nu i s-a programat configurarea (de exemplu indicele de dimensiune a anvelopelor sau alți parametri ai mașinii). Un service cu soft compatibil Renault îl poate verifica și programa. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Configurarea nu a fost programată după înlocuirea unității ABS"],
+        ["low", "Defect intern al calculatorului ABS/ESP"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "3610d09c"
+    },
+    "C10C6@abs": {
+      "t": "Circuitul contactorului lămpilor de frână",
+      "d": "Unitatea ABS/ESP vede un defect la semnalul contactorului lămpilor de frână. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Contactorul lămpilor de frână dereglat sau defect"],
+        ["low", "Cablaj sau conector la pedala de frână"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "034e24d6"
+    },
+    "C10CC@abs": {
+      "t": "Defect la tensiunea de alimentare ABS/ESP",
+      "d": "Tensiunea de alimentare a unității ABS/ESP este în afara limitelor. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Baterie slabă sau defect la sistemul de încărcare"],
+        ["low", "Masă sau alimentare oxidată, ori o siguranță arsă"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "54a78c7b"
+    },
+    "C10E6@abs": {
+      "t": "Defect de rețea (CAN) la ABS/ESP",
+      "d": "Unitatea ABS/ESP raportează un defect pe rețeaua CAN prin care comunică cu celelalte calculatoare. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Defect de cablaj sau de conector pe rețeaua CAN"],
+        ["low", "Alt calculator din rețea care o perturbă"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "f4133bad"
+    },
+    "C10F4@abs": {
+      "t": "Defect la senzorul de rotire / accelerație laterală ESP",
+      "d": "Senzorul combinat care măsoară cât de repede se rotește mașina și cât de tare este împinsă lateral dă un semnal neplauzibil sau are un defect de circuit. Controlul stabilității are nevoie de el, așa că ESP-ul se dezactivează. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Cablajul sau conectorul senzorului"],
+        ["medium", "Senzor combinat defect"],
+        ["low", "Senzor slăbit pe suport"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "7b970e84"
+    },
+    "C1180@abs": {
+      "t": "Lipsesc datele calculatorului de motor din rețea",
+      "d": "Unitatea ABS/ESP nu primește mesajele pe care calculatorul motorului le trimite pe rețeaua CAN. Verifică întâi defectele memorate în calculatorul motorului. Acest sens provine din tabelele Renault pentru unitățile mai vechi Bosch ABS/ESP 8.0; unitățile ABS mai noi (de exemplu pe Logan II și Clio IV) raportează defectele roților cu alte coduri. Cât timp defectul este prezent, ABS-ul (și ESP-ul, dacă există) este de obicei dezactivat; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Defect de cablaj CAN între unitatea ABS și calculatorul motorului"],
+        ["medium", "Calculatorul motorului defect sau nealimentat"],
+        ["low", "Tensiunea bateriei a scăzut la pornire"]
+      ],
+      "s": [
+        "Martorul ABS (și ESP) aprins",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "71f69699"
+    },
+    "C1607@steering": {
+      "t": "Defect de memorie al calculatorului servodirecției",
+      "d": "Calculatorul servodirecției electrice raportează un defect intern de memorie sau electronic. Asistența direcției poate fi redusă sau pierdută; mașina poate fi condusă în continuare, dar volanul devine mult mai greu. Problemele de baterie sau de încărcare pot genera defecte la servodirecție, așa că verifică-le întâi.",
+      "c": [
+        ["medium", "Defect intern al calculatorului servodirecției"],
+        ["low", "Tensiunea de alimentare a scăzut în timp ce calculatorul funcționa"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins",
+        "Volan greu"
+      ],
+      "from": "4c597b69"
+    },
+    "C1608@steering": {
+      "t": "Defect al calculatorului servodirecției",
+      "d": "Calculatorul servodirecției electrice raportează o defecțiune electronică internă. Asistența direcției poate fi redusă sau pierdută; mașina poate fi condusă în continuare, dar volanul devine mult mai greu. Problemele de baterie sau de încărcare pot genera defecte la servodirecție, așa că verifică-le întâi.",
+      "c": [
+        ["medium", "Defect intern al calculatorului servodirecției"],
+        ["low", "Alimentare sau masă cu contact slab la calculator"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins",
+        "Volan greu"
+      ],
+      "from": "642ccce1"
+    },
+    "P1525": {
+      "t": "Pilot automat / limitator de viteză: date incoerente pe rețea",
+      "d": "Calculatorul motorului a primit pe rețeaua CAN date pentru pilotul automat sau limitatorul de viteză care nu au sens, așa că dezactivează ambele funcții. Apare des ca urmare a altui defect memorat (rețea, ABS sau motor), deci citește toate modulele, repară întâi celelalte defecte și apoi șterge codurile.",
+      "c": [
+        ["medium", "Alt defect memorat care face invalide datele pilotului automat (rețea CAN, ABS sau motor)"],
+        ["low", "Comutator defect al pilotului automat / limitatorului sau contactor defect la pedala de frână ori de ambreiaj"]
+      ],
+      "s": [
+        "Pilotul automat și limitatorul de viteză nu sunt disponibile"
+      ],
+      "from": "e10bd98a"
+    },
+    "P1525@engine": {
+      "t": "Pilot automat / limitator de viteză: date incoerente pe rețea",
+      "d": "Calculatorul motorului a primit pe rețeaua CAN date pentru pilotul automat sau limitatorul de viteză care nu au sens, așa că dezactivează ambele funcții. Apare des ca urmare a altui defect memorat (rețea, ABS sau motor), deci citește toate modulele, repară întâi celelalte defecte și apoi șterge codurile.",
+      "c": [
+        ["medium", "Alt defect memorat care face invalide datele pilotului automat (rețea CAN, ABS sau motor)"],
+        ["low", "Comutator defect al pilotului automat / limitatorului sau contactor defect la pedala de frână ori de ambreiaj"]
+      ],
+      "s": [
+        "Pilotul automat și limitatorul de viteză nu sunt disponibile"
+      ],
+      "from": "e10bd98a"
+    },
+    "P1560": {
+      "t": "Circuitul electrovalvei pompei de ulei",
+      "d": "La motoarele pe benzină cu pompă de ulei cu presiune variabilă (cum sunt motoarele TCe și SCe), calculatorul motorului comandă pompa printr-o electrovalvă. Calculatorul a găsit un defect electric în acest circuit, cel mai des un circuit întrerupt. Electrovalva primește +12 V de la cutia de siguranțe și relee, iar calculatorul motorului îi comandă masa. Calculatoarele diesel mai vechi, din afara acestui pachet, foloseau P1560 pentru un defect de tensiune de alimentare.",
+      "c": [
+        ["medium", "Fir întrerupt sau conector cu contact slab între electrovalvă, cutia de siguranțe/relee și calculatorul motorului"],
+        ["medium", "Lipsește alimentarea de +12 V la conectorul electrovalvei"],
+        ["low", "Electrovalva pompei de ulei defectă"]
+      ],
+      "from": "8828939f"
+    },
+    "P1560@engine": {
+      "t": "Circuitul electrovalvei pompei de ulei",
+      "d": "La motoarele pe benzină cu pompă de ulei cu presiune variabilă (cum sunt motoarele TCe și SCe), calculatorul motorului comandă pompa printr-o electrovalvă. Calculatorul a găsit un defect electric în acest circuit, cel mai des un circuit întrerupt. Electrovalva primește +12 V de la cutia de siguranțe și relee, iar calculatorul motorului îi comandă masa. Calculatoarele diesel mai vechi, din afara acestui pachet, foloseau P1560 pentru un defect de tensiune de alimentare.",
+      "c": [
+        ["medium", "Fir întrerupt sau conector cu contact slab între electrovalvă, cutia de siguranțe/relee și calculatorul motorului"],
+        ["medium", "Lipsește alimentarea de +12 V la conectorul electrovalvei"],
+        ["low", "Electrovalva pompei de ulei defectă"]
+      ],
+      "from": "8828939f"
+    }
+  }
+}

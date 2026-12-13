@@ -1,0 +1,268 @@
+{
+  "label": "pachetul Obdaryn pentru Suzuki",
+  "codes": {
+    "P1501": {
+      "t": "Senzorul de curent al consumatorilor: semnal prea mic",
+      "d": "Calculatorul motorului măsoară cât curent consumă echipamentele electrice ale mașinii, cu un senzor din cutia de siguranțe principală, și reglează alternatorul după el. Semnalul senzorului e prea mic ca să fie real, așa că calculatorul nu mai adaptează încărcarea la consum.",
+      "c": [
+        ["high", "Întrerupere sau scurtcircuit în cablajul senzorului"],
+        ["medium", "Senzorul de curent al consumatorilor"],
+        ["low", "Calculatorul motorului"]
+      ],
+      "s": [
+        "Încărcarea bateriei nu mai urmează consumul electric"
+      ],
+      "from": "b103643b"
+    },
+    "P1502": {
+      "t": "Senzorul de curent al consumatorilor: semnal prea mare",
+      "d": "Calculatorul motorului măsoară cât curent consumă echipamentele electrice ale mașinii, cu un senzor din cutia de siguranțe principală, și reglează alternatorul după el. Semnalul senzorului e prea mare ca să fie real, așa că calculatorul nu mai adaptează încărcarea la consum.",
+      "c": [
+        ["high", "Întrerupere sau scurtcircuit în cablajul senzorului"],
+        ["medium", "Senzorul de curent al consumatorilor"],
+        ["low", "Calculatorul motorului"]
+      ],
+      "s": [
+        "Încărcarea bateriei nu mai urmează consumul electric"
+      ],
+      "from": "5af83975"
+    },
+    "P1510": {
+      "t": "Defect al alimentării de rezervă a calculatorului motorului",
+      "d": "Calculatorul motorului are o alimentare permanentă de la baterie pentru memorie, unde ține ce a învățat și codurile memorate. Înregistrează acest cod când alimentarea lipsește sau e în afara limitelor cu motorul pornit. Până la reparație, calculatorul uită ce a învățat de fiecare dată când se ia contactul.",
+      "c": [
+        ["high", "Alimentarea de rezervă a calculatorului întreruptă sau cu contact slab (siguranță, cablaj sau conector)"],
+        ["low", "Calculatorul motorului"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Valorile învățate și codurile memorate se pierd la luarea contactului"
+      ],
+      "from": "4a2a1e02"
+    },
+    "P1603": {
+      "t": "Calculatorul cutiei automate are un defect memorat",
+      "d": "La mașinile cu cutie automată, calculatorul motorului folosește câteva valori măsurate de calculatorul cutiei. Codul înseamnă că acesta are un defect memorat, așa că valorile lui nu mai sunt de încredere. Defectul real e în calculatorul cutiei: citește-i mai întâi codurile.",
+      "c": [
+        ["high", "Un defect memorat în calculatorul cutiei automate"]
+      ],
+      "from": "792503a2"
+    },
+    "P1614": {
+      "t": "Imobilizator: transponderul cheii nu răspunde",
+      "d": "Imobilizatorul lasă motorul să pornească doar cu o cheie pe care o cunoaște. Cu contactul pus, citește un cod din cipul transponder al cheii printr-o bobină din jurul contactului. Codul înseamnă că răspunsul cheii nu a putut fi citit.",
+      "c": [
+        ["high", "Transponderul cheii deteriorat sau o cheie care nu e a acestei mașini"],
+        ["medium", "Bobina (antena) imobilizatorului sau modulul ei de control"],
+        ["low", "Calculatorul motorului"]
+      ],
+      "s": [
+        "Motorul poate să nu pornească",
+        "Martorul imobilizatorului clipește"
+      ],
+      "from": "013971ce"
+    },
+    "P1618": {
+      "t": "Rețeaua CAN: nu sosesc date de la calculatorul de pornire fără cheie",
+      "d": "La mașinile cu pornire fără cheie, calculatorul motorului nu primește mesaje de la calculatorul de pornire fără cheie pe rețeaua CAN.",
+      "c": [
+        ["high", "Cablajul sau conectorii CAN"],
+        ["medium", "Alimentarea sau masa calculatorului de pornire fără cheie"],
+        ["low", "Calculatorul de pornire fără cheie"]
+      ],
+      "from": "93660549"
+    },
+    "P1621": {
+      "t": "Imobilizator: modulul lui nu comunică cu calculatorul motorului",
+      "d": "Imobilizatorul lasă motorul să pornească doar cu o cheie pe care o cunoaște. Codul înseamnă că modulul de control al imobilizatorului și calculatorul motorului nu pot schimba date.",
+      "c": [
+        ["high", "Siguranța, alimentarea sau masa modulului imobilizatorului"],
+        ["medium", "Cablajul dintre modulul imobilizatorului și calculatorul motorului"],
+        ["low", "Modulul imobilizatorului sau calculatorul motorului"]
+      ],
+      "s": [
+        "Motorul poate să nu pornească"
+      ],
+      "from": "9f925e81"
+    },
+    "P1622": {
+      "t": "Calculatorul motorului: defect al memoriei imobilizatorului",
+      "d": "Calculatorul motorului nu a putut citi sau scrie memoria în care păstrează datele imobilizatorului. E un defect al calculatorului însuși.",
+      "c": [
+        ["high", "Calculatorul motorului (la înlocuire, cheile trebuie înregistrate din nou)"]
+      ],
+      "s": [
+        "Motorul poate să nu pornească"
+      ],
+      "from": "1a26e4d5"
+    },
+    "P1623": {
+      "t": "Imobilizator: cheia nu e înregistrată pe această mașină",
+      "d": "Imobilizatorul lasă motorul să pornească doar cu o cheie pe care o cunoaște. Transponderul cheii a răspuns, dar codul lui nu e unul înregistrat de mașină.",
+      "c": [
+        ["high", "O cheie care nu e înregistrată pe această mașină"],
+        ["low", "Modulul imobilizatorului sau calculatorul motorului"]
+      ],
+      "s": [
+        "Motorul nu pornește cu acea cheie"
+      ],
+      "from": "dcab3c90"
+    },
+    "P1625": {
+      "t": "Defect al antenei (bobinei) imobilizatorului",
+      "d": "Imobilizatorul lasă motorul să pornească doar cu o cheie pe care o cunoaște. Codul indică bobina din jurul contactului care comunică cu cheia sau modulul care o comandă.",
+      "c": [
+        ["high", "Bobina (antena) imobilizatorului sau modulul ei"],
+        ["low", "Calculatorul motorului"]
+      ],
+      "s": [
+        "Motorul poate să nu pornească"
+      ],
+      "from": "cdddfb98"
+    },
+    "P1636": {
+      "t": "Imobilizator: datele nu au putut fi înregistrate în calculatoarele motorului și caroseriei",
+      "d": "Calculatorul motorului și cel de caroserie își împart datele imobilizatorului. Înregistrarea lor în ambele a eșuat, de obicei pentru că nu pot comunica pe rețeaua CAN.",
+      "c": [
+        ["high", "Defect de comunicație CAN între calculatorul motorului și cel de caroserie"],
+        ["medium", "Calculatorul de caroserie"],
+        ["low", "Calculatorul motorului"]
+      ],
+      "s": [
+        "Motorul poate să nu pornească"
+      ],
+      "from": "e9ecb8eb"
+    },
+    "P1638": {
+      "t": "Datele imobilizatorului nu coincid între calculatorul motorului și cel de caroserie",
+      "d": "Datele imobilizatorului din calculatorul motorului și din cel de caroserie diferă. Se întâmplă când unul dintre ele a fost înlocuit cu o piesă de pe altă mașină sau când nu pot comunica.",
+      "c": [
+        ["high", "Un calculator de motor sau de caroserie de pe altă mașină, montat fără împerechere"],
+        ["medium", "Defect de comunicație între calculatorul motorului și cel de caroserie"]
+      ],
+      "s": [
+        "Motorul poate să nu pornească"
+      ],
+      "from": "257fb693"
+    },
+    "P1674": {
+      "t": "Rețeaua CAN: calculatorul motorului a încetat să transmită (bus off)",
+      "d": "Calculatorul motorului nu și-a putut confirma mesajele pe rețeaua CAN care îl leagă de celelalte calculatoare, așa că s-a oprit din transmis (starea „bus off”). Celelalte calculatoare raportează apoi că au pierdut legătura cu el.",
+      "c": [
+        ["high", "Cablaj CAN întrerupt sau în scurtcircuit, ori un conector slăbit la unul dintre calculatoare"],
+        ["medium", "Alt calculator din rețea care o perturbă"],
+        ["low", "Calculatorul motorului"]
+      ],
+      "s": [
+        "Celelalte calculatoare memorează coduri de comunicație pierdută"
+      ],
+      "from": "b721e239"
+    },
+    "P1676": {
+      "t": "Rețeaua CAN: nu sosesc date valide de la calculatorul cutiei automate",
+      "d": "Calculatorul motorului nu primește mesaje valide de la calculatorul cutiei automate pe rețeaua CAN.",
+      "c": [
+        ["high", "Alimentarea sau masa calculatorului cutiei"],
+        ["medium", "Cablajul CAN spre calculatorul cutiei automate"],
+        ["low", "Calculatorul cutiei automate"]
+      ],
+      "from": "bf24d8f9"
+    },
+    "P1678": {
+      "t": "Rețeaua CAN: nu sosesc date valide de la calculatorul de caroserie (BCM)",
+      "d": "Calculatorul motorului nu primește mesaje valide de la calculatorul de caroserie (BCM) pe rețeaua CAN.",
+      "c": [
+        ["medium", "Cablajul CAN spre calculatorul de caroserie (BCM)"],
+        ["low", "Calculatorul de caroserie (BCM)"]
+      ],
+      "from": "91d4d445"
+    },
+    "P1685": {
+      "t": "Rețeaua CAN: nu sosesc date valide de la calculatorul ABS/ESP",
+      "d": "Calculatorul motorului nu primește mesaje valide de la calculatorul ABS/ESP pe rețeaua CAN.",
+      "c": [
+        ["medium", "Cablajul CAN spre calculatorul ABS/ESP"],
+        ["low", "Calculatorul ABS/ESP"]
+      ],
+      "s": [
+        "Martorul ABS sau ESP poate fi și el aprins"
+      ],
+      "from": "1a2c1070"
+    },
+    "P1702": {
+      "t": "Calculatorul cutiei automate: defect al memoriei interne",
+      "d": "Calculatorul cutiei automate a găsit o eroare la verificarea propriei memorii. Trece într-un mod de avarie, cu o treaptă fixă și fără blocarea convertizorului de cuplu.",
+      "c": [
+        ["high", "Calculatorul cutiei automate"]
+      ],
+      "s": [
+        "Cutia rămâne într-o singură treaptă (mod de avarie)",
+        "Convertizorul de cuplu nu se mai blochează"
+      ],
+      "from": "7f224299"
+    },
+    "P1703": {
+      "t": "Calculatorul cutiei: date de la motor marcate ca defecte",
+      "d": "Calculatorul cutiei primește pe rețeaua CAN date despre motor (clapetă, temperatura lichidului de răcire, turație, cuplu). Calculatorul motorului a marcat unele ca defecte, așa că cutia își limitează schimbările. Cauza e un defect de motor: citește mai întâi codurile calculatorului motorului.",
+      "c": [
+        ["high", "Un defect memorat în calculatorul motorului"]
+      ],
+      "s": [
+        "Fără treapta a 4-a sau fără blocarea convertizorului de cuplu"
+      ],
+      "from": "caae0186"
+    },
+    "P1723": {
+      "t": "Contactul poziției „3” a selectorului: semnal necorespunzător",
+      "d": "Contactul care raportează poziția „3” a selectorului spune altceva decât senzorul de poziție al selectorului.",
+      "c": [
+        ["high", "Contactul poziției „3” sau cablajul lui"],
+        ["low", "Calculatorul cutiei automate"]
+      ],
+      "from": "aa48eae1"
+    },
+    "P1774": {
+      "t": "Rețeaua CAN: calculatorul cutiei a încetat să transmită (bus off)",
+      "d": "Calculatorul cutiei automate nu și-a putut confirma mesajele pe rețeaua CAN, așa că s-a oprit din transmis (starea „bus off”) și limitează schimbările și blocarea convertizorului.",
+      "c": [
+        ["high", "Cablaj CAN întrerupt sau în scurtcircuit, ori un conector slăbit"],
+        ["medium", "Alt calculator din rețea care o perturbă"],
+        ["low", "Calculatorul cutiei automate"]
+      ],
+      "s": [
+        "Schimbări limitate și fără blocarea convertizorului de cuplu"
+      ],
+      "from": "99da207e"
+    },
+    "P1777": {
+      "t": "Calculatorul cutiei: nu sosesc date de la calculatorul motorului (CAN)",
+      "d": "Calculatorul cutiei automate nu primește mesaje de la calculatorul motorului pe rețeaua CAN.",
+      "c": [
+        ["high", "Cablajul CAN spre calculatorul motorului"],
+        ["low", "Calculatorul motorului"]
+      ],
+      "from": "32b8d3d0"
+    },
+    "P1778": {
+      "t": "Calculatorul cutiei: nu sosesc date de la calculatorul de caroserie (BCM) (CAN)",
+      "d": "Calculatorul cutiei automate nu primește mesaje de la calculatorul de caroserie (BCM) pe rețeaua CAN.",
+      "c": [
+        ["high", "Cablajul CAN spre calculatorul de caroserie (BCM)"],
+        ["low", "Calculatorul de caroserie (BCM)"]
+      ],
+      "from": "89643ac3"
+    },
+    "P1878": {
+      "t": "Vibrații ale ambreiajului de blocare a convertizorului de cuplu",
+      "d": "În timp ce ambreiajul de blocare a convertizorului patina controlat, calculatorul cutiei a văzut turația de ieșire oscilând: ambreiajul vibrează. Renunță la această blocare parțială.",
+      "c": [
+        ["high", "Ulei de cutie automată uzat sau degradat"],
+        ["medium", "Ambreiajul de blocare a convertizorului de cuplu"]
+      ],
+      "s": [
+        "Vibrații când se blochează convertizorul de cuplu"
+      ],
+      "from": "2bafd073"
+    }
+  }
+}

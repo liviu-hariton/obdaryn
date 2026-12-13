@@ -1,0 +1,903 @@
+{
+  "label": "pachetul Obdaryn pentru Ford",
+  "codes": {
+    "B105A": {
+      "t": "Defect la ventilatorul senzorului de temperatură din habitaclu",
+      "d": "Ventilatorul mic care trage aerul din habitaclu peste senzorul de temperatură are un defect electric, așa că senzorul nu mai citește temperatura reală.",
+      "c": [
+        ["medium", "Ventilatorul senzorului sau cablajul lui"]
+      ],
+      "s": [
+        "Modul automat nu menține temperatura setată"
+      ],
+      "from": "425f2119"
+    },
+    "B1081": {
+      "t": "Defect la motorașul clapetei de amestec temperatură stânga",
+      "d": "Modulul climatizării a găsit un defect la motorașul care mișcă clapeta de amestec din stânga (sau singura), cea care amestecă aerul cald cu cel rece.",
+      "c": [
+        ["medium", "Motorașul (actuatorul) clapetei sau cablajul lui"]
+      ],
+      "s": [
+        "Temperatura aerului nu se schimbă sau rămâne caldă ori rece"
+      ],
+      "from": "b975b464"
+    },
+    "B1083": {
+      "t": "Defect la motorașul clapetei de recirculare",
+      "d": "Modulul climatizării a găsit un defect la motorașul care mută clapeta de admisie între aer din exterior și recirculare.",
+      "c": [
+        ["medium", "Motorașul (actuatorul) clapetei de recirculare sau cablajul lui"]
+      ],
+      "s": [
+        "Recircularea nu comută, geamurile se pot aburi"
+      ],
+      "from": "73f31bb2"
+    },
+    "B1086": {
+      "t": "Defect la motorașul clapetei de distribuție a aerului",
+      "d": "Modulul climatizării a găsit un defect la motorașul care dirijează aerul spre parbriz, gurile de la față sau spre picioare.",
+      "c": [
+        ["medium", "Motorașul (actuatorul) clapetei de distribuție sau cablajul lui"]
+      ],
+      "s": [
+        "Aerul iese pe alte guri decât cele alese"
+      ],
+      "from": "e1248117"
+    },
+    "B108E": {
+      "t": "Defect la ecranul SYNC",
+      "d": "Modulul SYNC (APIM) raportează un defect electric la ecranul pe care îl comandă. Pentru mașinile cu SYNC 3 (2016-2017), mesajul de service Ford 46048 spune că, dacă acest cod apare fără simptome, se șterge și se investighează doar dacă revine.",
+      "c": [
+        ["medium", "Ecranul sau cablajul/conectorul lui"],
+        ["low", "Defect temporar care nu revine"]
+      ],
+      "s": [
+        "Ecran negru sau care pâlpâie",
+        "Uneori fără simptome"
+      ],
+      "from": "562b50f0"
+    },
+    "B10B5": {
+      "t": "Defect la senzorul de temperatură a aerului de la gurile de ventilație stânga",
+      "d": "Senzorul care măsoară temperatura aerului ce iese prin gurile de ventilație din stânga planșei citește în afara limitelor (scurtcircuit la masă sau întrerupt/scurtcircuit la plus).",
+      "c": [
+        ["medium", "Senzorul de temperatură a aerului refulat sau cablajul lui"]
+      ],
+      "s": [
+        "Reglajul automat al temperaturii mai puțin precis"
+      ],
+      "from": "b48c2d07"
+    },
+    "B10B6": {
+      "t": "Defect la senzorul de temperatură a aerului spre picioare stânga",
+      "d": "Senzorul care măsoară temperatura aerului ce iese prin gurile spre picioare din stânga citește în afara limitelor (scurtcircuit la masă sau întrerupt/scurtcircuit la plus).",
+      "c": [
+        ["medium", "Senzorul de temperatură a aerului refulat sau cablajul lui"]
+      ],
+      "s": [
+        "Reglajul automat al temperaturii mai puțin precis"
+      ],
+      "from": "c48ddb03"
+    },
+    "B10B8": {
+      "t": "Buton al climatizării blocat",
+      "d": "Un buton de pe panoul climatizării a fost văzut apăsat prea mult timp, ca și cum ar fi blocat. În fișa Ford soluția este un modul nou al climatizării.",
+      "c": [
+        ["medium", "Buton blocat sau înțepenit pe panoul climatizării"]
+      ],
+      "s": [
+        "Un buton nu răspunde"
+      ],
+      "from": "886eb1cc"
+    },
+    "B10B9": {
+      "t": "Defect la comanda ventilatorului habitaclului",
+      "d": "Modulul climatizării a găsit un defect în circuitul de comandă al ventilatorului habitaclului (scurtcircuit la plus sau scurtcircuit la masă/întrerupt).",
+      "c": [
+        ["medium", "Regulatorul de turație al ventilatorului sau cablajul lui"]
+      ],
+      "s": [
+        "Ventilatorul nu merge sau merge cu altă turație"
+      ],
+      "from": "6f5313e4"
+    },
+    "B10DF": {
+      "t": "Calibrarea supapei de izolare a pompei centrale ABS pierdută",
+      "d": "Modulul ABS a pierdut sau nu are potrivite datele de calibrare pentru supapa care izolează pompa centrală de frână. Ford tratează codul ca defect intern al modulului ABS sau ca nepotrivire de calibrare între modulul ABS și unitatea hidraulică: codul se șterge (la Fiesta după rularea rutinelor de calibrare a supapelor cu testerul) și, dacă revine, se înlocuiește ansamblul modul ABS/HCU. Modulul ABS și unitatea hidraulică (HCU) Ford se înlocuiesc ca un singur ansamblu. Cât timp defectul este activ, ABS-ul și controlul stabilității pot fi dezactivate; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Nepotrivire de calibrare între modulul ABS și unitatea hidraulică"],
+        ["low", "Defect intern al modulului ABS"]
+      ],
+      "s": [
+        "Martorii ABS și control stabilitate aprinși"
+      ],
+      "from": "6ed469d6"
+    },
+    "B1193": {
+      "t": "Memoria de impact plină și blocată",
+      "d": "Unitatea de control airbag (RCM) a memorat înregistrări de impact, iar memoria de evenimente este acum plină și blocată. Ford tratează acest cod ca dovadă că mașina a avut un accident: se înlocuiesc RCM-ul și senzorii de impact, împreună cu orice componentă declanșată. Codul nu se poate pur și simplu șterge. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Accident anterior înregistrat de unitatea airbag"],
+        ["low", "Unitate airbag second-hand provenită de la o mașină accidentată"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "53163d96"
+    },
+    "B11D8": {
+      "t": "Circuitul semnalului de impact către întreruperea combustibilului defect",
+      "d": "Unitatea de control airbag trimite un semnal de impact către modulul pompei de combustibil sau calculatorul motorului, ca alimentarea cu combustibil să fie oprită după un accident. A găsit firul acestui semnal în scurtcircuit la plus, la masă sau întrerupt. La Fiesta, Ford precizează că acest cod nu aprinde martorul airbag, așa că trece ușor neobservat; oprirea automată a combustibilului după impact s-ar putea să nu funcționeze până la reparare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conectori între unitatea airbag și modulul pompei de combustibil ori calculatorul motorului"],
+        ["low", "Modulul pompei de combustibil sau calculatorul motorului"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Adesea niciun martor aprins"
+      ],
+      "from": "a29ab1a0"
+    },
+    "B1211": {
+      "t": "Circuit de declanșare pretensioner centură, șofer",
+      "d": "Unitatea de control airbag a găsit un defect în circuitul de declanșare al pretensionatorului centurii șoferului (încărcătura care strânge centura la impact): scurtcircuit la masă sau la plus, circuit întrerupt, rezistență prea mică, circuit încrucișat cu altul sau piesă greșită montată. Ultimele două caractere ale codului Ford complet arată care dintre ele. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conectorul de sub scaunul din față slăbit sau oxidat"],
+        ["medium", "Cablajul de sub scaun (ros la mișcarea scaunului)"],
+        ["low", "Pretensionerul centurii în sine"],
+        ["low", "Piesă greșită sau incompatibilă montată"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "863a6281"
+    },
+    "B1214": {
+      "t": "Circuit de declanșare pretensioner centură, pasager față",
+      "d": "Unitatea de control airbag a găsit un defect în circuitul de declanșare al pretensionatorului centurii pasagerului din față (încărcătura care strânge centura la impact): scurtcircuit la masă sau la plus, circuit întrerupt, rezistență prea mică, circuit încrucișat cu altul sau piesă greșită montată. Ultimele două caractere ale codului Ford complet arată care dintre ele. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conectorul de sub scaunul din față slăbit sau oxidat"],
+        ["medium", "Cablajul de sub scaun (ros la mișcarea scaunului)"],
+        ["low", "Pretensionerul centurii în sine"],
+        ["low", "Piesă greșită sau incompatibilă montată"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "6dc578cc"
+    },
+    "B1252": {
+      "t": "Defect la portul USB SYNC",
+      "d": "Modulul SYNC (APIM) a găsit un defect la portul USB principal: defect intern, scurtcircuit la masă sau circuit întrerupt.",
+      "c": [
+        ["medium", "Mufa USB, cablul ei prelungitor sau conectorul"],
+        ["low", "Modulul SYNC"]
+      ],
+      "s": [
+        "Dispozitivul USB nu este recunoscut sau nu se încarcă"
+      ],
+      "from": "83ed2e6f"
+    },
+    "B12B8": {
+      "t": "Defect la al doilea port USB SYNC",
+      "d": "Modulul SYNC (APIM) a găsit un defect la al doilea port USB. La Focus 2012 acest port este chiar pe APIM și nu este folosit: fișa Ford cere verificarea lui pentru deteriorări sau impurități, ștergerea codului și înlocuirea APIM doar dacă revine.",
+      "c": [
+        ["medium", "Impurități sau deteriorări în portul USB"],
+        ["low", "Modulul SYNC"]
+      ],
+      "s": [
+        "Adesea fără simptome"
+      ],
+      "from": "a7aa9818"
+    },
+    "B1342@steering": {
+      "t": "Defect intern al modulului servodirecției (ECU defect)",
+      "d": "B1342 este codul Ford folosit de mult timp pentru „modulul a găsit un defect în el însuși”. La modulul servodirecției de la Escape 2008-2011 (și Mercury Mariner), unde asistența electrică este pe coloana volanului, rechemarea Ford 14S05 înlocuiește întreaga coloană de direcție când B1342 este memorat. Fără asistență mașina se poate conduce în continuare, dar volanul cere mult mai mult efort, mai ales la parcare sau la viteză mică.",
+      "c": [
+        ["medium", "Defect intern al modulului servodirecției / coloanei de direcție electrice"]
+      ],
+      "s": [
+        "Pierderea asistenței la direcție",
+        "Martorul de direcție sau cel cu cheie fixă aprins"
+      ],
+      "from": "053426e6"
+    },
+    "B1A14": {
+      "t": "Defect la circuitul martorului airbag din bord",
+      "d": "Bordul a găsit circuitul martorului airbag în scurtcircuit la masă sau întrerupt. Dacă acest martor nu se poate aprinde, mașina nu te poate avertiza despre un defect de airbag, așa că verifică și codurile memorate în unitatea airbag. Fișa Ford înlocuiește bordul (la Fiesta doar dacă, după ștergere, codul revine).",
+      "c": [
+        ["medium", "Defect al bordului"]
+      ],
+      "s": [
+        "Martorul airbag nu se aprinde la testul de pornire sau rămâne aprins"
+      ],
+      "from": "8109dfb2"
+    },
+    "B1A61": {
+      "t": "Defect la senzorul de temperatură din habitaclu",
+      "d": "Senzorul de temperatură din habitaclu, folosit de climatizarea automată, citește în afara limitelor.",
+      "c": [
+        ["medium", "Senzorul de temperatură din habitaclu sau cablajul lui"]
+      ],
+      "s": [
+        "Modul automat nu menține temperatura setată"
+      ],
+      "from": "070959ca"
+    },
+    "B1A63": {
+      "t": "Defect la senzorul de radiație solară dreapta",
+      "d": "Senzorul de radiație solară din dreapta, de pe planșa de bord, care spune climatizării automate cât de puternic e soarele, citește în afara limitelor.",
+      "c": [
+        ["medium", "Senzorul de radiație solară sau cablajul lui"]
+      ],
+      "s": [
+        "Modul automat reacționează greșit la soare"
+      ],
+      "from": "7083fabf"
+    },
+    "B1A64": {
+      "t": "Defect la senzorul de radiație solară stânga",
+      "d": "Senzorul de radiație solară din stânga, de pe planșa de bord, care spune climatizării automate cât de puternic e soarele, citește în afara limitelor.",
+      "c": [
+        ["medium", "Senzorul de radiație solară sau cablajul lui"]
+      ],
+      "s": [
+        "Modul automat reacționează greșit la soare"
+      ],
+      "from": "56d36294"
+    },
+    "B1A84": {
+      "t": "Datele de configurare a mașinii din bord lipsesc sau sunt corupte",
+      "d": "Blocul „configurația mașinii” pe care îl păstrează bordul (și pe care la multe Ford îl împarte cu alte module) nu este programat sau nu trece verificarea sumei de control. Apare de obicei după înlocuirea bordului sau o configurare incompletă; soluția Ford este repetarea configurării modulului (PMI) sau un bord nou, dacă la el nu s-a lucrat și nu își mai păstrează datele.",
+      "c": [
+        ["medium", "Bord înlocuit sau programat fără finalizarea configurării"],
+        ["low", "Bord care nu își mai păstrează configurația"]
+      ],
+      "s": [
+        "Afișaje și avertizări greșite sau lipsă",
+        "Și alte module pot raporta coduri de configurare"
+      ],
+      "from": "4a266325"
+    },
+    "B2278@steering": {
+      "t": "Defect la senzorul de cuplu al direcției (servodirecție electrică pe coloană)",
+      "d": "Memorat în modulul servodirecției la Escape 2008-2012 și Mariner 2008-2011, unde asistența electrică este pe coloana volanului. Modulul folosește senzorul de cuplu ca să măsoare cât de tare rotește șoferul volanul. Când B2278 este singurul cod, rechemarea Ford 14S05 și buletinul 14-0016 înlocuiesc doar senzorul de cuplu, nu toată coloana. Fără asistență mașina se poate conduce în continuare, dar volanul cere mult mai mult efort, mai ales la parcare sau la viteză mică.",
+      "c": [
+        ["medium", "Senzorul de cuplu al direcției"],
+        ["low", "Cablajul sau conectorul senzorului de cuplu"]
+      ],
+      "s": [
+        "Pierderea asistenței la direcție, uneori intermitent",
+        "Martorul de direcție sau cel cu cheie fixă aprins"
+      ],
+      "from": "0add5391"
+    },
+    "P0606@transmission": {
+      "t": "Defect intern al calculatorului cutiei PowerShift",
+      "d": "P0606 este codul standard pentru „procesorul modulului de control”. La cutia DPS6 PowerShift, software-ul actualizat Ford îl folosește în calculatorul cutiei (TCM) pentru a semnala un defect intern al TCM-ului. Buletinul Ford 16-0129 înlocuiește TCM-ul când sunt memorate P0606, U0100, U0101 sau U1013, după ce se rezolvă mai întâi orice problemă de tensiune scăzută, apoi îl reprogramează și face învățarea adaptivă a ambreiajelor.",
+      "c": [
+        ["medium", "Defect intern al calculatorului cutiei (TCM)"],
+        ["low", "Tensiune scăzută a bateriei sau alimentare/masă proastă la TCM"]
+      ],
+      "s": [
+        "Mașina nu pornește sau nu pleacă de pe loc",
+        "Pierdere de putere în mers",
+        "Indicatorul treptei clipește pe bord",
+        "Mesaje „Hill start assist indisponibil” sau despre senzorii de parcare",
+        "Martorul de motor aprins"
+      ],
+      "from": "edd1260c"
+    },
+    "P1000": {
+      "t": "Testele de pregătire OBD nu s-au încheiat încă",
+      "d": "Calculatorul motorului Ford raportează P1000 cât timp unul sau mai multe dintre autotestele de emisii (monitoarele de pregătire) nu au rulat de la ștergerea codurilor, deconectarea bateriei sau reprogramarea calculatorului. Este un mesaj de stare, nu un defect: dispare singur după suficient condus normal, în condiții variate.",
+      "c": [
+        ["medium", "Coduri șterse recent, baterie deconectată sau descărcată ori calculator reprogramat"],
+        ["low", "Alt defect care împiedică rularea unuia dintre autoteste"]
+      ],
+      "s": [
+        "Niciun martor aprins",
+        "Inspecția de emisii poate fi refuzată până când monitoarele sunt gata"
+      ],
+      "from": "0d12680e"
+    },
+    "P1001": {
+      "t": "Autotestul cu motorul pornit nu s-a putut încheia",
+      "d": "Autotestul cu contactul pus și motorul pornit, lansat dintr-un tester, nu s-a încheiat în timpul permis și a fost abandonat. Privește doar acest test de atelier și nu aprinde martorul de motor; repetă testul urmând instrucțiunile testerului.",
+      "c": [
+        ["medium", "Procedura de autotest nerespectată (de exemplu pedala de accelerație atinsă sau turație instabilă)"],
+        ["low", "Un defect care face ca motorul să răspundă neașteptat în timpul testului"]
+      ],
+      "s": [
+        "Niciun martor aprins"
+      ],
+      "from": "032b55af"
+    },
+    "P1101": {
+      "t": "Debitmetrul de aer în afara domeniului de autotest",
+      "d": "În timpul unui autotest din tester, semnalul debitmetrului de aer (MAF) a fost prea mare cu motorul oprit sau în afara domeniului așteptat cu motorul pornit. Ford cere rezolvarea mai întâi a codurilor de circuit ale debitmetrului.",
+      "c": [
+        ["medium", "Debitmetru murdar, deteriorat sau conectat incomplet"],
+        ["medium", "Aer fals în admisie după debitmetru"],
+        ["low", "Fir de masă sau de retur al semnalului întrerupt"],
+        ["low", "Baterie descărcată"]
+      ],
+      "s": [
+        "De obicei apare la un autotest în atelier"
+      ],
+      "from": "64df8d2a"
+    },
+    "P1116": {
+      "t": "Senzorul de temperatură a lichidului de răcire în afara domeniului de autotest",
+      "d": "În timpul unui autotest din tester, valoarea senzorului de temperatură a lichidului de răcire (ECT) a fost în afara domeniului așteptat. Ford cere peste circa 10 °C pentru testul cu motorul oprit și peste circa 82 °C (motor complet încălzit) pentru testul cu motorul pornit, așa că un motor rece este un motiv frecvent.",
+      "c": [
+        ["medium", "Motorul nu era suficient de cald în timpul testului"],
+        ["low", "Termostat blocat deschis, ori motor supraîncălzit / lichid de răcire puțin"],
+        ["low", "Senzorul de temperatură a lichidului de răcire sau conectorul lui"]
+      ],
+      "s": [
+        "De obicei niciunul; apare doar la un autotest în atelier"
+      ],
+      "from": "45b2aee9"
+    },
+    "P1117": {
+      "t": "Circuitul senzorului de temperatură a lichidului de răcire intermitent",
+      "d": "Cu motorul pornit, circuitul senzorului de temperatură a lichidului de răcire (ECT) a fost scurt timp întrerupt sau în scurtcircuit. Ford recomandă urmărirea temperaturii în timp real pe tester în timp ce se mișcă cablajul sau se lovește ușor senzorul, căutând salturi bruște.",
+      "c": [
+        ["medium", "Cablaj sau conector deteriorat"],
+        ["medium", "Senzorul de temperatură a lichidului de răcire"],
+        ["low", "Nivel scăzut al lichidului de răcire"]
+      ],
+      "s": [
+        "Temperatura motorului citită pe tester sare brusc"
+      ],
+      "from": "d005a281"
+    },
+    "P1124": {
+      "t": "Senzorul de poziție a clapetei în afara domeniului de autotest",
+      "d": "În timpul unui autotest din tester, senzorii de poziție ai clapetei electronice au citit mai mult decât era de așteptat. Singura cauză indicată de Ford este pedala de accelerație apăsată în timpul testului: repetă-l fără să atingi pedala și verifică să nu apese covorașul pe ea.",
+      "c": [
+        ["medium", "Pedala de accelerație apăsată sau atinsă de covoraș în timpul autotestului"]
+      ],
+      "s": [
+        "De obicei niciunul; apare doar la un autotest în atelier"
+      ],
+      "from": "aa851c39"
+    },
+    "P1260": {
+      "t": "Furt detectat, motor imobilizat",
+      "d": "Sistemul antifurt pasiv (PATS) a considerat că a avut loc o tentativă de furt și a blocat motorul, sau cineva a încercat să pornească mașina cu o cheie neprogramată pentru ea. Ford precizează că poate apărea și după montarea unui bord sau a unui calculator de motor nou fără resetarea parametrilor antifurt în ambele. Verifică și codurile proprii ale sistemului antifurt.",
+      "c": [
+        ["medium", "Pornire încercată cu o cheie neprogramată pentru mașină"],
+        ["medium", "Bord sau calculator de motor înlocuit fără resetarea parametrilor antifurt"],
+        ["low", "Tentativă de furt anterioară"],
+        ["low", "Defect în sistemul antifurt"]
+      ],
+      "s": [
+        "Motorul nu pornește sau pornește și se oprește",
+        "Martorul antifurt clipește rapid sau rămâne aprins"
+      ],
+      "from": "ec546ad3"
+    },
+    "P1270": {
+      "t": "Limitatorul de turație sau de viteză a intervenit",
+      "d": "Calculatorul motorului a înregistrat că turația motorului sau viteza mașinii a depășit limita programată, așa că limitatorul a intervenit. Descrie modul în care a fost condusă mașina, nu un defect: Ford recomandă informarea proprietarului și investigarea doar dacă există și alt simptom.",
+      "c": [
+        ["medium", "Patinarea roților pe apă, gheață, noroi sau zăpadă"],
+        ["medium", "Turație mare în neutru sau în treapta greșită"],
+        ["medium", "Mașină condusă cu viteză foarte mare"]
+      ],
+      "s": [
+        "De obicei niciunul"
+      ],
+      "from": "f5df1b31"
+    },
+    "P1285": {
+      "t": "Supraîncălzirea chiulasei",
+      "d": "Senzorul de temperatură a chiulasei (CHT) a văzut că motorul s-a supraîncălzit. Multe motoare Ford măsoară temperatura motorului în chiulasă, nu în lichidul de răcire, iar bordul poate afișa avertizarea de supraîncălzire sau poate duce acul la H. Oprește cât de curând poți în siguranță, oprește motorul și lasă-l să se răcească înainte să verifici nivelul lichidului de răcire; dacă mergi mai departe, chiulasa se poate fisura.",
+      "c": [
+        ["medium", "Nivel scăzut al lichidului de răcire (scurgere)"],
+        ["medium", "Defect la răcire: termostat, pompă de apă, ventilatorul radiatorului, radiator înfundat"],
+        ["low", "Senzorul de temperatură a chiulasei"],
+        ["low", "Defect intern al motorului, de exemplu garnitura de chiulasă"]
+      ],
+      "s": [
+        "Avertizare de temperatură motor sau acul la H",
+        "Martorul de motor aprins"
+      ],
+      "from": "3d5dd8e8"
+    },
+    "P1288": {
+      "t": "Senzorul de temperatură a chiulasei în afara domeniului de autotest",
+      "d": "În timpul unui autotest, senzorul de temperatură a chiulasei (CHT) nu a citit o temperatură normală de funcționare. Cel mai des motorul pur și simplu nu era încă cald; repetă testul cu motorul încălzit. Dacă motorul se supraîncălzea, verifică sistemul de răcire.",
+      "c": [
+        ["medium", "Motorul nu era la temperatura de funcționare în timpul testului"],
+        ["low", "Motor supraîncălzit sau lichid de răcire puțin"],
+        ["low", "Senzor sau conector deteriorat"]
+      ],
+      "s": [
+        "De obicei niciunul"
+      ],
+      "from": "3f6f1e08"
+    },
+    "P1289": {
+      "t": "Circuitul senzorului de temperatură a chiulasei: semnal ridicat",
+      "d": "Semnalul senzorului de temperatură a chiulasei (CHT) este blocat la valoare ridicată, ceea ce înseamnă de obicei circuit întrerupt sau scurtcircuit la plus. Poate fi memorat împreună cu P0118. Multe motoare Ford folosesc acest senzor ca singură măsurare a temperaturii motorului, așa că ventilatorul de răcire și indicatorul de temperatură pot să nu funcționeze normal.",
+      "c": [
+        ["medium", "Circuit întrerupt sau contact slab la senzor"],
+        ["low", "Scurtcircuit la plus"],
+        ["low", "Senzor defect"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Indicatorul de temperatură sau ventilatorul se comportă ciudat"
+      ],
+      "from": "bf6e499d"
+    },
+    "P1290": {
+      "t": "Circuitul senzorului de temperatură a chiulasei: semnal scăzut",
+      "d": "Semnalul senzorului de temperatură a chiulasei (CHT) este blocat la valoare scăzută, ceea ce înseamnă de obicei scurtcircuit la masă. Poate fi memorat împreună cu P0117. Multe motoare Ford folosesc acest senzor ca singură măsurare a temperaturii motorului, așa că ventilatorul de răcire și indicatorul de temperatură pot să nu funcționeze normal.",
+      "c": [
+        ["medium", "Cablajul senzorului în scurtcircuit la masă"],
+        ["low", "Senzor defect"],
+        ["low", "Conexiune greșită a cablajului"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Indicatorul de temperatură sau ventilatorul se comportă ciudat"
+      ],
+      "from": "1f642511"
+    },
+    "P1299": {
+      "t": "Protecția la supraîncălzirea chiulasei este activă",
+      "d": "Calculatorul motorului a văzut că chiulasa s-a supraîncălzit și a trecut în modul de protecție, care poate reduce puterea sau poate opri alimentarea unor cilindri ca motorul să se răcească. De obicei apare împreună cu P1285. Oprește cât de curând poți în siguranță, oprește motorul și lasă-l să se răcească înainte să verifici nivelul lichidului de răcire.",
+      "c": [
+        ["medium", "Nivel scăzut al lichidului de răcire (scurgere)"],
+        ["medium", "Defect la răcire: termostat, pompă de apă, ventilatorul radiatorului, radiator înfundat"],
+        ["low", "Senzorul de temperatură a chiulasei"]
+      ],
+      "s": [
+        "Avertizare de temperatură motor",
+        "Pierdere vizibilă de putere",
+        "Martorul de motor aprins"
+      ],
+      "from": "48057144"
+    },
+    "P1336": {
+      "t": "Semnal neregulat de la senzorul de poziție arbore cotit sau ax cu came",
+      "d": "Semnalul senzorului de poziție a arborelui cotit (CKP) sau a axului cu came (CMP) este neregulat. Ford indică și cablajul trasat prea aproape de alte sisteme sau ecranat necorespunzător, care poate prelua interferențe.",
+      "c": [
+        ["medium", "Senzorul de poziție arbore cotit sau ax cu came"],
+        ["medium", "Cablajul senzorului: traseu, ecranare, frecare"],
+        ["low", "Problemă mecanică a motorului, de exemplu distribuția"]
+      ],
+      "s": [
+        "Ezitări, rateuri sau opriri ale motorului",
+        "Pornire grea"
+      ],
+      "from": "d60eac55"
+    },
+    "P1397": {
+      "t": "Tensiunea bateriei în afara limitelor în timpul autotestului",
+      "d": "Tensiunea sistemului de 12 volți a fost prea mare sau prea mică în timpul unui autotest lansat din tester (cu motorul oprit sau pornit). Ford cere 11-18 volți înainte de test; verifică bateria și sistemul de încărcare.",
+      "c": [
+        ["medium", "Baterie slabă sau descărcată"],
+        ["medium", "Defect la încărcare (încărcare slabă sau supraîncărcare)"]
+      ],
+      "s": [
+        "De obicei niciunul; apare doar la un autotest în atelier"
+      ],
+      "from": "68e9cd63"
+    },
+    "P1450": {
+      "t": "Sistemul EVAP: vacuumul din rezervor nu dispare",
+      "d": "În timpul testului de emisii evaporative, calculatorul motorului creează un vacuum ușor în rezervor și se așteaptă ca acesta să dispară când se deschide aerisirea canistrului. La P1450 vacuumul rămâne, ceea ce indică o cale de aerisire blocată. La primele Focus 1.0 EcoBoost 2015-2016 (fabricate până la 19 octombrie 2015), buletinul Ford 16-0055 rezolvă problema printr-o actualizare a calculatorului motorului.",
+      "c": [
+        ["medium", "Supapa de aerisire a canistrului blocată închisă sau filtrul ei înfundat"],
+        ["medium", "Furtun de aerisire strivit sau înfundat, murdărie în canistru"],
+        ["low", "Senzorul de presiune din rezervor"],
+        ["low", "Software-ul calculatorului motorului (primele Focus 1.0 EcoBoost)"]
+      ],
+      "s": [
+        "Martorul de motor aprins"
+      ],
+      "from": "6a2c03e6"
+    },
+    "P1474": {
+      "t": "Defect în circuitul de comandă al ventilatorului de răcire (treapta mică)",
+      "d": "Calculatorul motorului verifică circuitul cu care cuplează releul ventilatorului radiatorului pe treapta mică și l-a găsit întrerupt, în scurtcircuit sau cu consum prea mare. Dacă ventilatorul nu poate porni, motorul se poate supraîncălzi în trafic.",
+      "c": [
+        ["medium", "Cablajul de comandă al releului întrerupt sau în scurtcircuit"],
+        ["medium", "Releul ventilatorului pe treapta mică"],
+        ["low", "Lipsa alimentării releului"]
+      ],
+      "s": [
+        "Ventilatorul nu pornește pe treapta mică",
+        "Motorul se încălzește la ralanti sau în trafic"
+      ],
+      "from": "7d1dd3b0"
+    },
+    "P1479": {
+      "t": "Defect în circuitul de comandă al ventilatorului de răcire (treapta mare)",
+      "d": "Calculatorul motorului verifică circuitul cu care cuplează releul ventilatorului radiatorului pe treapta mare și l-a găsit întrerupt, în scurtcircuit sau cu consum prea mare. Fără treapta mare a ventilatorului, motorul se poate încălzi la sarcină sau cu aerul condiționat pornit.",
+      "c": [
+        ["medium", "Cablajul de comandă al releului întrerupt sau în scurtcircuit"],
+        ["medium", "Releul ventilatorului pe treapta mare"],
+        ["low", "Lipsa alimentării releului"]
+      ],
+      "s": [
+        "Ventilatorul nu ajunge pe treapta mare",
+        "Motorul se încălzește la sarcină"
+      ],
+      "from": "63c5700b"
+    },
+    "P1489": {
+      "t": "Defect în circuitul încălzitorului ventilației carterului (PCV)",
+      "d": "Calculatorul motorului comandă un mic încălzitor care împiedică înghețarea supapei de ventilație a carterului (PCV) pe vreme rece și a găsit tensiunea din circuitul lui prea mică sau prea mare. Ford cere și verificarea faptului că este montată supapa PCV corectă și că încălzitorul este conectat.",
+      "c": [
+        ["medium", "Cablajul încălzitorului PCV întrerupt sau în scurtcircuit, ori conector decuplat"],
+        ["medium", "Ansamblul încălzitorului PCV"],
+        ["low", "Supapă PCV greșită montată"]
+      ],
+      "s": [
+        "Posibil martorul de motor aprins"
+      ],
+      "from": "e50f6611"
+    },
+    "P1548": {
+      "t": "Filtrul de aer al motorului înfundat",
+      "d": "La diferite turații și la accelerație maximă, debitul de aer măsurat a rămas sub cel așteptat de calculatorul motorului, ceea ce indică o admisie obturată. Recomandarea Ford este verificarea admisiei și, dacă nimic nu o blochează, înlocuirea filtrului de aer.",
+      "c": [
+        ["medium", "Filtru de aer înfundat"],
+        ["medium", "Ceva care blochează priza de aer"]
+      ],
+      "from": "cf02dbac"
+    },
+    "P1572": {
+      "t": "Semnalele contactelor pedalei de frână nu concordă",
+      "d": "Calculatorul motorului compară contactul de poziție al pedalei de frână cu contactul de presiune din sistemul de frânare (la unele mașini semnalul de frână vine prin modulul ABS). Unul sau ambele nu și-au schimbat starea la apăsarea și eliberarea pedalei.",
+      "c": [
+        ["medium", "Contactul pedalei de frână dereglat sau defect"],
+        ["medium", "Contactul de presiune al frânei defect"],
+        ["low", "Siguranță arsă sau cablaj întrerupt/în scurtcircuit la contacte"]
+      ],
+      "s": [
+        "Posibil martorul de motor aprins"
+      ],
+      "from": "937056d0"
+    },
+    "P1575": {
+      "t": "Poziția pedalei de accelerație în afara domeniului de autotest",
+      "d": "În timpul autotestului din tester cu motorul oprit, senzorii pedalei de accelerație au citit mai mult decât era de așteptat. Singura cauză indicată de Ford este pedala apăsată în timpul testului: repetă-l fără să atingi pedala și verifică să nu apese covorașul pe ea.",
+      "c": [
+        ["medium", "Pedala de accelerație apăsată sau atinsă de covoraș în timpul autotestului"]
+      ],
+      "s": [
+        "De obicei niciunul; apare doar la un autotest în atelier"
+      ],
+      "from": "e415af38"
+    },
+    "P1588": {
+      "t": "Clapeta electronică nu revine prin arc în poziția implicită",
+      "d": "Calculatorul motorului verifică dacă clapeta de accelerație revine prin forța arcului în poziția implicită de avarie, atât din poziția deschisă, cât și din cea închisă, iar aceasta nu a revenit. Ford recomandă verificarea clapetei pentru orice o blochează.",
+      "c": [
+        ["medium", "Ceva care blochează clapeta (murdărie, depuneri)"],
+        ["medium", "Corpul clapetei electronice deteriorat"]
+      ],
+      "s": [
+        "Posibil martorul de motor aprins"
+      ],
+      "from": "0fbcdc36"
+    },
+    "P1607": {
+      "t": "Cererea de aprindere a martorului de motor lipsește sau este invalidă",
+      "d": "Bordul aprinde martorul de motor (MIL) când calculatorul motorului îi cere asta prin rețea. P1607 înseamnă că acest mesaj de cerere lipsește, nu se actualizează sau este invalid. Fișa Ford șterge codul și retestează; dacă revine fără un cod de pierdere a comunicației (U0100) cu calculatorul motorului, se înlocuiește calculatorul motorului. Până la reparare, bordul s-ar putea să nu te poată avertiza despre defectele motorului.",
+      "c": [
+        ["medium", "Cablajul sau conectorii rețelei între calculatorul motorului și bord"],
+        ["low", "Calculatorul motorului (PCM)"]
+      ],
+      "s": [
+        "Martorul de motor aprins sau nefuncțional",
+        "Apare adesea împreună cu U0100"
+      ],
+      "from": "1edc091c"
+    },
+    "P1633": {
+      "t": "Alimentarea permanentă a calculatorului motorului întreruptă",
+      "d": "Alimentarea permanentă (keep-alive) a calculatorului motorului, care rămâne sub tensiune cu contactul tăiat ca să păstreze valorile învățate, a fost întreruptă. Pierderea ei aprinde imediat martorul de motor. Valorile învățate, precum corecțiile de amestec și ralantiul, se pierd.",
+      "c": [
+        ["medium", "Circuit de alimentare permanentă întrerupt sau intermitent (siguranță, cablaj, conector)"],
+        ["low", "Borne de baterie slăbite sau oxidate"]
+      ],
+      "s": [
+        "Martorul de motor aprins"
+      ],
+      "from": "82fa2844"
+    },
+    "P1635": {
+      "t": "Valoarea dimensiunii anvelopelor / raportului de transmisie în afara limitelor",
+      "d": "Dimensiunea anvelopelor sau raportul transmisiei finale memorate în calculatorul motorului sunt în afara valorilor acceptate. Calculatorul le folosește ca să calculeze viteza, așa că vitezometrul, pilotul automat și schimbarea treptelor pot fi afectate. De obicei apare după înlocuirea unui modul sau după o modificare de configurare neterminată corect.",
+      "c": [
+        ["medium", "Configurație greșită sau lipsă în calculatorul motorului"],
+        ["low", "Calculatorul motorului înlocuit fără configurare completă"]
+      ],
+      "s": [
+        "Vitezometrul, pilotul automat sau schimbarea treptelor pot fi afectate"
+      ],
+      "from": "7ed0f686"
+    },
+    "P1639": {
+      "t": "Blocul de identificare a vehiculului corupt sau neprogramat",
+      "d": "Blocul de identificare din calculatorul motorului, care conține date precum seria de șasiu (VIN) și configurația mașinii, lipsește sau este corupt. Apare de obicei după înlocuirea sau reprogramarea calculatorului motorului fără finalizarea configurării.",
+      "c": [
+        ["medium", "Calculatorul motorului înlocuit sau reprogramat fără finalizarea configurării"],
+        ["low", "Defect intern de memorie al calculatorului motorului"]
+      ],
+      "s": [
+        "Unele funcții se pot comporta ca la alt model"
+      ],
+      "from": "f8cceef1"
+    },
+    "P1640": {
+      "t": "Coduri legate de emisii memorate în alt modul",
+      "d": "Un alt modul legat de motor a cerut calculatorului motorului să aprindă martorul de motor pentru că a găsit un defect care afectează emisiile. P1640 este doar o trimitere: citește codurile memorate în celelalte module.",
+      "c": [
+        ["medium", "Defect memorat într-un modul secundar legat de motor"]
+      ],
+      "s": [
+        "Martorul de motor aprins"
+      ],
+      "from": "2b742013"
+    },
+    "P1674": {
+      "t": "Software-ul calculatorului motorului este corupt",
+      "d": "Calculatorul motorului a găsit o eroare în propriul software; la Focus 2012 apare împreună cu P2105 (oprirea forțată a motorului de către controlul clapetei). Primul pas Ford este verificarea că acel calculator are cel mai nou software.",
+      "c": [
+        ["medium", "Problemă de software: calculatorul motorului trebuie reprogramat"],
+        ["low", "Calculatorul motorului deteriorat"]
+      ],
+      "s": [
+        "Motorul se poate opri (apare împreună cu P2105)"
+      ],
+      "from": "0656913a"
+    },
+    "P1703": {
+      "t": "Semnalul contactului de frână greșit în timpul autotestului",
+      "d": "În timpul autotestului din tester, semnalul contactului pedalei de frână era activ cu motorul oprit sau nu s-a activat și dezactivat cu motorul pornit. Ford recomandă verificarea funcționării stopurilor la apăsarea pedalei.",
+      "c": [
+        ["medium", "Contactul pedalei de frână defect sau dereglat"],
+        ["medium", "Cablajul contactului sau al stopurilor întrerupt ori în scurtcircuit"],
+        ["low", "Alt modul conectat la circuitul contactului de frână"]
+      ],
+      "s": [
+        "Stopurile nu funcționează corect",
+        "De obicei apare doar la un autotest în atelier"
+      ],
+      "from": "d9e5f914"
+    },
+    "P1780": {
+      "t": "Contactul de comandă al cutiei automate în afara domeniului de autotest",
+      "d": "În timpul autotestului din tester, calculatorul motorului nu a văzut semnalul așteptat de la contactul de comandă al cutiei, butonul sau contactul din selector cu care șoferul schimbă modul cutiei automate (de exemplu anularea overdrive-ului sau schimbarea manuală). Ford trimite diagnosticarea la secțiunea comenzilor exterioare ale cutiei.",
+      "c": [
+        ["medium", "Contactul acționat sau ținut apăsat în timpul autotestului"],
+        ["low", "Contact defect sau cablajul lui"]
+      ],
+      "s": [
+        "De obicei niciunul; apare doar la un autotest în atelier"
+      ],
+      "from": "59d7df49"
+    },
+    "U1013": {
+      "t": "Date de autocontrol invalide de la calculatorul cutiei",
+      "d": "Calculatorul motorului (PCM) a primit date interne de monitorizare invalide de la calculatorul cutiei (TCM). La mașinile cu cutie DPS6 PowerShift, buletinul Ford 16-0129 leagă U1013, adesea împreună cu U0100, U0101 sau P0606, de un TCM defect și îl înlocuiește.",
+      "c": [
+        ["medium", "Calculatorul cutiei PowerShift (TCM) defect"],
+        ["low", "Tensiune scăzută a bateriei sau cablajul TCM-ului"]
+      ],
+      "s": [
+        "Mașina nu pornește sau nu pleacă de pe loc",
+        "Pierdere de putere în mers",
+        "Indicatorul treptei clipește pe bord",
+        "Mesaje „Hill start assist indisponibil” sau despre senzorii de parcare",
+        "Martorul de motor aprins"
+      ],
+      "from": "a0b6324a"
+    },
+    "U1A00": {
+      "t": "Lipsește un mesaj pe rețeaua privată SYNC",
+      "d": "Modulului SYNC (APIM) îi lipsește un mesaj pe legătura privată cu propriul ecran și propriile comenzi. Pentru mașinile cu SYNC 3 (2016-2017), mesajul de service Ford 46048 spune că, dacă acest cod apare fără simptome, se șterge și se investighează doar dacă revine.",
+      "c": [
+        ["medium", "Cablaj sau conector între modulul SYNC și ecranul/comenzile lui"],
+        ["low", "Defect temporar care nu revine"]
+      ],
+      "s": [
+        "Ecranul sau comenzile SYNC nu răspund",
+        "Uneori fără simptome"
+      ],
+      "from": "71bb15cd"
+    },
+    "U2007": {
+      "t": "Verificarea calibrării sau semnalului supapelor ABS a eșuat",
+      "d": "Verificarea pe care modulul ABS o face propriilor supape a eșuat (memoria de calibrare sau o comparație de semnale). Ford o pune pe seama unui defect intern al modulului ABS sau a unei nepotriviri de calibrare cu unitatea hidraulică: se șterge codul și, dacă revine, se înlocuiește ansamblul modul ABS/HCU. Modulul ABS și unitatea hidraulică (HCU) Ford se înlocuiesc ca un singur ansamblu. Cât timp defectul este activ, ABS-ul și controlul stabilității pot fi dezactivate; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Defect intern al modulului ABS / unității hidraulice"],
+        ["low", "Nepotrivire de calibrare între modulul ABS și unitatea hidraulică"]
+      ],
+      "s": [
+        "Martorii ABS și control stabilitate aprinși"
+      ],
+      "from": "a1f34efa"
+    },
+    "U2100@abs": {
+      "t": "Configurarea modulului nu este finalizată",
+      "d": "Modulul ABS/controlul stabilității nu a primit configurația mașinii (datele „as-built” Ford), de obicei după o înlocuire sau o reprogramare la care pasul de configurare a fost sărit sau întrerupt. Procedura Ford este repetarea configurării modulului (PMI) cu un tester de reprezentanță. Dacă la modul nu s-a lucrat, fișa Ford consideră că nu își mai păstrează configurația și îl înlocuiește. Modulul ABS și unitatea hidraulică (HCU) Ford se înlocuiesc ca un singur ansamblu. Cât timp defectul este activ, ABS-ul și controlul stabilității pot fi dezactivate; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Modul înlocuit sau reprogramat fără finalizarea configurării"],
+        ["low", "Modul care nu își mai păstrează configurația"]
+      ],
+      "s": [
+        "Unele funcții ale modulului lipsesc sau se comportă ca la alt model"
+      ],
+      "from": "7d983304"
+    },
+    "U2100@airbag": {
+      "t": "Configurarea modulului nu este finalizată",
+      "d": "Unitatea de control airbag (RCM) nu a primit configurația mașinii (datele „as-built” Ford), de obicei după o înlocuire sau o reprogramare la care pasul de configurare a fost sărit sau întrerupt. Procedura Ford este repetarea configurării modulului (PMI) cu un tester de reprezentanță. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Modul înlocuit sau reprogramat fără finalizarea configurării"],
+        ["low", "Modul care nu își mai păstrează configurația"]
+      ],
+      "s": [
+        "Unele funcții ale modulului lipsesc sau se comportă ca la alt model"
+      ],
+      "from": "fd1c031e"
+    },
+    "U2100@climate": {
+      "t": "Configurarea modulului nu este finalizată",
+      "d": "Modulul climatizării nu a primit configurația mașinii (datele „as-built” Ford), de obicei după o înlocuire sau o reprogramare la care pasul de configurare a fost sărit sau întrerupt. Procedura Ford este repetarea configurării modulului (PMI) cu un tester de reprezentanță. Dacă la modul nu s-a lucrat, fișa Ford consideră că nu își mai păstrează configurația și îl înlocuiește.",
+      "c": [
+        ["medium", "Modul înlocuit sau reprogramat fără finalizarea configurării"],
+        ["low", "Modul care nu își mai păstrează configurația"]
+      ],
+      "s": [
+        "Unele funcții ale modulului lipsesc sau se comportă ca la alt model"
+      ],
+      "from": "341e06c4"
+    },
+    "U2100@cluster": {
+      "t": "Configurarea modulului nu este finalizată",
+      "d": "Bordul (instrument cluster) nu a primit configurația mașinii (datele „as-built” Ford), de obicei după o înlocuire sau o reprogramare la care pasul de configurare a fost sărit sau întrerupt. Procedura Ford este repetarea configurării modulului (PMI) cu un tester de reprezentanță. Dacă la modul nu s-a lucrat, fișa Ford consideră că nu își mai păstrează configurația și îl înlocuiește.",
+      "c": [
+        ["medium", "Modul înlocuit sau reprogramat fără finalizarea configurării"],
+        ["low", "Modul care nu își mai păstrează configurația"]
+      ],
+      "s": [
+        "Unele funcții ale modulului lipsesc sau se comportă ca la alt model"
+      ],
+      "from": "ca5d032b"
+    },
+    "U2100@infotainment": {
+      "t": "Configurarea modulului nu este finalizată",
+      "d": "Modulul SYNC (APIM) nu a primit configurația mașinii (datele „as-built” Ford), de obicei după o înlocuire sau o reprogramare la care pasul de configurare a fost sărit sau întrerupt. Procedura Ford este repetarea configurării modulului (PMI) cu un tester de reprezentanță. Dacă la modul nu s-a lucrat, fișa Ford consideră că nu își mai păstrează configurația și îl înlocuiește.",
+      "c": [
+        ["medium", "Modul înlocuit sau reprogramat fără finalizarea configurării"],
+        ["low", "Modul care nu își mai păstrează configurația"]
+      ],
+      "s": [
+        "Unele funcții ale modulului lipsesc sau se comportă ca la alt model"
+      ],
+      "from": "1892b370"
+    },
+    "U2101@climate": {
+      "t": "Configurația modulului nu se potrivește cu mașina",
+      "d": "Configurația pe care o păstrează modulul climatizării nu se potrivește cu această mașină, de obicei după montarea unui modul second-hand sau greșit ori după o programare incompletă. Soluția Ford este repetarea configurării cu datele as-built ale mașinii; dacă la modul nu s-a lucrat, acesta se înlocuiește.",
+      "c": [
+        ["medium", "Modul second-hand sau greșit, ori configurare făcută cu date greșite"],
+        ["low", "Modul care nu își mai păstrează configurația"]
+      ],
+      "s": [
+        "Unele funcții ale modulului lipsesc sau sunt greșite"
+      ],
+      "from": "c5e6c176"
+    },
+    "U2101@cluster": {
+      "t": "Configurația modulului nu se potrivește cu mașina",
+      "d": "Configurația pe care o păstrează bordul (instrument cluster) nu se potrivește cu această mașină, de obicei după montarea unui modul second-hand sau greșit ori după o programare incompletă. Soluția Ford este repetarea configurării cu datele as-built ale mașinii; dacă la modul nu s-a lucrat, acesta se înlocuiește.",
+      "c": [
+        ["medium", "Modul second-hand sau greșit, ori configurare făcută cu date greșite"],
+        ["low", "Modul care nu își mai păstrează configurația"]
+      ],
+      "s": [
+        "Unele funcții ale modulului lipsesc sau sunt greșite"
+      ],
+      "from": "a983be5f"
+    },
+    "U2200@airbag": {
+      "t": "Memoria de configurare a modulului este coruptă",
+      "d": "Unitatea de control airbag (RCM) a constatat că memoria în care își ține configurația este coruptă. Fișa Ford cere un modul nou, configurat apoi cu datele as-built ale mașinii. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Defect intern de memorie al modulului"],
+        ["low", "Programare întreruptă sau cădere de tensiune în timpul programării"]
+      ],
+      "s": [
+        "Martor sau mesaj de avertizare al modulului"
+      ],
+      "from": "3b3b3fed"
+    },
+    "U3000@abs": {
+      "t": "Defect intern al modulului ABS",
+      "d": "U3000 este codul standard pentru „modul de control”; modulul ABS Ford îl folosește pentru un defect în interiorul modulului (tipul 49: electronica internă). Fișa Ford șterge codul și repetă autotestul; dacă revine, se înlocuiește ansamblul modul ABS/HCU. Modulul ABS și unitatea hidraulică (HCU) Ford se înlocuiesc ca un singur ansamblu. Cât timp defectul este activ, ABS-ul și controlul stabilității pot fi dezactivate; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Defect intern al modulului ABS"],
+        ["low", "Defect intermitent care nu revine după ștergere"]
+      ],
+      "s": [
+        "Martorii ABS și control stabilitate aprinși"
+      ],
+      "from": "8441a4f4"
+    },
+    "U3000@airbag": {
+      "t": "Defect intern al unității de control airbag",
+      "d": "U3000 este codul standard pentru „modul de control”; la unitatea airbag Ford (RCM) raportează un defect al unității în sine. La tipul de defect 46 (memoria de calibrare) sau 49 (electronica internă), fișa Ford cere un RCM nou, configurat cu datele as-built ale mașinii; tipul 4A înseamnă că este montată o piesă cu cod greșit. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Defect intern al unității de control airbag"],
+        ["low", "Unitate airbag greșită sau second-hand montată"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "bf10be3f"
+    },
+    "U3000@climate": {
+      "t": "Defect intern al modulului climatizării",
+      "d": "U3000 este codul standard pentru „modul de control”; modulul climatizării Ford îl folosește pentru un defect în interiorul modulului. Fișa Ford pentru un U3000 fără tip de defect cere un modul nou al climatizării.",
+      "c": [
+        ["medium", "Defect intern al modulului climatizării"]
+      ],
+      "s": [
+        "Climatizarea nu funcționează corect"
+      ],
+      "from": "9c934789"
+    },
+    "U3000@cluster": {
+      "t": "Defect intern al bordului",
+      "d": "U3000 este codul standard pentru „modul de control”; bordul Ford îl folosește pentru un defect în interiorul lui (la Fiesta, tipul 41: sumă de control). Fișa Ford șterge codul și repetă autotestul; dacă revine, bordul se înlocuiește.",
+      "c": [
+        ["medium", "Defect intern al bordului"],
+        ["low", "Defect intermitent care nu revine după ștergere"]
+      ],
+      "s": [
+        "Ceasurile, avertizările sau mesajele nu funcționează corect"
+      ],
+      "from": "7d226b6d"
+    },
+    "U3000@infotainment": {
+      "t": "Defect intern al modulului SYNC",
+      "d": "U3000 este codul standard pentru „modul de control”; modulul SYNC Ford (APIM) îl folosește pentru un defect în interiorul modulului. Buletinul Ford 13-6-17 (Fiesta, Focus, Fusion, C-MAX, Escape 2012-2014 și altele cu SYNC, fără MyFord Touch) asociază U3000:04 cu un SYNC lent sau care nu răspunde și îl rezolvă prin actualizarea software-ului APIM. La tipurile 41 și 42 (sumă de control sau memorie), fișa Ford șterge codul și înlocuiește APIM doar dacă revine; tipul 88 (bus off) este o problemă trecătoare de rețea, de obicei cablaj sau baterie descărcată.",
+      "c": [
+        ["medium", "Software SYNC care trebuie actualizat"],
+        ["low", "Defect intern al modulului SYNC"],
+        ["low", "Tensiune scăzută a bateriei sau cablaj deteriorat"]
+      ],
+      "s": [
+        "SYNC lent, parțial sau complet nefuncțional",
+        "Conexiunea cu telefonul se întrerupe"
+      ],
+      "from": "72b9c946"
+    },
+    "U3000@steering": {
+      "t": "Defect intern al modulului servodirecției sau al casetei de direcție",
+      "d": "U3000 este codul standard pentru „modul de control”; modulul servodirecției electrice Ford (PSCM) îl folosește pentru a raporta un defect în interiorul modulului sau al casetei de direcție electrice în care este integrat. Linia tehnică Ford precizează că un U3000:96 care revine înseamnă un defect intern al casetei de direcție electrice, iar caseta se înlocuiește; rechemarea Ford 15S18 (Fusion 2011-2012 și modele înrudite) include mai multe tipuri de U3000 printre codurile care cer o casetă nouă. Fără asistență mașina se poate conduce în continuare, dar volanul cere mult mai mult efort, mai ales la parcare sau la viteză mică.",
+      "c": [
+        ["medium", "Defect intern al casetei de direcție electrice sau al modulului ei"],
+        ["low", "Conector la caseta de direcție slăbit sau decuplat"]
+      ],
+      "s": [
+        "Pierderea asistenței la direcție",
+        "Martor sau mesaj de avertizare pentru direcție"
+      ],
+      "from": "3ed1d8dd"
+    }
+  }
+}

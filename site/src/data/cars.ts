@@ -29,8 +29,11 @@ interface Vehicles { id: string; label: string; makes: string[]; modules: { tx: 
 const standardAddress = (tx: string) => /^7E[0-7]$/i.test(tx);
 
 const packs = new Map<string, number>();
+// <id>.json is a pack or a profile; <id>_<lang>.json is a translation (ids have no "_").
+const isMain = (file: string) => file.endsWith(".json") && !file.includes("_");
+
 for (const file of readdirSync(dataDir + "dtc/brands")) {
-  if (!file.endsWith(".json")) continue;
+  if (!isMain(file)) continue;
   const pack = json("dtc/brands/" + file);
   // Distinct codes: a code the pack explains for two modules ("B1040@airbag") counts once.
   packs.set(pack.brand, new Set(Object.keys(pack.codes).map((k) => k.split("@")[0])).size);
@@ -42,7 +45,7 @@ for (const file of readdirSync(dataDir + "obdb")) {
 }
 
 const all: Brand[] = readdirSync(dataDir + "vehicles")
-  .filter((f) => f.endsWith(".json"))
+  .filter(isMain)
   .map((f) => json("vehicles/" + f) as Vehicles)
   .map((v) => {
     const models: Record<string, string[]> = {};

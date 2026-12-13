@@ -1,0 +1,3 @@
+{
+  "notes": "Modulele de caroserie și șasiu răspund pe adresa cererii + 0x20 (adresarea DDT4All), așa că adaptorului i se spune unde să trimită controlul de flux ISO-TP. Modulele mai vechi folosesc KWP2000 pe CAN, cele noi UDS."
+}

@@ -1,0 +1,1295 @@
+{
+  "label": "pachetul Obdaryn pentru Toyota/Lexus",
+  "codes": {
+    "B1000": {
+      "t": "Defect al unității de control airbag (senzorul central)",
+      "d": "Senzorul central de airbag, adică unitatea de control airbag, a găsit un defect intern. La unele Lexus NX și RX 2015-2017, Toyota a emis o actualizare software pentru un B1000 intermitent memorat în istoric. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul central de airbag"],
+        ["low", "Defect software la unele modele Lexus (există actualizare)"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "52fe78aa"
+    },
+    "B1603": {
+      "t": "Linia senzorului de impact frontal (dreapta) neinițializată",
+      "d": "Unitatea de control airbag nu a putut finaliza inițializarea liniei senzorului de impact frontal din dreapta la pornire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector spre senzorul de impact frontal"],
+        ["low", "Senzorul de impact frontal"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "0cd7de17"
+    },
+    "B1608": {
+      "t": "Linia senzorului de impact frontal (stânga) neinițializată",
+      "d": "Unitatea de control airbag nu a putut finaliza inițializarea liniei senzorului de impact frontal din stânga la pornire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector spre senzorul de impact frontal"],
+        ["low", "Senzorul de impact frontal"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "c480c8f1"
+    },
+    "B1610": {
+      "t": "Defect la senzorul de impact frontal (dreapta)",
+      "d": "Senzorul de impact frontal din dreapta, aflat în fața compartimentului motor, sau circuitul lui are un defect. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul de impact frontal (adesea după avarii sau reparații în față)"],
+        ["medium", "Cablajul sau conectorul senzorului"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "5563a9cb"
+    },
+    "B1612": {
+      "t": "Senzorul de impact frontal (dreapta): fără comunicație",
+      "d": "Unitatea de control airbag a pierdut comunicația cu senzorul de impact frontal din dreapta. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector spre senzorul de impact frontal"],
+        ["low", "Senzorul de impact frontal"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "498c4483"
+    },
+    "B1613": {
+      "t": "Senzorul de impact frontal (dreapta): neinițializat",
+      "d": "Unitatea de control airbag nu a putut finaliza inițializarea pentru senzorul de impact frontal din dreapta. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector spre senzorul de impact frontal"],
+        ["low", "Senzorul de impact frontal"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "7407b080"
+    },
+    "B1615": {
+      "t": "Defect la senzorul de impact frontal (stânga)",
+      "d": "Senzorul de impact frontal din stânga, aflat în fața compartimentului motor, sau circuitul lui are un defect. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul de impact frontal (adesea după avarii sau reparații în față)"],
+        ["medium", "Cablajul sau conectorul senzorului"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "3b7df548"
+    },
+    "B1617": {
+      "t": "Senzorul de impact frontal (stânga): fără comunicație",
+      "d": "Unitatea de control airbag a pierdut comunicația cu senzorul de impact frontal din stânga. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector spre senzorul de impact frontal"],
+        ["low", "Senzorul de impact frontal"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "a9ea494e"
+    },
+    "B1618": {
+      "t": "Senzorul de impact frontal (stânga): neinițializat",
+      "d": "Unitatea de control airbag nu a putut finaliza inițializarea pentru senzorul de impact frontal din stânga. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector spre senzorul de impact frontal"],
+        ["low", "Senzorul de impact frontal"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "12f5ca61"
+    },
+    "B1650": {
+      "t": "Defect la sistemul de clasificare a pasagerului",
+      "d": "Sistemul de sub scaunul pasagerului din față, care decide dacă airbagul pasagerului se poate declanșa, raportează un defect. Diagnostichează sistemul de clasificare propriu-zis; poate avea nevoie și de o calibrare a punctului zero după lucrări la scaun. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablajul sau conectorul de sub scaunul pasagerului"],
+        ["medium", "Senzorul sau calculatorul de clasificare a pasagerului"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "2d6d92b8"
+    },
+    "B1653": {
+      "t": "Defect la circuitul senzorului de poziție al scaunului șoferului",
+      "d": "Senzorul care îi spune unității airbag dacă scaunul șoferului este mult în față are un defect; unitatea îl folosește ca să adapteze declanșarea airbagului șoferului. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablajul sau conectorul de sub scaunul șoferului"],
+        ["medium", "Senzorul de poziție al scaunului"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "07744587"
+    },
+    "B1660": {
+      "t": "Defect la circuitul indicatorului airbag pasager ON/OFF",
+      "d": "Indicatorul care arată dacă airbagul pasagerului din față este activ sau dezactivat are un defect de circuit, așa că nu te poți baza pe ce afișează. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablajul sau conectorul indicatorului"],
+        ["low", "Indicatorul / ansamblul panoului"],
+        ["low", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "5828e873"
+    },
+    "B1800": {
+      "t": "Airbag șofer, circuit de declanșare: scurtcircuit în circuit",
+      "d": "Cele două fire ale circuitului de declanșare pentru airbagul șoferului din volan sunt în scurtcircuit între ele. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablul spiralat (clock spring) din spatele volanului"],
+        ["medium", "Conectorul airbagului din volan"],
+        ["low", "Airbagul șoferului sau unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "e519142a"
+    },
+    "B1801": {
+      "t": "Airbag șofer, circuit de declanșare: circuit întrerupt",
+      "d": "Circuitul de declanșare pentru airbagul șoferului din volan este întrerupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablul spiralat (clock spring) din spatele volanului"],
+        ["medium", "Conectorul airbagului din volan"],
+        ["low", "Airbagul șoferului sau unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "0d5fcf37"
+    },
+    "B1802": {
+      "t": "Airbag șofer, circuit de declanșare: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbagul șoferului din volan este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablul spiralat (clock spring) din spatele volanului"],
+        ["medium", "Conectorul airbagului din volan"],
+        ["low", "Airbagul șoferului sau unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "3b99b603"
+    },
+    "B1803": {
+      "t": "Airbag șofer, circuit de declanșare: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbagul șoferului din volan este în scurtcircuit la tensiunea bateriei. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablul spiralat (clock spring) din spatele volanului"],
+        ["medium", "Conectorul airbagului din volan"],
+        ["low", "Airbagul șoferului sau unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "6707b595"
+    },
+    "B1805": {
+      "t": "Airbag pasager față, circuit de declanșare: scurtcircuit în circuit",
+      "d": "Cele două fire ale circuitului de declanșare pentru airbagul pasagerului din față din bord sunt în scurtcircuit între ele. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector din spatele bordului"],
+        ["low", "Airbagul pasagerului sau unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "7c0af8a1"
+    },
+    "B1806": {
+      "t": "Airbag pasager față, circuit de declanșare: circuit întrerupt",
+      "d": "Circuitul de declanșare pentru airbagul pasagerului din față din bord este întrerupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector din spatele bordului"],
+        ["low", "Airbagul pasagerului sau unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "532f5b80"
+    },
+    "B1807": {
+      "t": "Airbag pasager față, circuit de declanșare: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbagul pasagerului din față din bord este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector din spatele bordului"],
+        ["low", "Airbagul pasagerului sau unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "8e6ebd68"
+    },
+    "B1808": {
+      "t": "Airbag pasager față, circuit de declanșare: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbagul pasagerului din față din bord este în scurtcircuit la tensiunea bateriei. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Cablaj sau conector din spatele bordului"],
+        ["low", "Airbagul pasagerului sau unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "36ba14c6"
+    },
+    "B1861": {
+      "t": "Circuitul de declanșare al airbagului de genunchi al șoferului întrerupt",
+      "d": "Circuitul de declanșare al airbagului de genunchi de sub coloana de direcție este întrerupt. Pentru Lexus IS 2006-2008, Lexus a emis o reparație a cablajului pentru acest cod. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conectorul sau cablajul airbagului de genunchi"],
+        ["low", "Airbagul de genunchi sau unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul SRS (airbag) aprins"
+      ],
+      "from": "8c0c9488"
+    },
+    "B2784": {
+      "t": "Bobina antenei imobilizatorului întreruptă sau în scurtcircuit",
+      "d": "Bobina antenei din jurul contactului (sau al butonului de pornire), care citește cipul cheii, are circuitul întrerupt sau în scurtcircuit, așa că cheia s-ar putea să nu fie recunoscută și motorul să nu pornească.",
+      "c": [
+        ["medium", "Bobina antenei / amplificatorul cheii sau cablajul lor"],
+        ["low", "Unitatea de control a imobilizatorului (transponder)"]
+      ],
+      "s": [
+        "Motorul s-ar putea să nu pornească",
+        "Martorul de securitate se comportă anormal"
+      ],
+      "from": "8d41f417"
+    },
+    "B2799": {
+      "t": "Defect în sistemul imobilizatorului",
+      "d": "Calculatorul motorului și imobilizatorul nu au căzut de acord că există o cheie validă, așa că motorul este blocat la pornire sau se oprește imediat după pornire. Încearcă cheia de rezervă; dacă pornește cu ea, problema este la prima cheie.",
+      "c": [
+        ["medium", "Cheie nerecunoscută (cheie deteriorată sau neînregistrată)"],
+        ["medium", "Cablajul dintre unitatea imobilizatorului și calculatorul motorului"],
+        ["low", "Unitatea de control a imobilizatorului sau calculatorul motorului"]
+      ],
+      "s": [
+        "Motorul nu pornește sau se oprește după o secundă-două",
+        "Martorul de securitate clipește"
+      ],
+      "from": "6e3d1b13"
+    },
+    "C1201": {
+      "t": "Defect în sistemul de control al motorului (VSC dezactivat)",
+      "d": "Calculatorul motorului are un defect propriu, așa că unitatea de control al frânării dezactivează din precauție VSC-ul și controlul tracțiunii: nu se mai poate baza pe reducerea puterii motorului. Codul indică în altă parte; citește și repară întâi codurile de motor, iar acesta dispare de obicei singur după aceea. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Orice cod de motor (P) memorat, de exemplu rateuri sau un defect EVAP"],
+        ["low", "Defect al calculatorului motorului"]
+      ],
+      "s": [
+        "Martorul de motor aprins împreună cu martorul VSC / de derapaj"
+      ],
+      "from": "d2254af5"
+    },
+    "C1203": {
+      "t": "Comunicație invalidă cu calculatorul motorului",
+      "d": "Unitatea de control al frânării nu primește prin rețeaua CAN datele pe care le așteaptă de la calculatorul motorului. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Cablaj sau conectori CAN"],
+        ["low", "Calculatorul motorului sau un calculator nepotrivit montat la înlocuire"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "ee656247"
+    },
+    "C1210": {
+      "t": "Punctul zero pentru senzorul de rotație (yaw) necalibrat",
+      "d": "Unitatea de control al frânării nu are memorat punctul zero pentru senzorul de rotație (yaw). Este normal după înlocuirea unității sau a senzorului, ori după unele lucrări la baterie și geometrie. Un service îl reface cu un tester printr-o calibrare scurtă, cu mașina pe teren plat, oprită și cu volanul drept. C1210 și C1336 apar adesea împreună. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Calibrarea nu a fost făcută după înlocuirea unei piese"],
+        ["low", "Defect al senzorului de rotație / accelerație"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "1a3e6e3b"
+    },
+    "C1223": {
+      "t": "Defect în sistemul de control ABS",
+      "d": "Partea ABS a sistemului de control al frânării raportează un defect, așa că și VSC-ul este dezactivat. Caută alte coduri ABS memorate în același timp; ele arată ce s-a defectat de fapt. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Alt defect ABS, de exemplu un senzor de turație sau tensiune scăzută a bateriei"],
+        ["low", "Unitatea de control al frânării"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "72b5acce"
+    },
+    "C1231": {
+      "t": "Defect la circuitul senzorului de unghi al volanului",
+      "d": "Semnalul de unghi al volanului de care are nevoie controlul stabilității lipsește sau este defect. Senzorul este în coloana de direcție și comunică prin CAN cu unitatea de control al frânării. La unele Camry 2009-2011 cu ABS Bosch, Toyota a actualizat logica unității ABS pentru acest cod. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Senzorul de unghi al volanului sau cablajul lui"],
+        ["medium", "Defect de comunicație CAN"],
+        ["low", "Unitatea de control al frânării"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "ab5682f2"
+    },
+    "C1232": {
+      "t": "Senzorul de decelerație blocat",
+      "d": "Semnalul senzorului care măsoară cât de repede încetinește sau accelerează mașina nu se schimbă cum ar trebui. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Senzorul de rotație / decelerație"],
+        ["medium", "Cablajul sau conectorul senzorului"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "4b950845"
+    },
+    "C1234": {
+      "t": "Defect la senzorul de rotație (yaw)",
+      "d": "Senzorul care îi spune controlului stabilității cât de repede virează mașina dă un semnal defect. Un semnal greșit poate face VSC-ul să frâneze o roată fără motiv, așa că este dezactivat. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Senzorul de rotație (yaw)"],
+        ["medium", "Cablajul sau conectorul senzorului"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj aprins",
+        "Posibile intervenții VSC neașteptate"
+      ],
+      "from": "6ffa0294"
+    },
+    "C1235": {
+      "t": "Corp străin pe senzorul de turație al roții față dreapta",
+      "d": "Semnalul de turație al roții față dreapta arată ca și cum murdărie sau particule metalice s-au lipit de vârful senzorului sau de inelul lui dințat. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Murdărie sau rugină pe vârful senzorului ori pe inelul dințat"],
+        ["medium", "Senzor montat incorect"],
+        ["low", "Cablajul senzorului"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "35775c4e"
+    },
+    "C1236": {
+      "t": "Corp străin pe senzorul de turație al roții față stânga",
+      "d": "Semnalul de turație al roții față stânga arată ca și cum murdărie sau particule metalice s-au lipit de vârful senzorului sau de inelul lui dințat. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Murdărie sau rugină pe vârful senzorului ori pe inelul dințat"],
+        ["medium", "Senzor montat incorect"],
+        ["low", "Cablajul senzorului"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "33f6c9cd"
+    },
+    "C1238": {
+      "t": "Corp străin pe senzorul de turație al roții spate dreapta",
+      "d": "Semnalul de turație al roții spate dreapta arată ca și cum murdărie sau particule metalice s-au lipit de vârful senzorului sau de inelul lui dințat. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Murdărie sau rugină pe vârful senzorului ori pe inelul dințat"],
+        ["medium", "Senzor montat incorect"],
+        ["low", "Cablajul senzorului"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "dfffda4d"
+    },
+    "C1239": {
+      "t": "Corp străin pe senzorul de turație al roții spate stânga",
+      "d": "Semnalul de turație al roții spate stânga arată ca și cum murdărie sau particule metalice s-au lipit de vârful senzorului sau de inelul lui dințat. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Murdărie sau rugină pe vârful senzorului ori pe inelul dințat"],
+        ["medium", "Senzor montat incorect"],
+        ["low", "Cablajul senzorului"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "cb61e1c1"
+    },
+    "C1241": {
+      "t": "Tensiunea de alimentare a unității de frânare în afara limitelor",
+      "d": "Unitatea de control al frânării a măsurat o tensiune de alimentare prea mică (la unele sisteme și prea mare). Verifică bateria și sistemul de încărcare înainte să bănuiești unitatea ABS. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Baterie slabă sau descărcată"],
+        ["medium", "Defect al sistemului de încărcare"],
+        ["low", "Siguranță, conexiune de alimentare sau de masă"]
+      ],
+      "s": [
+        "Martorii ABS și VSC aprinși",
+        "Adesea alte coduri de tensiune scăzută în același timp"
+      ],
+      "from": "15580369"
+    },
+    "C1246": {
+      "t": "Defect la senzorul de presiune din pompa centrală",
+      "d": "Senzorul care măsoară presiunea lichidului de frână dată de pedală are un semnal greșit sau lipsă. Semnalul contactorului stopurilor este comparat cu el, așa că și un contactor defect poate seta acest cod. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Senzorul de presiune (în actuatorul sau servofrâna)"],
+        ["medium", "Contactorul stopurilor sau circuitul lui"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "8758a7d3"
+    },
+    "C1247": {
+      "t": "Defect la senzorul de cursă al pedalei de frână",
+      "d": "La hibridele cu frânare controlată electronic, un senzor măsoară cât de mult se deplasează pedala de frână. Unitatea de control al frânării consideră semnalul lui defect. La Prius 2004-2009, Toyota a constatat că logica de supraveghere era prea sensibilă și a lansat o unitate de control actualizată. Frâna funcționează în continuare, dar asistarea poate fi redusă și pedala se poate simți altfel. Dacă martorul roșu de frână este aprins, verifică mașina înainte să mai circuli.",
+      "c": [
+        ["medium", "Logică de supraveghere prea sensibilă (există unitate actualizată)"],
+        ["medium", "Senzorul de cursă sau cablajul lui"]
+      ],
+      "s": [
+        "Martorii de motor, frână, ABS și VSC aprinși"
+      ],
+      "from": "481cd329"
+    },
+    "C1249": {
+      "t": "Circuitul contactorului stopurilor întrerupt",
+      "d": "Unitatea de control al frânării nu vede semnalul de pedală de frână de la contactorul stopurilor. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Contactorul stopurilor defect sau dereglat"],
+        ["medium", "Siguranța STOP, cablaj sau conector"],
+        ["low", "Becurile stopurilor sau releul stopurilor"]
+      ],
+      "s": [
+        "Martorul VSC / ABS aprins",
+        "Stopurile s-ar putea să nu funcționeze"
+      ],
+      "from": "5f41acb3"
+    },
+    "C1251": {
+      "t": "Circuitul motorului pompei întrerupt",
+      "d": "Motorul electric al pompei din actuatorul de frână (sau al pompei servofrânei, la mașinile cu servofrână hidraulică) are circuitul întrerupt. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Cablajul sau conectorul motorului pompei"],
+        ["medium", "Actuatorul de frână sau ansamblul pompei servofrânei"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "a4c7d9a6"
+    },
+    "C1252": {
+      "t": "Pompa servofrânei funcționează prea mult",
+      "d": "Pompa care ține sub presiune acumulatorul servofrânei a funcționat mai mult decât ar trebui, adică nu reușește să creeze sau să mențină presiunea. La Prius 2011-2015 și la Camry Hybrid 2007-2011, Toyota leagă acest cod, împreună cu C1256 și C1391, de o mică scurgere internă de lichid în servofrână sau în actuator. Frâna funcționează în continuare, dar asistarea poate fi redusă și pedala se poate simți altfel. Dacă martorul roșu de frână este aprins, verifică mașina înainte să mai circuli.",
+      "c": [
+        ["medium", "Scurgere internă în servofrână / actuator"],
+        ["medium", "Pompa servofrânei"],
+        ["low", "Senzorul de presiune al acumulatorului"]
+      ],
+      "s": [
+        "Martorii de frână, ABS și/sau VSC aprinși",
+        "Pompa pornește mai des sau mai mult decât de obicei"
+      ],
+      "from": "3c3068f4"
+    },
+    "C1256": {
+      "t": "Presiune scăzută în acumulatorul de frână",
+      "d": "Presiunea din acumulatorul servofrânei este mai mică decât ar trebui. La Prius 2011-2015, Toyota îl enumeră împreună cu C1252 și C1391 ca semn al unei scurgeri interne în servofrână. Frâna funcționează în continuare, dar asistarea poate fi redusă și pedala se poate simți altfel. Dacă martorul roșu de frână este aprins, verifică mașina înainte să mai circuli.",
+      "c": [
+        ["medium", "Scurgere internă în servofrână / actuator"],
+        ["medium", "Pompa servofrânei"],
+        ["low", "Senzorul de presiune al acumulatorului"]
+      ],
+      "s": [
+        "Martorii de frână, ABS și/sau VSC aprinși",
+        "Pompa pornește mai des sau mai mult decât de obicei"
+      ],
+      "from": "69ad0537"
+    },
+    "C1271": {
+      "t": "Semnal slab de la senzorul de turație față dreapta (mod test)",
+      "d": "La verificarea senzorilor, semnalul de turație al roții față dreapta a fost prea slab. Este un cod din modul de test: apare doar la verificarea senzorilor pe care o face un service cu testerul.",
+      "c": [
+        ["medium", "Senzor prea departe de inelul dințat sau slăbit"],
+        ["medium", "Inel dințat murdar sau deteriorat"],
+        ["low", "Senzor sau cablaj"]
+      ],
+      "s": [
+        "Martorul ABS clipește în modul de test"
+      ],
+      "from": "bbed06e1"
+    },
+    "C1272": {
+      "t": "Semnal slab de la senzorul de turație față stânga (mod test)",
+      "d": "La verificarea senzorilor, semnalul de turație al roții față stânga a fost prea slab. Este un cod din modul de test: apare doar la verificarea senzorilor pe care o face un service cu testerul.",
+      "c": [
+        ["medium", "Senzor prea departe de inelul dințat sau slăbit"],
+        ["medium", "Inel dințat murdar sau deteriorat"],
+        ["low", "Senzor sau cablaj"]
+      ],
+      "s": [
+        "Martorul ABS clipește în modul de test"
+      ],
+      "from": "1257e486"
+    },
+    "C1273": {
+      "t": "Semnal slab de la senzorul de turație spate dreapta (mod test)",
+      "d": "La verificarea senzorilor, semnalul de turație al roții spate dreapta a fost prea slab. Este un cod din modul de test: apare doar la verificarea senzorilor pe care o face un service cu testerul.",
+      "c": [
+        ["medium", "Senzor prea departe de inelul dințat sau slăbit"],
+        ["medium", "Inel dințat murdar sau deteriorat"],
+        ["low", "Senzor sau cablaj"]
+      ],
+      "s": [
+        "Martorul ABS clipește în modul de test"
+      ],
+      "from": "23e3def4"
+    },
+    "C1274": {
+      "t": "Semnal slab de la senzorul de turație spate stânga (mod test)",
+      "d": "La verificarea senzorilor, semnalul de turație al roții spate stânga a fost prea slab. Este un cod din modul de test: apare doar la verificarea senzorilor pe care o face un service cu testerul.",
+      "c": [
+        ["medium", "Senzor prea departe de inelul dințat sau slăbit"],
+        ["medium", "Inel dințat murdar sau deteriorat"],
+        ["low", "Senzor sau cablaj"]
+      ],
+      "s": [
+        "Martorul ABS clipește în modul de test"
+      ],
+      "from": "ae887c30"
+    },
+    "C1275": {
+      "t": "Semnal neregulat de la senzorul de turație față dreapta (mod test)",
+      "d": "La verificarea senzorilor, semnalul de turație al roții față dreapta s-a schimbat anormal. Este un cod din modul de test: apare doar la verificarea senzorilor pe care o face un service cu testerul.",
+      "c": [
+        ["medium", "Inel dințat deteriorat sau murdar"],
+        ["medium", "Montajul senzorului"],
+        ["low", "Senzor sau cablaj"]
+      ],
+      "s": [
+        "Martorul ABS clipește în modul de test"
+      ],
+      "from": "455c6ee8"
+    },
+    "C1276": {
+      "t": "Semnal neregulat de la senzorul de turație față stânga (mod test)",
+      "d": "La verificarea senzorilor, semnalul de turație al roții față stânga s-a schimbat anormal. Este un cod din modul de test: apare doar la verificarea senzorilor pe care o face un service cu testerul.",
+      "c": [
+        ["medium", "Inel dințat deteriorat sau murdar"],
+        ["medium", "Montajul senzorului"],
+        ["low", "Senzor sau cablaj"]
+      ],
+      "s": [
+        "Martorul ABS clipește în modul de test"
+      ],
+      "from": "e91b406b"
+    },
+    "C1277": {
+      "t": "Semnal neregulat de la senzorul de turație spate dreapta (mod test)",
+      "d": "La verificarea senzorilor, semnalul de turație al roții spate dreapta s-a schimbat anormal. Este un cod din modul de test: apare doar la verificarea senzorilor pe care o face un service cu testerul.",
+      "c": [
+        ["medium", "Inel dințat deteriorat sau murdar"],
+        ["medium", "Montajul senzorului"],
+        ["low", "Senzor sau cablaj"]
+      ],
+      "s": [
+        "Martorul ABS clipește în modul de test"
+      ],
+      "from": "09444bcf"
+    },
+    "C1278": {
+      "t": "Semnal neregulat de la senzorul de turație spate stânga (mod test)",
+      "d": "La verificarea senzorilor, semnalul de turație al roții spate stânga s-a schimbat anormal. Este un cod din modul de test: apare doar la verificarea senzorilor pe care o face un service cu testerul.",
+      "c": [
+        ["medium", "Inel dințat deteriorat sau murdar"],
+        ["medium", "Montajul senzorului"],
+        ["low", "Senzor sau cablaj"]
+      ],
+      "s": [
+        "Martorul ABS clipește în modul de test"
+      ],
+      "from": "05b659e1"
+    },
+    "C1290": {
+      "t": "Defect la punctul zero al senzorului de unghi al volanului",
+      "d": "Unghiul citit al volanului nu se potrivește cu direcția reală a mașinii când merge drept. Apare de obicei după o geometrie cu volanul necentrat sau când punctul zero al senzorului de rotație nu a fost calibrat. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Volan necentrat sau geometrie dereglată"],
+        ["medium", "Calibrarea punctului zero nefăcută"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "79529801"
+    },
+    "C1336": {
+      "t": "Punctul zero pentru senzorul de accelerație (decelerație) necalibrat",
+      "d": "Unitatea de control al frânării nu are memorat punctul zero pentru senzorul de accelerație (decelerație). Este normal după înlocuirea unității sau a senzorului, ori după unele lucrări la baterie și geometrie. Un service îl reface cu un tester printr-o calibrare scurtă, cu mașina pe teren plat, oprită și cu volanul drept. C1210 și C1336 apar adesea împreună. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Calibrarea nu a fost făcută după înlocuirea unei piese"],
+        ["low", "Defect al senzorului de rotație / accelerație"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "e0992c91"
+    },
+    "C1380": {
+      "t": "Defect la releul de comandă al stopurilor",
+      "d": "Releul prin care unitatea de control al frânării aprinde stopurile la frânările automate are un defect. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Releul de comandă al stopurilor sau cablajul lui"],
+        ["low", "Circuitul contactorului stopurilor"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "1d6d5ae9"
+    },
+    "C1381": {
+      "t": "Defect la alimentarea senzorului de rotație / accelerație",
+      "d": "Alimentarea senzorului de rotație și accelerație este în afara limitelor. Cât timp acest defect este memorat, unitatea de control al frânării poate dezactiva VSC-ul (controlul stabilității) și controlul tracțiunii, uneori și ABS-ul; frânarea normală funcționează în continuare. Condu cu grijă și verifică mașina.",
+      "c": [
+        ["medium", "Cablajul sau conectorul senzorului"],
+        ["low", "Tensiune scăzută a bateriei"],
+        ["low", "Senzorul de rotație / accelerație"]
+      ],
+      "s": [
+        "Martorul VSC / de derapaj sau martorul ABS aprins"
+      ],
+      "from": "826ce19a"
+    },
+    "C1391": {
+      "t": "Scurgere detectată la acumulatorul de frână",
+      "d": "Unitatea de control al frânării vede presiunea din acumulator scăzând când ar trebui să rămână constantă, ceea ce indică o scurgere de lichid în interiorul servofrânei sau al actuatorului. Toyota a avut programe de suport care acoperă servofrâna și pompa la unele hibride (de exemplu Prius c 2015-2017 și Highlander Hybrid 2014-2016), folosind acest cod ca dovadă. Frâna funcționează în continuare, dar asistarea poate fi redusă și pedala se poate simți altfel. Dacă martorul roșu de frână este aprins, verifică mașina înainte să mai circuli.",
+      "c": [
+        ["medium", "Scurgere internă în servofrână / actuator"],
+        ["low", "Scurgere exterioară de lichid de frână"]
+      ],
+      "s": [
+        "Martorii de frână, ABS și/sau VSC aprinși",
+        "Pompa pornește mai des sau mai mult decât de obicei"
+      ],
+      "from": "c4c86a7e"
+    },
+    "C1511": {
+      "t": "Defect la senzorul de cuplu 1",
+      "d": "Senzorul din coloana de direcție care măsoară cât de tare rotești volanul raportează un defect, așa că servodirecția își limitează sau oprește asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Senzorul de cuplu din coloana de direcție (de obicei se înlocuiește cu coloana)"],
+        ["medium", "Cablajul dintre coloană și unitatea EPS"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "fddf03ef"
+    },
+    "C1512": {
+      "t": "Defect la senzorul de cuplu 2",
+      "d": "Senzorul din coloana de direcție care măsoară cât de tare rotești volanul raportează un defect, așa că servodirecția își limitează sau oprește asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Senzorul de cuplu din coloana de direcție (de obicei se înlocuiește cu coloana)"],
+        ["medium", "Cablajul dintre coloană și unitatea EPS"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "10bb8da4"
+    },
+    "C1513": {
+      "t": "Semnalele senzorului de cuplu nu concordă",
+      "d": "Senzorul din coloana de direcție care măsoară cât de tare rotești volanul raportează un defect, așa că servodirecția își limitează sau oprește asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Senzorul de cuplu din coloana de direcție (de obicei se înlocuiește cu coloana)"],
+        ["medium", "Cablajul dintre coloană și unitatea EPS"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "05fd60bd"
+    },
+    "C1514": {
+      "t": "Defect la alimentarea senzorului de cuplu",
+      "d": "Senzorul din coloana de direcție care măsoară cât de tare rotești volanul raportează un defect, așa că servodirecția își limitează sau oprește asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Senzorul de cuplu din coloana de direcție (de obicei se înlocuiește cu coloana)"],
+        ["medium", "Cablajul dintre coloană și unitatea EPS"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "eb0fcf46"
+    },
+    "C1515": {
+      "t": "Punctul zero al senzorului de cuplu nesetat",
+      "d": "Senzorul de cuplu nu are memorat punctul zero. Este normal după înlocuirea unității EPS sau a coloanei de direcție; un service îl setează cu un tester, cu roțile drepte și fără să atingă volanul. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Calibrarea punctului zero nefăcută după o înlocuire"]
+      ],
+      "s": [
+        "Martorul P/S aprins",
+        "Volanul poate trage sau poate fi inegal stânga-dreapta"
+      ],
+      "from": "4b0c31c8"
+    },
+    "C1516": {
+      "t": "Calibrarea punctului zero al senzorului de cuplu a eșuat",
+      "d": "O calibrare a punctului zero al senzorului de cuplu a început, dar nu s-a încheiat corect, adesea pentru că volanul a fost atins în timpul procedurii. Trebuie repetată. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Calibrare perturbată sau întreruptă"],
+        ["low", "Coloana de direcție (senzorul de cuplu)"]
+      ],
+      "s": [
+        "Martorul P/S aprins"
+      ],
+      "from": "7294711a"
+    },
+    "C1517": {
+      "t": "Semnalul senzorului de cuplu blocat",
+      "d": "Senzorul din coloana de direcție care măsoară cât de tare rotești volanul raportează un defect, așa că servodirecția își limitează sau oprește asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Senzorul de cuplu din coloana de direcție (de obicei se înlocuiește cu coloana)"],
+        ["medium", "Cablajul dintre coloană și unitatea EPS"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "ac4ff4ed"
+    },
+    "C1521": {
+      "t": "Scurtcircuit în circuitul motorului de asistare",
+      "d": "Unitatea EPS a detectat un scurtcircuit în circuitul motorului electric de asistare și oprește asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul sau conectorul dintre unitatea EPS și motor"],
+        ["medium", "Motorul de asistare (parte din coloană)"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "8e576d38"
+    },
+    "C1524": {
+      "t": "Defect la circuitul motorului de asistare",
+      "d": "Unitatea EPS vede o tensiune sau un curent greșit în circuitul motorului electric de asistare și oprește asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul sau conectorul dintre unitatea EPS și motor"],
+        ["medium", "Motorul de asistare (parte din coloană)"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "895c2255"
+    },
+    "C1528": {
+      "t": "Defect la senzorul de unghi de rotație al motorului",
+      "d": "Senzorul care îi spune unității EPS poziția motorului de asistare dă un semnal defect. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul sau conectorul dintre unitatea EPS și motor"],
+        ["medium", "Motorul de asistare (parte din coloană)"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "65ab68fb"
+    },
+    "C1531": {
+      "t": "Defect intern al unității de control EPS",
+      "d": "Unitatea de control a servodirecției a găsit un defect în propria electronică. Verifică alimentarea, masa și conectorii înainte s-o înlocuiești. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Unitatea de control EPS"],
+        ["low", "Conexiune de alimentare sau masă proastă"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "f7eb6192"
+    },
+    "C1532": {
+      "t": "Defect intern al unității de control EPS",
+      "d": "Unitatea de control a servodirecției a găsit un defect în propria electronică. Verifică alimentarea, masa și conectorii înainte s-o înlocuiești. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Unitatea de control EPS"],
+        ["low", "Conexiune de alimentare sau masă proastă"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "f7eb6192"
+    },
+    "C1533": {
+      "t": "Defect la senzorul de temperatură al unității EPS",
+      "d": "Senzorul de temperatură din unitatea servodirecției citește în afara limitelor, așa că asistența este redusă pentru protecția sistemului. Verifică alimentarea, masa și conectorii înainte s-o înlocuiești. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Unitatea de control EPS"],
+        ["low", "Conexiune de alimentare sau masă proastă"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "1e26ec56"
+    },
+    "C1534": {
+      "t": "Defect de memorie (EEPROM) al unității EPS",
+      "d": "Unitatea servodirecției nu își poate citi sau scrie memoria internă. Verifică alimentarea, masa și conectorii înainte s-o înlocuiești. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Unitatea de control EPS"],
+        ["low", "Conexiune de alimentare sau masă proastă"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "dda6f968"
+    },
+    "C1551": {
+      "t": "Defect de tensiune la alimentarea de la contact (IG) EPS",
+      "d": "Unitatea servodirecției a măsurat tensiunea la alimentarea de la contact (IG) în afara limitelor, așa că asistența este redusă. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Siguranța ECU-IG sau cablajul alimentării IG"],
+        ["medium", "Baterie slabă"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "1216a78f"
+    },
+    "C1552": {
+      "t": "Defect de tensiune la alimentarea principală (PIG) EPS",
+      "d": "Unitatea servodirecției a măsurat tensiunea la alimentarea principală (PIG) în afara limitelor, așa că asistența este redusă. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Baterie slabă sau defect la încărcare"],
+        ["medium", "Siguranța EPS sau cablajul alimentării principale"],
+        ["low", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "8628781e"
+    },
+    "C1554": {
+      "t": "Defect la releul de alimentare EPS",
+      "d": "Releul care alimentează motorul de asistare în unitatea EPS nu funcționează corect, așa că asistența se oprește. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Siguranța EPS sau cablajul alimentării principale"],
+        ["medium", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "e4b9975c"
+    },
+    "C1555": {
+      "t": "Releul motorului EPS blocat (lipit)",
+      "d": "Releul motorului din unitatea EPS pare blocat închis, așa că asistența se oprește. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Unitatea de control EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "9a5a57f3"
+    },
+    "C1581": {
+      "t": "Harta de asistare EPS nescrisă",
+      "d": "Unitatea servodirecției nu are memorată harta de asistare pentru această mașină. Se întâmplă când a fost montată o unitate EPS nouă sau de schimb fără încărcarea hărții cu un tester. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Harta de asistare nescrisă după înlocuirea unității EPS"]
+      ],
+      "s": [
+        "Martorul P/S (servodirecție) aprins",
+        "Volan greu"
+      ],
+      "from": "0e3cf54e"
+    },
+    "C2111": {
+      "t": "Senzorul de presiune ID1 nu mai transmite",
+      "d": "Senzorul de presiune înregistrat ca ID1 nu mai transmite. Dacă reîncepe să transmită, codul se șterge. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Senzorul de presiune (valvă și emițător)"],
+        ["low", "Unitatea de control a presiunii"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "a5ab97ec"
+    },
+    "C2112": {
+      "t": "Senzorul de presiune ID2 nu mai transmite",
+      "d": "Senzorul de presiune înregistrat ca ID2 nu mai transmite. Dacă reîncepe să transmită, codul se șterge. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Senzorul de presiune (valvă și emițător)"],
+        ["low", "Unitatea de control a presiunii"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "64566468"
+    },
+    "C2113": {
+      "t": "Senzorul de presiune ID3 nu mai transmite",
+      "d": "Senzorul de presiune înregistrat ca ID3 nu mai transmite. Dacă reîncepe să transmită, codul se șterge. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Senzorul de presiune (valvă și emițător)"],
+        ["low", "Unitatea de control a presiunii"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "078ce7ab"
+    },
+    "C2114": {
+      "t": "Senzorul de presiune ID4 nu mai transmite",
+      "d": "Senzorul de presiune înregistrat ca ID4 nu mai transmite. Dacă reîncepe să transmită, codul se șterge. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Senzorul de presiune (valvă și emițător)"],
+        ["low", "Unitatea de control a presiunii"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "b61c1d4e"
+    },
+    "C2121": {
+      "t": "Niciun semnal de la senzorul de presiune ID1",
+      "d": "Receptorul nu primește semnal de la senzorul de presiune înregistrat ca ID1. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Roată montată fără senzor (de exemplu roțile de iarnă)"],
+        ["medium", "Senzorul de presiune"],
+        ["low", "Interferențe radio, receptorul sau cablajul"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "c362dd5b"
+    },
+    "C2122": {
+      "t": "Niciun semnal de la senzorul de presiune ID2",
+      "d": "Receptorul nu primește semnal de la senzorul de presiune înregistrat ca ID2. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Roată montată fără senzor (de exemplu roțile de iarnă)"],
+        ["medium", "Senzorul de presiune"],
+        ["low", "Interferențe radio, receptorul sau cablajul"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "146f3391"
+    },
+    "C2123": {
+      "t": "Niciun semnal de la senzorul de presiune ID3",
+      "d": "Receptorul nu primește semnal de la senzorul de presiune înregistrat ca ID3. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Roată montată fără senzor (de exemplu roțile de iarnă)"],
+        ["medium", "Senzorul de presiune"],
+        ["low", "Interferențe radio, receptorul sau cablajul"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "c460b38e"
+    },
+    "C2124": {
+      "t": "Niciun semnal de la senzorul de presiune ID4",
+      "d": "Receptorul nu primește semnal de la senzorul de presiune înregistrat ca ID4. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Roată montată fără senzor (de exemplu roțile de iarnă)"],
+        ["medium", "Senzorul de presiune"],
+        ["low", "Interferențe radio, receptorul sau cablajul"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "2ccaf6b0"
+    },
+    "C2141": {
+      "t": "Defect intern la senzorul de presiune ID1",
+      "d": "Senzorul de presiune înregistrat ca ID1 raportează un defect în propria electronică. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Senzorul de presiune (valvă și emițător)"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "52cfa2e1"
+    },
+    "C2142": {
+      "t": "Defect intern la senzorul de presiune ID2",
+      "d": "Senzorul de presiune înregistrat ca ID2 raportează un defect în propria electronică. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Senzorul de presiune (valvă și emițător)"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "429651e1"
+    },
+    "C2143": {
+      "t": "Defect intern la senzorul de presiune ID3",
+      "d": "Senzorul de presiune înregistrat ca ID3 raportează un defect în propria electronică. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Senzorul de presiune (valvă și emițător)"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "e4214b4a"
+    },
+    "C2144": {
+      "t": "Defect intern la senzorul de presiune ID4",
+      "d": "Senzorul de presiune înregistrat ca ID4 raportează un defect în propria electronică. Toyota numerotează senzorii în ordinea în care au fost înregistrați (ID1, ID2, ...), nu după poziția roții, așa că un service identifică roata după ID-urile memorate. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Senzorul de presiune (valvă și emițător)"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "14c399d1"
+    },
+    "C2171": {
+      "t": "ID-urile senzorilor de presiune neînregistrate",
+      "d": "Sistemul de presiune în anvelope nu are memorat niciun ID de senzor, de obicei după înlocuirea unității de control sau montarea unor senzori noi. ID-urile trebuie înregistrate cu un tester. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "ID-uri neînregistrate după înlocuirea senzorilor sau a unității de control"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "f2949480"
+    },
+    "C2176": {
+      "t": "Defect la receptorul de presiune în anvelope",
+      "d": "Receptorul care preia semnalele radio ale senzorilor de presiune, sau legătura lui cu unitatea de control, are un defect. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Cablajul sau conectorul receptorului"],
+        ["medium", "Receptorul"],
+        ["low", "Unitatea de control a presiunii"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "cc9a927c"
+    },
+    "C2177": {
+      "t": "Inițializarea presiunii în anvelope nefinalizată",
+      "d": "După reglarea presiunilor și resetarea sistemului, acesta nu a reușit să învețe noile presiuni în timpul mersului. Reglează presiunile la rece și repetă resetarea. Până la remediere, verifică singur presiunea în anvelope cu un manometru.",
+      "c": [
+        ["medium", "Resetare nefinalizată sau întreruptă"],
+        ["low", "Un senzor nerecepționat în timpul învățării"]
+      ],
+      "s": [
+        "Martorul de presiune în anvelope clipește, apoi rămâne aprins"
+      ],
+      "from": "0eadbdfa"
+    },
+    "P148F": {
+      "t": "Pompa electrică de lichid de răcire se rotește prea repede",
+      "d": "Pompa electrică de lichid de răcire a motorului, la hibridele Toyota, se rotește mai repede decât ar trebui, ceea ce se poate întâmpla când pompează aer pentru că nivelul lichidului este scăzut. La Prius și Prius Prime 2016-2019, Toyota a găsit cauza într-o scurgere la schimbătorul de căldură de pe evacuare. Verifică nivelul doar cu motorul rece.",
+      "c": [
+        ["medium", "Nivel scăzut de lichid de răcire sau o scurgere"],
+        ["low", "Aer în sistemul de răcire după o reparație"],
+        ["low", "Pompa de lichid de răcire"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Nivel scăzut al lichidului de răcire",
+        "Încălzire slabă în habitaclu"
+      ],
+      "from": "7bc86483"
+    },
+    "P1604": {
+      "t": "Defect de pornire (pornire grea sau lungă)",
+      "d": "Calculatorul motorului a observat că motorul a pornit prea greu sau nu a pornit corect. Este un cod de simptom: uită-te la celelalte coduri memorate împreună cu el. Toyota l-a legat de depunerile de carbon din camerele de ardere la iQ 2012-2013 și de o eroare de învățare a calității combustibilului la motoarele V8 flex-fuel.",
+      "c": [
+        ["medium", "Problemă de alimentare (presiune, pompă, injectoare)"],
+        ["medium", "Aer fals sau clapetă murdară"],
+        ["low", "Depuneri de carbon în motor"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Demarorul învârte mult până pornește motorul"
+      ],
+      "from": "691e7d3c"
+    },
+    "P1605": {
+      "t": "Ralanti instabil",
+      "d": "Calculatorul motorului a văzut turația de ralanti scăzând sau devenind instabilă. Este un cod de simptom care apare adesea cu coduri de rateuri sau de amestec, așa că diagnostichează-le întâi pe acelea.",
+      "c": [
+        ["medium", "Rateuri (bujii, bobine de inducție)"],
+        ["medium", "Aer fals sau clapetă murdară"],
+        ["low", "Depuneri de carbon în motor"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Ralanti tremurat sau cu scăderi"
+      ],
+      "from": "94190f27"
+    },
+    "P3000": {
+      "t": "Defect în sistemul de control al bateriei hibride",
+      "d": "Unitatea de control hibrid a memorat acest cod pentru că sistemul bateriei de înaltă tensiune a raportat un defect. Contează codul de informație (subcodul) memorat împreună cu el: cu 123 doar înregistrează că calculatorul bateriei și-a setat propriul cod, așa că citește și repară codurile calculatorului bateriei, nu pe acesta. Un avertisment de hibrid arată că sistemul se protejează; dacă mașina limitează puterea sau nu intră în READY, oprește într-un loc sigur și cere ajutor.",
+      "c": [
+        ["medium", "Defect raportat de calculatorul bateriei de înaltă tensiune"],
+        ["low", "Bateria hibridă sau senzorii ei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Avertisment de sistem hibrid pe afișaj"
+      ],
+      "from": "6c40162d"
+    },
+    "P3004": {
+      "t": "Defect al sursei de înaltă tensiune (invertor hibrid)",
+      "d": "Un defect în interiorul invertorului hibrid, unitatea care transformă energia bateriei pentru motoarele electrice. La Prius 2010-2014 și Prius v 2012-2014, Toyota indică acest cod (singur sau cu P0A94 și P0A1A) ca semn al unui modul de putere defect în invertor, acoperit de o garanție extinsă; verifică la un dealer Toyota. De obicei mașina intră într-un mod de avarie cu putere redusă. Un avertisment de hibrid arată că sistemul se protejează; dacă mașina limitează puterea sau nu intră în READY, oprește într-un loc sigur și cere ajutor.",
+      "c": [
+        ["medium", "Modulul de putere al invertorului (IPM) sau placa de control MG"],
+        ["low", "Cablajul sau conectorii invertorului"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Avertisment de sistem hibrid pe afișaj",
+        "Putere redusă (mod de avarie)"
+      ],
+      "from": "5489d384"
+    },
+    "P3190": {
+      "t": "Putere slabă a motorului",
+      "d": "Sistemul hibrid a constatat că motorul pe benzină dă mai puțină putere decât se așteaptă. Cauza este la motor: aer, combustibil sau aprindere. La Prius 2010-2013 și Prius v 2012-2013, Toyota a găsit un furtun de purjare (EVAP) desprins de la clapeta de accelerație, care producea acest cod împreună cu P0A0F și P3191; la Highlander Hybrid 2017-2018 o actualizare software a motorului rezolvă problema la altitudine mare și căldură.",
+      "c": [
+        ["medium", "Aer fals, de exemplu un furtun de vacuum sau de purjare desprins"],
+        ["medium", "Problemă de alimentare, de exemplu combustibil puțin sau pompă slabă"],
+        ["low", "Filtru de aer sau clapetă murdare"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Accelerare slabă"
+      ],
+      "from": "d0b8f31b"
+    },
+    "P3190@engine": {
+      "t": "Putere slabă a motorului",
+      "d": "Sistemul hibrid a constatat că motorul pe benzină dă mai puțină putere decât se așteaptă. Cauza este la motor: aer, combustibil sau aprindere. La Prius 2010-2013 și Prius v 2012-2013, Toyota a găsit un furtun de purjare (EVAP) desprins de la clapeta de accelerație, care producea acest cod împreună cu P0A0F și P3191; la Highlander Hybrid 2017-2018 o actualizare software a motorului rezolvă problema la altitudine mare și căldură.",
+      "c": [
+        ["medium", "Aer fals, de exemplu un furtun de vacuum sau de purjare desprins"],
+        ["medium", "Problemă de alimentare, de exemplu combustibil puțin sau pompă slabă"],
+        ["low", "Filtru de aer sau clapetă murdare"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Accelerare slabă"
+      ],
+      "from": "d0b8f31b"
+    },
+    "P3190@hybrid": {
+      "t": "Putere slabă a motorului",
+      "d": "Sistemul hibrid a constatat că motorul pe benzină dă mai puțină putere decât se așteaptă. Cauza este la motor: aer, combustibil sau aprindere. La Prius 2010-2013 și Prius v 2012-2013, Toyota a găsit un furtun de purjare (EVAP) desprins de la clapeta de accelerație, care producea acest cod împreună cu P0A0F și P3191; la Highlander Hybrid 2017-2018 o actualizare software a motorului rezolvă problema la altitudine mare și căldură.",
+      "c": [
+        ["medium", "Aer fals, de exemplu un furtun de vacuum sau de purjare desprins"],
+        ["medium", "Problemă de alimentare, de exemplu combustibil puțin sau pompă slabă"],
+        ["low", "Filtru de aer sau clapetă murdare"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Accelerare slabă"
+      ],
+      "from": "d0b8f31b"
+    },
+    "P3191": {
+      "t": "Motorul nu pornește (hibrid)",
+      "d": "Sistemul hibrid a încercat să pornească motorul pe benzină, dar acesta nu a pornit. Mașina poate merge încă puțin pe baterie. Verifică întâi nivelul combustibilului; la Prius 2010-2013 și Prius v 2012-2013 Toyota a găsit și un furtun de purjare (EVAP) desprins de la clapeta de accelerație în spatele acestui cod.",
+      "c": [
+        ["medium", "Alimentare: rezervor gol, pompa sau filtrul de combustibil"],
+        ["medium", "Aer fals, de exemplu un furtun de purjare desprins"],
+        ["low", "Defect de aprindere sau de senzor"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Motorul nu funcționează; mers limitat pe baterie"
+      ],
+      "from": "11cd585a"
+    },
+    "P3191@engine": {
+      "t": "Motorul nu pornește (hibrid)",
+      "d": "Sistemul hibrid a încercat să pornească motorul pe benzină, dar acesta nu a pornit. Mașina poate merge încă puțin pe baterie. Verifică întâi nivelul combustibilului; la Prius 2010-2013 și Prius v 2012-2013 Toyota a găsit și un furtun de purjare (EVAP) desprins de la clapeta de accelerație în spatele acestui cod.",
+      "c": [
+        ["medium", "Alimentare: rezervor gol, pompa sau filtrul de combustibil"],
+        ["medium", "Aer fals, de exemplu un furtun de purjare desprins"],
+        ["low", "Defect de aprindere sau de senzor"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Motorul nu funcționează; mers limitat pe baterie"
+      ],
+      "from": "11cd585a"
+    },
+    "P3191@hybrid": {
+      "t": "Motorul nu pornește (hibrid)",
+      "d": "Sistemul hibrid a încercat să pornească motorul pe benzină, dar acesta nu a pornit. Mașina poate merge încă puțin pe baterie. Verifică întâi nivelul combustibilului; la Prius 2010-2013 și Prius v 2012-2013 Toyota a găsit și un furtun de purjare (EVAP) desprins de la clapeta de accelerație în spatele acestui cod.",
+      "c": [
+        ["medium", "Alimentare: rezervor gol, pompa sau filtrul de combustibil"],
+        ["medium", "Aer fals, de exemplu un furtun de purjare desprins"],
+        ["low", "Defect de aprindere sau de senzor"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Motorul nu funcționează; mers limitat pe baterie"
+      ],
+      "from": "11cd585a"
+    },
+    "P324E": {
+      "t": "Defect intern al controlului invertorului hibrid (MG ECU)",
+      "d": "Un defect în interiorul invertorului hibrid, unitatea care transformă energia bateriei pentru motoarele electrice. La Prius 2010-2014 și Prius v 2012-2014, Toyota indică acest cod (singur sau cu P0A94 și P0A1A) ca semn al unui modul de putere defect în invertor, acoperit de o garanție extinsă; verifică la un dealer Toyota. De obicei mașina intră într-un mod de avarie cu putere redusă. Un avertisment de hibrid arată că sistemul se protejează; dacă mașina limitează puterea sau nu intră în READY, oprește într-un loc sigur și cere ajutor.",
+      "c": [
+        ["medium", "Modulul de putere al invertorului (IPM) sau placa de control MG"],
+        ["low", "Cablajul sau conectorii invertorului"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Avertisment de sistem hibrid pe afișaj",
+        "Putere redusă (mod de avarie)"
+      ],
+      "from": "1e6c988c"
+    }
+  }
+}

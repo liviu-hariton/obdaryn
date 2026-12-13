@@ -10,8 +10,8 @@ Romanian is the first complete translation. Use it as the reference for how much
 |---|---|---|
 | The app's text: every screen, menu, dialog, message, the report and the help | `i18n/obdaryn_<code>.ts` | **Yes.** It is what makes the language appear in Settings. |
 | Generic trouble-code explanations (obdex) | `src/core/data/dtc_generic_<code>.json` | Optional. Without it the explanations stay in English and the app says "Available in English for now". |
-| Brand trouble-code explanations | a `"<code>"` key next to `"en"` in each entry of `src/core/data/dtc/brands/<brand>.json` (built from `tools/brand_packs/<brand>.py`), and `"label_<code>"` at the top | Optional. Missing entries fall back to English. |
-| Module notes in the vehicle profiles | `"notes_<code>"` next to `"notes"` in `src/core/data/vehicles/<brand>.json` | Optional. Falls back to English. |
+| Brand trouble-code explanations | `src/core/data/dtc/brands/<brand>_<code>.json`, one per brand pack | Optional. Missing entries fall back to English. |
+| Module notes in the vehicle profiles | `src/core/data/vehicles/<brand>_<code>.json` (`{"notes": "…"}`), one per profile | Optional. Falls back to English. |
 | The website's download link from the update check | `UpdateChecker::downloadUrl()` in `src/app/UpdateChecker.cpp` | Only when obdaryn.eu has a page in that language. |
 
 `<code>` is a Qt locale code: the language alone (`de`, `fr`, `hu`) unless a regional variant really differs (`pt_BR`).
@@ -52,7 +52,9 @@ Romanian is the first complete translation. Use it as the reference for how much
 
 5. Optional data, in any order:
    - Generic codes: `python3 tools/build_generic_layer.py de de_titles.json [de_full.json ...]` writes `src/core/data/dtc_generic_de.json`. Titles are `{"P0420": "title"}`; full entries also carry `d`, `c` and `s`, and the tool refuses one that drops a cause or a symptom. See `docs/brand-packs.md`.
-   - Brand packs: add a `"de"` text next to `"en"` in the pack source, rebuild the pack, then run `python3 tools/check_brand_pack.py src/core/data/dtc/brands/<brand>.json`. It warns about every entry that lacks a language the pack carries.
+   - Brand packs: create `src/core/data/dtc/brands/<brand>_de.json` as `{"label": "…", "codes": {}}`. `python3 tools/brand_pack_lang.py todo <file>` lists every code with its English text; after translating some, record them with `python3 tools/brand_pack_lang.py stamp <file> <codes…>`. Then run `python3 tools/check_brand_pack.py src/core/data/dtc/brands/<brand>.json`. The file format is in `docs/brand-packs.md` (Translations).
+   - Vehicle notes: copy the `"notes"` of `src/core/data/vehicles/<brand>.json` into `src/core/data/vehicles/<brand>_de.json` as `{"notes": "…"}` and translate it.
+   - Re-run CMake after adding data files (`cmake -S . -B build`), so the new files are compiled in.
 
 6. Run the tests (`ctest --test-dir build`) and send the changes as one pull request.
 
@@ -60,10 +62,13 @@ Romanian is the first complete translation. Use it as the reference for how much
 
 When code adds or changes a text, run `cmake --build build --target Obdaryn_lupdate`. It updates every `.ts` file: new messages are marked unfinished, and texts that no longer exist are removed. Until a message is translated, the app shows the English text.
 
+When a brand pack's English text changes, `python3 tools/check_brand_pack.py` warns about each translated entry whose English changed since it was translated, and `tools/brand_pack_lang.py todo` lists them with the new English text.
+
 ## For developers
 
 - QML: every visible text goes through `qsTr()`. Proper nouns that never change (the name "Obdaryn") are the only exceptions.
 - C++: `tr()` in QObject classes; `QT_TRANSLATE_NOOP` plus `QCoreApplication::translate()` in tables and in `src/core`, which has no QObject strings.
 - Never compare against a language code in code (`language == "ro"`). Look the text up by the current language and fall back to English, as `DtcDatabase` and `ModuleCatalog::notesFor()` do.
+- Data files keep English in the file itself and each other language in a file next to it, `<name>_<code>.json`, with the same keys. No data file has a key named after a language (`"ro"`, `"label_ro"`).
 - Numbers, dates and sorting follow `QLocale()`, which the app sets to the UI language. Use `QLocale().toString()` and `Qt.locale()` instead of formatting by hand.
 - The list of languages and their names comes from `obdaryn::Languages` (`src/core/i18n/Languages.h`).

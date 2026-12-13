@@ -8,7 +8,6 @@
 #include <QJsonObject>
 #include <QList>
 #include <QPair>
-#include <QSet>
 #include <QString>
 #include <QStringList>
 
@@ -56,9 +55,9 @@ struct DtcInfo {
  *    full explanation for others; whatever it lacks stays in English.
  *  - Brand packs (data/dtc/brands/<brand>.json), keyed by the vehicle-profile
  *    id (e.g. "hyundai-kia"). They describe manufacturer-specific codes such as
- *    C1611 or B1650 in English and any other languages the pack carries
- *    ("en", "ro"... keys in each entry), written for Obdaryn from public
- *    sources that each entry lists. Keys are "C1604" or, when the meaning
+ *    C1611 or B1650 in English, written for Obdaryn from public sources that
+ *    each entry lists. Each translation is a separate file next to the pack,
+ *    <brand>_<language>.json (e.g. vag_ro.json), with the same keys. Keys are "C1604" or, when the meaning
  *    differs per module, "C1604@steering". A brand entry is used when the code is
  *    manufacturer-specific, when the generic layer doesn't know it, or when
  *    the entry says "override": true.
@@ -91,8 +90,11 @@ public:
 
     /// Loads an additional generic JSON file (same structure); later files win. Used by tests.
     bool loadFile(const QString &path);
-    /// Loads a brand pack file. Used at start-up and by tests.
+    /// Loads a brand pack file (facts and English text). Used at start-up and by tests.
     bool loadBrandFile(const QString &path);
+    /// Loads a brand pack's translation into `language` (<brand>_<language>.json).
+    /// Used at start-up and by tests.
+    bool loadBrandTranslation(const QString &brand, const QString &language, const QString &path);
     /// Loads a translation layer over the generic codes for `language`
     /// (same structure as dtc_generic_ro.json). Used at start-up and by tests.
     bool loadLayerFile(const QString &language, const QString &path);
@@ -100,19 +102,28 @@ public:
 private:
     DtcDatabase();
     void fillFrom(DtcInfo &info, const QJsonObject &e) const;
+    /// Normalised key of a brand entry: "C1604" or "C1604@steering".
+    static QString brandKey(const QString &key);
+    /// True when a translated entry can replace the English one in full.
+    static bool isCompleteTranslation(const QJsonObject &translated, const QJsonObject &english);
 
     struct BrandPack {
         QString label;
-        QHash<QString, QString> localizedLabels; ///< "ro" → label ("label_ro" in JSON)
         QString brandName;
-        QJsonObject codes;
-        QSet<QString> languages;                 ///< language keys found in the entries
+        QJsonObject codes; ///< key → facts and English text
+    };
+    /// One translation of a brand pack.
+    struct BrandText {
+        QString label;     ///< the pack's name in that language
+        QJsonObject codes; ///< key → t, d, c, s in that language
     };
     QJsonObject m_codes;
     /// Translation layers over the generic codes, by language: "ro" → codes
     /// (a title for each, sometimes the full text).
     QHash<QString, QJsonObject> m_layers;
     QHash<QString, BrandPack> m_brands;
+    /// Brand translations: brand → language → text.
+    QHash<QString, QHash<QString, BrandText>> m_brandTexts;
     QString m_attribution;
 };
 

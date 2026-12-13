@@ -20,14 +20,15 @@ interface RawGeneric extends RawText {
   r?: { difficulty?: string; diy?: boolean; eur?: [number, number] };
   rel?: string[];
 }
-interface RawBrandCode {
+/** A brand pack entry: the facts and the English text. Translations are in
+ *  <brand>_<lang>.json next to the pack, with the same keys. */
+interface RawBrandCode extends RawText {
   module: string;
   confidence: "official" | "two-sources";
   src: { u: string; o?: boolean }[];
   f?: string[];
-  en: RawText;
-  ro?: RawText;
 }
+interface RawBrandText { label?: string; codes: Record<string, RawText> }
 
 /** One code's page, in one language. */
 export interface CodeEntry {
@@ -85,16 +86,26 @@ function genericEntry(code: string, lang: Lang): CodeEntry | undefined {
 
 const capitalise = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
-const packFiles = readdirSync(dataDir + "dtc/brands").filter((f) => f.endsWith(".json")).sort();
+// <brand>.json is a pack; <brand>_<lang>.json is its translation (brand ids have no "_").
+const packFiles = readdirSync(dataDir + "dtc/brands").filter((f) => f.endsWith(".json") && !f.includes("_")).sort();
 const rawPacks = packFiles.map((f) => read("dtc/brands/" + f));
+const brandRo = (brand: string): RawBrandText => read(`dtc/brands/${brand}_ro.json`);
+const rawPacksRo = new Map<string, RawBrandText>(rawPacks.map((p) => [p.brand as string, brandRo(p.brand)]));
+
+/** The translated entry when it is whole (same number of causes and symptoms), as the app requires. */
+function wholeTranslation(en: RawText, t?: RawText): RawText | undefined {
+  if (!t?.t || !t.d) return undefined;
+  if ((t.c ?? []).length !== (en.c ?? []).length || (t.s ?? []).length !== (en.s ?? []).length) return undefined;
+  return t;
+}
 
 /** The brand packs, in the order the cars page lists brands. */
 export const packs: Pack[] = rawPacks
   .map((p) => ({
     id: p.brand as string,
     // The pack labels read "Obdaryn's Ford pack"; the pages name just the brand.
-    label: { en: brandName(p.label), ro: capitalise(brandName(p.label_ro)) },
-    phrase: { en: p.label as string, ro: p.label_ro as string },
+    label: { en: brandName(p.label), ro: capitalise(brandName(rawPacksRo.get(p.brand)!.label!)) },
+    phrase: { en: p.label as string, ro: rawPacksRo.get(p.brand)!.label! },
     count: new Set(Object.keys(p.codes).map((k) => k.split("@")[0])).size,
   }))
   .sort((a, b) => a.label.en.localeCompare(b.label.en));
@@ -107,7 +118,7 @@ function brandEntries(lang: Lang): CodeEntry[] {
   const out: CodeEntry[] = [];
   for (const p of rawPacks) {
     for (const [key, raw] of Object.entries(p.codes as Record<string, RawBrandCode>)) {
-      const text = lang === "ro" ? raw.ro : raw.en;
+      const text = lang === "ro" ? wholeTranslation(raw, rawPacksRo.get(p.brand)!.codes[key]) : raw;
       if (!text?.d) continue;
       const [code, module] = key.split("@");
       out.push({

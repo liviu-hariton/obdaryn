@@ -1,0 +1,3 @@
+{
+  "notes": "Modulele de dinainte de 2016 folosesc mai ales KWP2000 pe CAN (0x18 / 0x21); cele noi UDS (0x19 / 0x22). Fiecare răspuns vine pe adresa cererii + 8."
+}

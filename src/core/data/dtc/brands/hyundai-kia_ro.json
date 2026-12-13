@@ -1,0 +1,2242 @@
+{
+  "label": "pachetul Obdaryn pentru Hyundai/Kia",
+  "codes": {
+    "B1101": {
+      "t": "Tensiune de alimentare a unității airbag prea mare",
+      "d": "Unitatea de control airbag a măsurat peste aproximativ 16 V. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Supratensiune de la sistemul de încărcare"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "f5d0a81e"
+    },
+    "B1102": {
+      "t": "Tensiune de alimentare a unității airbag prea mică",
+      "d": "Unitatea de control airbag a măsurat sub aproximativ 9 V. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Baterie slabă sau defect la încărcare"],
+        ["medium", "Conexiune de alimentare sau masă proastă"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "9e79d6e4"
+    },
+    "B1208": {
+      "t": "Senzor poziție clapetă recirculare: întrerupt sau semnal mic",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "d41b9582"
+    },
+    "B1209": {
+      "t": "Senzor poziție clapetă recirculare: scurtcircuit sau semnal mare",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "40cfa5c9"
+    },
+    "B1233": {
+      "t": "Senzor temperatură habitaclu: scurtcircuit sau semnal mic",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "dfe5ee85"
+    },
+    "B1234": {
+      "t": "Senzor temperatură habitaclu: întrerupt sau semnal mare",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "a6e0342b"
+    },
+    "B1237": {
+      "t": "Senzor temperatură exterioară: scurtcircuit sau semnal mic",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "8fafb23a"
+    },
+    "B1238": {
+      "t": "Senzor temperatură exterioară: întrerupt sau semnal mare",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "689acd21"
+    },
+    "B1241": {
+      "t": "Senzor temperatură evaporator: scurtcircuit sau semnal mic",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "e667f9ab"
+    },
+    "B1242": {
+      "t": "Senzor temperatură evaporator: întrerupt sau semnal mare",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "7137a84b"
+    },
+    "B1245": {
+      "t": "Senzor poziție clapetă amestec temperatură (șofer): întrerupt sau semnal mic",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "19e46061"
+    },
+    "B1246": {
+      "t": "Senzor poziție clapetă amestec temperatură (șofer): scurtcircuit sau semnal mare",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "2a42b4bd"
+    },
+    "B1249": {
+      "t": "Senzor poziție clapetă distribuție aer (șofer): întrerupt sau semnal mic",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "8627ae62"
+    },
+    "B1250": {
+      "t": "Senzor poziție clapetă distribuție aer (șofer): scurtcircuit sau semnal mare",
+      "d": "Climatizarea automată a găsit un defect la unul dintre senzori sau la un senzor de poziție a clapetelor. Funcționează în continuare cu o valoare de rezervă, dar temperatura sau direcția aerului s-ar putea să nu urmeze setările.",
+      "c": [
+        ["medium", "Senzorul sau actuatorul"],
+        ["medium", "Cablaj sau conector din spatele bordului"]
+      ],
+      "s": [
+        "Temperatura sau fluxul de aer nu răspund cum sunt setate"
+      ],
+      "from": "8ba8da01"
+    },
+    "B1328": {
+      "t": "Senzor de impact frontal (partea șofer): defect de senzor",
+      "d": "Senzorul de impact frontal din partea șofer raportează un defect intern. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul"],
+        ["medium", "Cablajul sau conectorul senzorului (avarie în față)"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "13b87ead"
+    },
+    "B1329": {
+      "t": "Senzor de impact frontal (partea șofer): defect de comunicație",
+      "d": "Senzorul de impact frontal din partea șofer nu comunică corect cu unitatea airbag. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul"],
+        ["medium", "Cablajul sau conectorul senzorului (avarie în față)"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "5eb01fa6"
+    },
+    "B1333": {
+      "t": "Senzor de impact frontal (partea pasager): defect de senzor",
+      "d": "Senzorul de impact frontal din partea pasager raportează un defect intern. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul"],
+        ["medium", "Cablajul sau conectorul senzorului (avarie în față)"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "3c903117"
+    },
+    "B1334": {
+      "t": "Senzor de impact frontal (partea pasager): defect de comunicație",
+      "d": "Senzorul de impact frontal din partea pasager nu comunică corect cu unitatea airbag. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul"],
+        ["medium", "Cablajul sau conectorul senzorului (avarie în față)"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "b8e208a8"
+    },
+    "B1346": {
+      "t": "Airbag frontal șofer, treapta 1: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru airbag frontal șofer, treapta 1. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Spirala (clock spring) din spatele volanului (garanție extinsă la Elantra 2011-2014)"],
+        ["medium", "Conectorul airbagului"],
+        ["low", "Modulul airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "f8eea851"
+    },
+    "B1347": {
+      "t": "Airbag frontal șofer, treapta 1: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru airbag frontal șofer, treapta 1. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Spirala (clock spring) din spatele volanului (garanție extinsă la Elantra 2011-2014)"],
+        ["medium", "Conectorul airbagului"],
+        ["low", "Modulul airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "fa43402c"
+    },
+    "B1348": {
+      "t": "Airbag frontal șofer, treapta 1: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbag frontal șofer, treapta 1. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Spirala (clock spring) din spatele volanului (garanție extinsă la Elantra 2011-2014)"],
+        ["medium", "Conectorul airbagului"],
+        ["low", "Modulul airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "004c08e6"
+    },
+    "B1349": {
+      "t": "Airbag frontal șofer, treapta 1: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbag frontal șofer, treapta 1. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Spirala (clock spring) din spatele volanului (garanție extinsă la Elantra 2011-2014)"],
+        ["medium", "Conectorul airbagului"],
+        ["low", "Modulul airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "1f3c9586"
+    },
+    "B1352": {
+      "t": "Airbag frontal pasager, treapta 1: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru airbag frontal pasager, treapta 1. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "a9a069ba"
+    },
+    "B1353": {
+      "t": "Airbag frontal pasager, treapta 1: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru airbag frontal pasager, treapta 1. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "b3558f65"
+    },
+    "B1354": {
+      "t": "Airbag frontal pasager, treapta 1: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbag frontal pasager, treapta 1. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "f6d8641c"
+    },
+    "B1355": {
+      "t": "Airbag frontal pasager, treapta 1: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbag frontal pasager, treapta 1. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "81ab1c63"
+    },
+    "B1361": {
+      "t": "Pretensioner centură șofer: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru pretensioner centură șofer. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "ca699d76"
+    },
+    "B1362": {
+      "t": "Pretensioner centură șofer: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru pretensioner centură șofer. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "a9ed36dd"
+    },
+    "B1363": {
+      "t": "Pretensioner centură șofer: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru pretensioner centură șofer. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "ce5911fc"
+    },
+    "B1364": {
+      "t": "Pretensioner centură șofer: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru pretensioner centură șofer. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "8cc3da92"
+    },
+    "B1367": {
+      "t": "Pretensioner centură pasager: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru pretensioner centură pasager. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "3b8d65d1"
+    },
+    "B1368": {
+      "t": "Pretensioner centură pasager: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru pretensioner centură pasager. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "8be5117c"
+    },
+    "B1369": {
+      "t": "Pretensioner centură pasager: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru pretensioner centură pasager. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "d6792b76"
+    },
+    "B136A": {
+      "t": "Pretensioner centură pasager: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru pretensioner centură pasager. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "f511aaa3"
+    },
+    "B1378": {
+      "t": "Airbag lateral scaun șofer: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru airbag lateral scaun șofer. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "9a77181f"
+    },
+    "B1379": {
+      "t": "Airbag lateral scaun șofer: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru airbag lateral scaun șofer. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "f43fe465"
+    },
+    "B137A": {
+      "t": "Airbag lateral scaun șofer: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbag lateral scaun șofer. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "c6382d36"
+    },
+    "B137B": {
+      "t": "Airbag lateral scaun șofer: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbag lateral scaun șofer. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "627c22c2"
+    },
+    "B1382": {
+      "t": "Airbag lateral scaun pasager: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru airbag lateral scaun pasager. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "89db1373"
+    },
+    "B1383": {
+      "t": "Airbag lateral scaun pasager: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru airbag lateral scaun pasager. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "b0296b92"
+    },
+    "B1384": {
+      "t": "Airbag lateral scaun pasager: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbag lateral scaun pasager. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "b6826894"
+    },
+    "B1385": {
+      "t": "Airbag lateral scaun pasager: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbag lateral scaun pasager. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "c62dc85f"
+    },
+    "B1395": {
+      "t": "Circuite de declanșare airbag interconectate",
+      "d": "Două circuite de declanșare a airbagurilor sunt conectate electric între ele. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Cablaj deteriorat sau conector montat greșit"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "440451a3"
+    },
+    "B1400": {
+      "t": "Senzor de impact lateral (partea șofer): defect de senzor",
+      "d": "Senzorul de impact lateral din partea șofer raportează un defect intern. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul"],
+        ["medium", "Cablaj sau conector în stâlpul ușii"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "889e7f34"
+    },
+    "B1403": {
+      "t": "Senzor de impact lateral (partea pasager): defect de senzor",
+      "d": "Senzorul de impact lateral din partea pasager raportează un defect intern. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul"],
+        ["medium", "Cablaj sau conector în stâlpul ușii"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "b1f837f9"
+    },
+    "B1409": {
+      "t": "Senzor de impact lateral (partea șofer): defect de comunicație",
+      "d": "Senzorul de impact lateral din partea șofer nu comunică corect cu unitatea airbag. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul"],
+        ["medium", "Cablaj sau conector în stâlpul ușii"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "2fc64151"
+    },
+    "B1410": {
+      "t": "Senzor de impact lateral (partea pasager): defect de comunicație",
+      "d": "Senzorul de impact lateral din partea pasager nu comunică corect cu unitatea airbag. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul"],
+        ["medium", "Cablaj sau conector în stâlpul ușii"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "eab05d95"
+    },
+    "B1473": {
+      "t": "Airbag cortină partea șoferului: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru airbag cortină partea șoferului. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "090f228f"
+    },
+    "B1474": {
+      "t": "Airbag cortină partea șoferului: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru airbag cortină partea șoferului. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "f3de21b9"
+    },
+    "B1475": {
+      "t": "Airbag cortină partea șoferului: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbag cortină partea șoferului. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "1f6c5e6e"
+    },
+    "B1476": {
+      "t": "Airbag cortină partea șoferului: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbag cortină partea șoferului. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "dffabcba"
+    },
+    "B1477": {
+      "t": "Airbag cortină partea pasagerului: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru airbag cortină partea pasagerului. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "37e4e093"
+    },
+    "B1478": {
+      "t": "Airbag cortină partea pasagerului: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru airbag cortină partea pasagerului. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "e7dd1e3f"
+    },
+    "B1479": {
+      "t": "Airbag cortină partea pasagerului: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbag cortină partea pasagerului. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "ad90f212"
+    },
+    "B147A": {
+      "t": "Airbag cortină partea pasagerului: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbag cortină partea pasagerului. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "79b3fdfe"
+    },
+    "B1481": {
+      "t": "Airbag frontal șofer, treapta 2: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru airbag frontal șofer, treapta 2. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Spirala (clock spring) din spatele volanului (garanție extinsă la Elantra 2011-2014)"],
+        ["medium", "Conectorul airbagului"],
+        ["low", "Modulul airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "dc61a6d4"
+    },
+    "B1482": {
+      "t": "Airbag frontal șofer, treapta 2: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru airbag frontal șofer, treapta 2. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Spirala (clock spring) din spatele volanului (garanție extinsă la Elantra 2011-2014)"],
+        ["medium", "Conectorul airbagului"],
+        ["low", "Modulul airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "3de707c8"
+    },
+    "B1483": {
+      "t": "Airbag frontal șofer, treapta 2: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbag frontal șofer, treapta 2. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Spirala (clock spring) din spatele volanului (garanție extinsă la Elantra 2011-2014)"],
+        ["medium", "Conectorul airbagului"],
+        ["low", "Modulul airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "40c625ae"
+    },
+    "B1484": {
+      "t": "Airbag frontal șofer, treapta 2: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbag frontal șofer, treapta 2. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Spirala (clock spring) din spatele volanului (garanție extinsă la Elantra 2011-2014)"],
+        ["medium", "Conectorul airbagului"],
+        ["low", "Modulul airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "d27a9895"
+    },
+    "B1485": {
+      "t": "Airbag frontal pasager, treapta 2: rezistență prea mare",
+      "d": "Circuitul de declanșare pentru airbag frontal pasager, treapta 2. Rezistența circuitului este prea mare, ca la un conector slăbit sau un fir rupt. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "37c1d8a6"
+    },
+    "B1486": {
+      "t": "Airbag frontal pasager, treapta 2: rezistență prea mică",
+      "d": "Circuitul de declanșare pentru airbag frontal pasager, treapta 2. Rezistența circuitului este prea mică, ca la un scurtcircuit între cele două fire. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "4c736600"
+    },
+    "B1487": {
+      "t": "Airbag frontal pasager, treapta 2: scurtcircuit la masă",
+      "d": "Circuitul de declanșare pentru airbag frontal pasager, treapta 2. Circuitul este în scurtcircuit la masă. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "a284d6ee"
+    },
+    "B1488": {
+      "t": "Airbag frontal pasager, treapta 2: scurtcircuit la plus",
+      "d": "Circuitul de declanșare pentru airbag frontal pasager, treapta 2. Circuitul este în scurtcircuit la o tensiune de alimentare. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Conector (adesea sub scaun sau după ornamente)"],
+        ["medium", "Cablaj"],
+        ["low", "Airbagul sau pretensionatorul propriu-zis"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "f7c72fcd"
+    },
+    "B1511": {
+      "t": "Contactul cataramei centurii șofer: circuit întrerupt sau scurtcircuit la plus",
+      "d": "Unitatea airbag folosește contactul cataramei ca să știe dacă centura este cuplată. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Contactul cataramei sau conectorul de sub scaun"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "f7d06649"
+    },
+    "B1512": {
+      "t": "Contactul cataramei centurii șofer: scurtcircuit la masă",
+      "d": "Unitatea airbag folosește contactul cataramei ca să știe dacă centura este cuplată. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Contactul cataramei sau conectorul de sub scaun"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "7d30ecd0"
+    },
+    "B1513": {
+      "t": "Contactul cataramei centurii pasager: circuit întrerupt sau scurtcircuit la plus",
+      "d": "Unitatea airbag folosește contactul cataramei ca să știe dacă centura este cuplată. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Contactul cataramei sau conectorul de sub scaun"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "e2384f42"
+    },
+    "B1514": {
+      "t": "Contactul cataramei centurii pasager: scurtcircuit la masă",
+      "d": "Unitatea airbag folosește contactul cataramei ca să știe dacă centura este cuplată. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Contactul cataramei sau conectorul de sub scaun"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "4a37557d"
+    },
+    "B1515": {
+      "t": "Contactul cataramei centurii șofer: contact defect",
+      "d": "Unitatea airbag folosește contactul cataramei ca să știe dacă centura este cuplată. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Contactul cataramei sau conectorul de sub scaun"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "8b57d959"
+    },
+    "B1516": {
+      "t": "Contactul cataramei centurii pasager: contact defect",
+      "d": "Unitatea airbag folosește contactul cataramei ca să știe dacă centura este cuplată. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Contactul cataramei sau conectorul de sub scaun"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "2d9301b4"
+    },
+    "B1602": {
+      "t": "Eroare de comunicație pe CAN-ul de caroserie",
+      "d": "Un modul din rețeaua CAN de caroserie (calculatorul de caroserie, smart key, bord...) raportează erori de comunicație. Un modul care ține rețeaua trează poate descărca bateria peste noapte.",
+      "c": [
+        ["medium", "Cablajul CAN de caroserie"],
+        ["medium", "Un modul defect din rețeaua de caroserie"]
+      ],
+      "s": [
+        "Bateria descărcată după staționare",
+        "Funcții de caroserie care se comportă ciudat"
+      ],
+      "from": "8f508f23"
+    },
+    "B1603": {
+      "t": "CAN bus-off pe rețeaua de caroserie",
+      "d": "Un modul s-a deconectat din rețeaua CAN de caroserie. La mașinile cu smart key, o unitate smart key defectă poate provoca și nepornirea cu mesajul „cheie nedetectată”.",
+      "c": [
+        ["medium", "Cablajul CAN de caroserie"],
+        ["medium", "Unitatea smart key sau alt modul de caroserie"]
+      ],
+      "s": [
+        "Descărcarea bateriei",
+        "Posibilă nepornire la mașinile cu smart key"
+      ],
+      "from": "9e5de0d3"
+    },
+    "B1620": {
+      "t": "Defect intern al unității de control airbag",
+      "d": "Unitatea de control airbag a găsit un defect propriu și trebuie înlocuită. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "Unitatea de control airbag"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "6d5b0d63"
+    },
+    "B1650": {
+      "t": "Impact frontal înregistrat (treapta 1 declanșată)",
+      "d": "Unitatea airbag a înregistrat un impact frontal în care s-a declanșat prima treaptă. Datele de impact nu se pot șterge: unitatea trebuie înlocuită, împreună cu toate componentele declanșate. La o mașină second-hand, îți spune că a fost implicată într-un accident. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "A avut loc un impact"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "d95f5a9f"
+    },
+    "B1651": {
+      "t": "Impact lateral înregistrat (partea șoferului)",
+      "d": "Unitatea airbag a înregistrat un impact lateral pe partea șoferului. Datele de impact nu se pot șterge: unitatea trebuie înlocuită, împreună cu toate componentele declanșate. La o mașină second-hand, îți spune că a fost implicată într-un accident. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "A avut loc un impact"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "51a3d1c4"
+    },
+    "B1652": {
+      "t": "Impact lateral înregistrat (partea pasagerului)",
+      "d": "Unitatea airbag a înregistrat un impact lateral pe partea pasagerului. Datele de impact nu se pot șterge: unitatea trebuie înlocuită, împreună cu toate componentele declanșate. La o mașină second-hand, îți spune că a fost implicată într-un accident. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "A avut loc un impact"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "b7a1802c"
+    },
+    "B1670": {
+      "t": "Impact frontal înregistrat (ambele trepte declanșate)",
+      "d": "Unitatea airbag a înregistrat un impact frontal în care s-au declanșat ambele trepte. Datele de impact nu se pot șterge: unitatea trebuie înlocuită, împreună cu toate componentele declanșate. La o mașină second-hand, îți spune că a fost implicată într-un accident. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["high", "A avut loc un impact"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "2ee1532a"
+    },
+    "B1763": {
+      "t": "Defect al unității de detectare a pasagerului",
+      "d": "Unitatea care detectează dacă cineva stă pe scaunul pasagerului (ca să activeze sau să dezactiveze airbagul pasagerului) raportează un defect. Nu toate modelele o au. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Unitatea de detectare sau cablajul ei"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "0225e64f"
+    },
+    "B1764": {
+      "t": "Defect al senzorului de ocupare din scaunul pasagerului",
+      "d": "Senzorul din perna scaunului pasagerului raportează un defect. Nu toate modelele îl au. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Senzorul din scaun"],
+        ["medium", "Cablajul scaunului"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "dcfe823b"
+    },
+    "B1978": {
+      "t": "Defect la blocajul electronic al volanului",
+      "d": "La mașinile cu pornire din buton și blocaj electronic al coloanei de direcție, blocajul raportează un defect sau starea blocat/deblocat nu corespunde.",
+      "c": [
+        ["medium", "Unitatea de blocare a volanului"],
+        ["low", "Cablaj"]
+      ],
+      "s": [
+        "Posibilă nepornire",
+        "Volanul rămâne blocat"
+      ],
+      "from": "7c4fe9b2"
+    },
+    "B2406": {
+      "t": "Defect la motorul clapetei de amestec temperatură (șofer)",
+      "d": "Un motor de clapetă al climatizării nu ajunge în poziția comandată. Un clicăit din spatele bordului indică adesea un pinion de actuator rupt.",
+      "c": [
+        ["high", "Motorul actuatorului sau pinioanele lui"],
+        ["medium", "Clapetă sau tijă blocată"],
+        ["low", "Cablaj"]
+      ],
+      "s": [
+        "Clicăit în spatele bordului",
+        "Temperatura sau direcția aerului blocate"
+      ],
+      "from": "8a7dbdc3"
+    },
+    "B2408": {
+      "t": "Defect la motorul clapetei de recirculare",
+      "d": "Un motor de clapetă al climatizării nu ajunge în poziția comandată. Un clicăit din spatele bordului indică adesea un pinion de actuator rupt.",
+      "c": [
+        ["high", "Motorul actuatorului sau pinioanele lui"],
+        ["medium", "Clapetă sau tijă blocată"],
+        ["low", "Cablaj"]
+      ],
+      "s": [
+        "Clicăit în spatele bordului",
+        "Temperatura sau direcția aerului blocate"
+      ],
+      "from": "4812f2b0"
+    },
+    "B2409": {
+      "t": "Defect la motorul clapetei de distribuție a aerului (șofer)",
+      "d": "Un motor de clapetă al climatizării nu ajunge în poziția comandată. Un clicăit din spatele bordului indică adesea un pinion de actuator rupt.",
+      "c": [
+        ["high", "Motorul actuatorului sau pinioanele lui"],
+        ["medium", "Clapetă sau tijă blocată"],
+        ["low", "Cablaj"]
+      ],
+      "s": [
+        "Clicăit în spatele bordului",
+        "Temperatura sau direcția aerului blocate"
+      ],
+      "from": "246a57e5"
+    },
+    "B2500": {
+      "t": "Defect la circuitul martorului airbag",
+      "d": "Circuitul martorului airbag este în scurtcircuit, așa că martorul s-ar putea să nu te poată avertiza. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Circuitul martorului din bord sau cablajul"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "4cf35d75"
+    },
+    "B2502": {
+      "t": "Defect la indicatorul ON/OFF al airbagului pasager",
+      "d": "Indicatorul care arată dacă airbagul pasagerului este activ are un defect de circuit. Cât timp un defect de airbag este memorat, airbagul sau pretensionatorul afectat s-ar putea să nu se declanșeze la impact. Repară-l înainte să te bazezi pe el. Nu măsura niciodată conectorii de airbag cu un aparat: poate declanșa airbagul.",
+      "c": [
+        ["medium", "Circuitul indicatorului"]
+      ],
+      "s": [
+        "Martorul airbag aprins"
+      ],
+      "from": "94b9b735"
+    },
+    "C1101": {
+      "t": "Tensiune de alimentare ABS/ESC prea mare",
+      "d": "Unitatea ABS/ESC a măsurat o tensiune de alimentare prea mare, de obicei din cauza unui defect la încărcare. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Regulatorul de tensiune al alternatorului defect (supraîncărcare)"],
+        ["low", "Pornire cu cabluri sau încărcător conectat cu motorul pornit"]
+      ],
+      "s": [
+        "Martorul ABS/ESC aprins"
+      ],
+      "from": "148ec01d"
+    },
+    "C1102": {
+      "t": "Tensiune de alimentare ABS/ESC prea mică",
+      "d": "Unitatea ABS/ESC a măsurat o tensiune de alimentare prea mică. Cauzele obișnuite sunt o baterie slabă, o masă proastă sau un defect la încărcare. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Baterie slabă sau descărcată"],
+        ["medium", "Defect al sistemului de încărcare"],
+        ["low", "Conexiune de masă sau de alimentare oxidată"]
+      ],
+      "s": [
+        "Martorul ABS/ESC aprins",
+        "Apare adesea împreună cu alte coduri de tensiune scăzută"
+      ],
+      "from": "744aeb12"
+    },
+    "C1102@steering": {
+      "t": "Problemă la tensiunea de alimentare a servodirecției",
+      "d": "Unitatea servodirecției a măsurat o tensiune de alimentare în afara domeniului de lucru. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Baterie slabă sau defect la încărcare"],
+        ["medium", "Conexiune de alimentare sau masă proastă"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "5c146acb"
+    },
+    "C1112": {
+      "t": "Defect la tensiunea de alimentare a senzorilor ESC",
+      "d": "Tensiunea pe care unitatea ESC o furnizează senzorilor săi este în afara limitelor. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Senzor sau cablaj de senzor scurtcircuitat"],
+        ["low", "Defect intern al unității ESC"]
+      ],
+      "s": [
+        "Martorul ABS/ESC aprins"
+      ],
+      "from": "523f00cc"
+    },
+    "C1112@steering": {
+      "t": "Defect la alimentarea senzorului de cuplu",
+      "d": "Alimentarea senzorului de cuplu al direcției este în afara limitelor. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Cablaj sau conector între senzorul de cuplu și unitate"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "6f68e5a1"
+    },
+    "C1200": {
+      "t": "Senzor de turație roată față stânga: circuit întrerupt sau în scurtcircuit",
+      "d": "Circuitul electric al senzorului de turație al roții față stânga este întrerupt sau în scurtcircuit. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["high", "Fir sau conector al senzorului deteriorat (frecare, coroziune)"],
+        ["medium", "Senzor defect"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "799fc3f5"
+    },
+    "C1201": {
+      "t": "Senzor de turație roată față stânga: semnal în afara limitelor sau intermitent",
+      "d": "Semnalul senzorului de turație al roții față stânga este în afara limitelor sau intermitent. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Senzor slăbit sau distanță prea mare față de inelul dințat"],
+        ["medium", "Inel dințat (tone ring) deteriorat sau murdar"],
+        ["medium", "Defect intermitent de cablaj"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "24acf77a"
+    },
+    "C1202": {
+      "t": "Senzor de turație roată față stânga: semnal invalid sau lipsă",
+      "d": "Senzorul de turație al roții față stânga nu trimite un semnal utilizabil în timpul mersului. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["high", "Senzor defect"],
+        ["medium", "Inel dințat lipsă, fisurat sau ruginit"],
+        ["medium", "Joc la rulmentul roții"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "d1234ebb"
+    },
+    "C1203": {
+      "t": "Senzor de turație roată față dreapta: circuit întrerupt sau în scurtcircuit",
+      "d": "Circuitul electric al senzorului de turație al roții față dreapta este întrerupt sau în scurtcircuit. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["high", "Fir sau conector al senzorului deteriorat (frecare, coroziune)"],
+        ["medium", "Senzor defect"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "96674b10"
+    },
+    "C1204": {
+      "t": "Senzor de turație roată față dreapta: semnal în afara limitelor sau intermitent",
+      "d": "Semnalul senzorului de turație al roții față dreapta este în afara limitelor sau intermitent. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Senzor slăbit sau distanță prea mare față de inelul dințat"],
+        ["medium", "Inel dințat (tone ring) deteriorat sau murdar"],
+        ["medium", "Defect intermitent de cablaj"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "66a487d9"
+    },
+    "C1205": {
+      "t": "Senzor de turație roată față dreapta: semnal invalid sau lipsă",
+      "d": "Senzorul de turație al roții față dreapta nu trimite un semnal utilizabil în timpul mersului. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["high", "Senzor defect"],
+        ["medium", "Inel dințat lipsă, fisurat sau ruginit"],
+        ["medium", "Joc la rulmentul roții"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "0e80c965"
+    },
+    "C1206": {
+      "t": "Senzor de turație roată spate stânga: circuit întrerupt sau în scurtcircuit",
+      "d": "Circuitul electric al senzorului de turație al roții spate stânga este întrerupt sau în scurtcircuit. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["high", "Fir sau conector al senzorului deteriorat (frecare, coroziune)"],
+        ["medium", "Senzor defect"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "a5f98ba0"
+    },
+    "C1207": {
+      "t": "Senzor de turație roată spate stânga: semnal în afara limitelor sau intermitent",
+      "d": "Semnalul senzorului de turație al roții spate stânga este în afara limitelor sau intermitent. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Senzor slăbit sau distanță prea mare față de inelul dințat"],
+        ["medium", "Inel dințat (tone ring) deteriorat sau murdar"],
+        ["medium", "Defect intermitent de cablaj"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "451d5247"
+    },
+    "C1208": {
+      "t": "Senzor de turație roată spate stânga: semnal invalid sau lipsă",
+      "d": "Senzorul de turație al roții spate stânga nu trimite un semnal utilizabil în timpul mersului. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["high", "Senzor defect"],
+        ["medium", "Inel dințat lipsă, fisurat sau ruginit"],
+        ["medium", "Joc la rulmentul roții"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "578909b9"
+    },
+    "C1209": {
+      "t": "Senzor de turație roată spate dreapta: circuit întrerupt sau în scurtcircuit",
+      "d": "Circuitul electric al senzorului de turație al roții spate dreapta este întrerupt sau în scurtcircuit. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["high", "Fir sau conector al senzorului deteriorat (frecare, coroziune)"],
+        ["medium", "Senzor defect"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "b19816fa"
+    },
+    "C120A": {
+      "t": "Senzor de turație roată spate dreapta: semnal în afara limitelor sau intermitent",
+      "d": "Semnalul senzorului de turație al roții spate dreapta este în afara limitelor sau intermitent. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["medium", "Senzor slăbit sau distanță prea mare față de inelul dințat"],
+        ["medium", "Inel dințat (tone ring) deteriorat sau murdar"],
+        ["medium", "Defect intermitent de cablaj"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "3061c5ea"
+    },
+    "C120B": {
+      "t": "Senzor de turație roată spate dreapta: semnal invalid sau lipsă",
+      "d": "Senzorul de turație al roții spate dreapta nu trimite un semnal utilizabil în timpul mersului. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare.",
+      "c": [
+        ["high", "Senzor defect"],
+        ["medium", "Inel dințat lipsă, fisurat sau ruginit"],
+        ["medium", "Joc la rulmentul roții"]
+      ],
+      "s": [
+        "Martorii ABS, control tracțiune și ESC aprinși",
+        "ABS-ul nu funcționează"
+      ],
+      "from": "0536f649"
+    },
+    "C1235": {
+      "t": "Defect la circuitul senzorului de presiune de frânare",
+      "d": "Senzorul care măsoară presiunea lichidului de frână în pompa centrală are un defect electric. Controlul stabilității are nevoie de el, așa că ESC-ul este dezactivat.",
+      "c": [
+        ["medium", "Senzorul de presiune (adesea în unitatea hidraulică)"],
+        ["medium", "Cablaj sau conector"]
+      ],
+      "s": [
+        "Martorul ESC aprins"
+      ],
+      "from": "ee8e4dd4"
+    },
+    "C1237": {
+      "t": "Semnalul senzorului de presiune de frânare neplauzibil",
+      "d": "Presiunea de frânare citită nu corespunde cu ce așteaptă unitatea, de exemplu presiune fără pedala apăsată. ESC-ul este dezactivat. Apare adesea împreună cu C1513 (contactorul stopurilor).",
+      "c": [
+        ["medium", "Senzorul de presiune"],
+        ["medium", "Contactorul stopurilor dereglat"]
+      ],
+      "s": [
+        "Martorii ABS și ESC aprinși"
+      ],
+      "from": "28ab79bb"
+    },
+    "C1259": {
+      "t": "Defect la semnalul senzorului de unghi (în coloana de direcție)",
+      "d": "Semnalul de unghi de la senzorul din coloana de direcție este defect. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul senzorului de cuplu/unghi"],
+        ["medium", "Ansamblul coloanei de direcție"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "1b025817"
+    },
+    "C1260": {
+      "t": "Defect la semnalul senzorului de unghi al volanului (văzut de ESC)",
+      "d": "Controlul stabilității nu se poate baza pe unghiul volanului, așa că ESC-ul este dezactivat. ABS-ul funcționează în continuare.",
+      "c": [
+        ["medium", "Senzorul de unghi al volanului trebuie calibrat după geometrie sau lucrări la baterie"],
+        ["medium", "Defect de senzor sau cablaj"]
+      ],
+      "s": [
+        "Martorul ESC aprins"
+      ],
+      "from": "09a5013b"
+    },
+    "C1260@steering": {
+      "t": "Defect la semnalul senzorului de unghi al volanului",
+      "d": "Semnalul de unghi al volanului este neplauzibil, adesea pentru că senzorul trebuie calibrat (resetat). Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Senzorul trebuie calibrat"],
+        ["medium", "Cablaj"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "8c89fe98"
+    },
+    "C1261": {
+      "t": "Senzorul de unghi al volanului necalibrat",
+      "d": "Senzorul de unghi al volanului și-a pierdut punctul zero, de obicei după deconectarea bateriei, a senzorului sau a coloanei de direcție, ori după geometrie. ESC-ul rămâne dezactivat până la calibrarea senzorului cu un tester.",
+      "c": [
+        ["high", "Bateria sau senzorul de unghi deconectate"],
+        ["medium", "Lucrări la direcție sau geometrie fără recalibrare"]
+      ],
+      "s": [
+        "Martorul ESC aprins"
+      ],
+      "from": "7c75deef"
+    },
+    "C1261@steering": {
+      "t": "Punctul zero al unghiului de virare nesetat",
+      "d": "Senzorul de unghi al volanului nu are un punct zero valid și trebuie calibrat cu un tester. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Calibrare pierdută după lucrări la baterie sau direcție"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "2a7bc9c3"
+    },
+    "C1282": {
+      "t": "Defect electric la senzorul de rotație / accelerație laterală",
+      "d": "Senzorul care îi spune controlului stabilității cum virează și derapează mașina este defect. La Elantra 2011-2012 a existat rechemarea 137 (înlocuirea senzorului și actualizarea software-ului unității ABS/ESC).",
+      "c": [
+        ["high", "Senzorul de rotație (yaw)"],
+        ["medium", "Cablajul senzorului"]
+      ],
+      "s": [
+        "Martorul ESC aprins",
+        "Intervenții nedorite ale controlului stabilității"
+      ],
+      "from": "1bc914ee"
+    },
+    "C1283": {
+      "t": "Semnal neplauzibil de la senzorul de rotație / accelerație laterală",
+      "d": "Senzorul care îi spune controlului stabilității cum virează și derapează mașina este defect. La Elantra 2011-2012 a existat rechemarea 137 (înlocuirea senzorului și actualizarea software-ului unității ABS/ESC).",
+      "c": [
+        ["high", "Senzorul de rotație (yaw)"],
+        ["medium", "Cablajul senzorului"]
+      ],
+      "s": [
+        "Martorul ESC aprins",
+        "Intervenții nedorite ale controlului stabilității"
+      ],
+      "from": "cab2e5ef"
+    },
+    "C1290": {
+      "t": "Defect la semnalul senzorului de cuplu",
+      "d": "Senzorul care măsoară cât de tare rotești volanul dă un semnal neplauzibil, așa că asistența se poate opri. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Cablul sau cablajul senzorului de cuplu"],
+        ["medium", "Ansamblul coloanei / senzorului"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins",
+        "Volan greu"
+      ],
+      "from": "20cd22b9"
+    },
+    "C1312": {
+      "t": "Senzor de presiune anvelopă 1: lipsă semnal radio",
+      "d": "Unitatea TPMS nu mai recepționează senzorul de presiune numărul 1. Interferențele radio setează adesea acest cod ca istoric, care dispare singur; un senzor neînvățat după schimbarea roților sau un senzor defect îl țin activ.",
+      "c": [
+        ["medium", "Interferențe radio (încărcătoare, camere de bord, electronice adăugate)"],
+        ["medium", "Senzor neînvățat după schimbarea roților sau anvelopelor"],
+        ["medium", "Senzor defect"]
+      ],
+      "s": [
+        "Martorul TPMS se aprinde după aproximativ 25 de minute de mers",
+        "Martorul de presiune clipește, apoi rămâne aprins (modele fără martor TPMS separat)"
+      ],
+      "from": "29c05c33"
+    },
+    "C1313": {
+      "t": "Senzor de presiune anvelopă 2: lipsă semnal radio",
+      "d": "Unitatea TPMS nu mai recepționează senzorul de presiune numărul 2. Interferențele radio setează adesea acest cod ca istoric, care dispare singur; un senzor neînvățat după schimbarea roților sau un senzor defect îl țin activ.",
+      "c": [
+        ["medium", "Interferențe radio (încărcătoare, camere de bord, electronice adăugate)"],
+        ["medium", "Senzor neînvățat după schimbarea roților sau anvelopelor"],
+        ["medium", "Senzor defect"]
+      ],
+      "s": [
+        "Martorul TPMS se aprinde după aproximativ 25 de minute de mers",
+        "Martorul de presiune clipește, apoi rămâne aprins (modele fără martor TPMS separat)"
+      ],
+      "from": "b6718cda"
+    },
+    "C1314": {
+      "t": "Senzor de presiune anvelopă 3: lipsă semnal radio",
+      "d": "Unitatea TPMS nu mai recepționează senzorul de presiune numărul 3. Interferențele radio setează adesea acest cod ca istoric, care dispare singur; un senzor neînvățat după schimbarea roților sau un senzor defect îl țin activ.",
+      "c": [
+        ["medium", "Interferențe radio (încărcătoare, camere de bord, electronice adăugate)"],
+        ["medium", "Senzor neînvățat după schimbarea roților sau anvelopelor"],
+        ["medium", "Senzor defect"]
+      ],
+      "s": [
+        "Martorul TPMS se aprinde după aproximativ 25 de minute de mers",
+        "Martorul de presiune clipește, apoi rămâne aprins (modele fără martor TPMS separat)"
+      ],
+      "from": "8bc265e0"
+    },
+    "C1315": {
+      "t": "Senzor de presiune anvelopă 4: lipsă semnal radio",
+      "d": "Unitatea TPMS nu mai recepționează senzorul de presiune numărul 4. Interferențele radio setează adesea acest cod ca istoric, care dispare singur; un senzor neînvățat după schimbarea roților sau un senzor defect îl țin activ.",
+      "c": [
+        ["medium", "Interferențe radio (încărcătoare, camere de bord, electronice adăugate)"],
+        ["medium", "Senzor neînvățat după schimbarea roților sau anvelopelor"],
+        ["medium", "Senzor defect"]
+      ],
+      "s": [
+        "Martorul TPMS se aprinde după aproximativ 25 de minute de mers",
+        "Martorul de presiune clipește, apoi rămâne aprins (modele fără martor TPMS separat)"
+      ],
+      "from": "6aa4e4a5"
+    },
+    "C1503": {
+      "t": "Defect la butonul TCS/ESC OFF",
+      "d": "Butonul care dezactivează controlul tracțiunii/stabilității raportează o stare imposibilă.",
+      "c": [
+        ["medium", "Butonul sau cablajul lui"],
+        ["low", "Defect intern al unității ABS/ESC"]
+      ],
+      "s": [
+        "Martorul ESC aprins"
+      ],
+      "from": "c77f6f62"
+    },
+    "C1513": {
+      "t": "Defect la contactorul stopurilor",
+      "d": "Contactorul stopurilor indică pedala apăsată (sau eliberată) în timp ce presiunea de frânare arată altceva. La Elantra MD/UD un tampon opritor al pedalei rupt poate ține contactorul acționat; Hyundai a remediat asta printr-o rechemare.",
+      "c": [
+        ["high", "Contactorul stopurilor defect sau dereglat"],
+        ["medium", "Tamponul opritor al pedalei de frână lipsă sau rupt"]
+      ],
+      "s": [
+        "Martorul ESC aprins",
+        "Stopurile rămân aprinse sau nu se aprind"
+      ],
+      "from": "b78cdcb2"
+    },
+    "C1603": {
+      "t": "Protecția termică a servodirecției activă",
+      "d": "Motorul electric s-a încălzit din cauza multor manevre de direcție la viteză mică (de exemplu parcări repetate) și asistența este redusă pentru a-l proteja. Nu trebuie înlocuit nimic; revine pe măsură ce motorul se răcește. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Utilizare intensă a direcției pe loc sau la viteză mică"]
+      ],
+      "s": [
+        "Volan temporar mai greu"
+      ],
+      "from": "65ffa3f6"
+    },
+    "C1604": {
+      "t": "Defect hardware intern al unității ABS/ESC",
+      "d": "Unitatea de control ABS/ESC a găsit un defect în propria electronică sau hidraulică. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare. Verifică întâi siguranțele și conectorul; altfel unitatea trebuie de obicei reparată sau înlocuită.",
+      "c": [
+        ["medium", "Defect intern al unității ABS/ESC (HECU)"],
+        ["low", "Siguranță arsă sau conexiune de alimentare/masă proastă"]
+      ],
+      "s": [
+        "Martorii ABS și ESC aprinși"
+      ],
+      "from": "380a6bcf"
+    },
+    "C1604@steering": {
+      "t": "Defect de supraîncărcare/descărcare a unității servodirecției",
+      "d": "Unitatea de control a servodirecției raportează un defect intern în etajul de putere. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul sau conectorul unității"],
+        ["medium", "Unitatea de control a servodirecției"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "44650d4a"
+    },
+    "C1605": {
+      "t": "Defect hardware CAN al unității ABS/ESC",
+      "d": "Unitatea de control ABS/ESC a găsit un defect în propria electronică sau hidraulică. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare. Verifică întâi siguranțele și conectorul; altfel unitatea trebuie de obicei reparată sau înlocuită.",
+      "c": [
+        ["medium", "Defect intern al unității ABS/ESC (HECU)"],
+        ["low", "Siguranță arsă sau conexiune de alimentare/masă proastă"]
+      ],
+      "s": [
+        "Martorii ABS și ESC aprinși"
+      ],
+      "from": "4311bd40"
+    },
+    "C1611": {
+      "t": "Timeout CAN: niciun mesaj de la calculatorul motorului (ECM)",
+      "d": "Unitatea ABS/ESC nu mai primește date de la calculatorul motorului (ECM) prin rețeaua CAN. De obicei e o problemă de cablaj, conector sau alimentare la unul dintre module, nu o unitate ABS defectă.",
+      "c": [
+        ["high", "Cablaj CAN sau pini de conector"],
+        ["medium", "Alimentarea sau masa pentru calculatorul motorului (ECM)"],
+        ["low", "Modul defect"]
+      ],
+      "s": [
+        "Martorul ABS/ESC aprins",
+        "Alți martori aprinși în același timp"
+      ],
+      "from": "2701873b"
+    },
+    "C1611@steering": {
+      "t": "Semnal lipsă sau invalid de la calculatorul motorului (ECM) (CAN)",
+      "d": "Unitatea servodirecției nu primește date valide de la calculatorul motorului (ECM) prin CAN; folosește datele de motor și viteză ca să decidă cât să asiste. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Cablaj sau conectori CAN"],
+        ["medium", "Alimentarea sau masa pentru calculatorul motorului (ECM)"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "fc85d621"
+    },
+    "C1612": {
+      "t": "Timeout CAN: niciun mesaj de la calculatorul cutiei de viteze (TCM)",
+      "d": "Unitatea ABS/ESC nu mai primește date de la calculatorul cutiei de viteze (TCM) prin rețeaua CAN. De obicei e o problemă de cablaj, conector sau alimentare la unul dintre module, nu o unitate ABS defectă.",
+      "c": [
+        ["high", "Cablaj CAN sau pini de conector"],
+        ["medium", "Alimentarea sau masa pentru calculatorul cutiei de viteze (TCM)"],
+        ["low", "Modul defect"]
+      ],
+      "s": [
+        "Martorul ABS/ESC aprins",
+        "Alți martori aprinși în același timp"
+      ],
+      "from": "bfa153df"
+    },
+    "C1612@steering": {
+      "t": "Semnal lipsă sau invalid de la calculatorul cutiei de viteze (TCM) (CAN)",
+      "d": "Unitatea servodirecției nu primește date valide de la calculatorul cutiei de viteze (TCM) prin CAN; folosește datele de motor și viteză ca să decidă cât să asiste. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Cablaj sau conectori CAN"],
+        ["medium", "Alimentarea sau masa pentru calculatorul cutiei de viteze (TCM)"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "600ee810"
+    },
+    "C1613": {
+      "t": "Mesaj CAN invalid recepționat",
+      "d": "Unitatea ABS/ESC a primit un mesaj CAN cu conținut imposibil.",
+      "c": [
+        ["medium", "Defect de rețea sau al modulului emițător"],
+        ["low", "Software nepotrivit după înlocuirea unui modul"]
+      ],
+      "s": [
+        "Martorul ABS/ESC aprins"
+      ],
+      "from": "fdd5d88f"
+    },
+    "C1616": {
+      "t": "CAN bus-off (unitatea ABS/ESC)",
+      "d": "Unitatea ABS/ESC s-a deconectat din rețeaua CAN din cauza prea multor erori de comunicație.",
+      "c": [
+        ["high", "Scurtcircuit sau întrerupere în cablajul CAN de șasiu"],
+        ["medium", "Un modul defect care perturbă rețeaua"]
+      ],
+      "s": [
+        "Mai mulți martori aprinși deodată"
+      ],
+      "from": "fb45f704"
+    },
+    "C1616@steering": {
+      "t": "CAN bus-off (servodirecție)",
+      "d": "Unitatea servodirecției s-a deconectat din rețeaua CAN. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Cablajul CAN de șasiu"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "0cea05fc"
+    },
+    "C1622": {
+      "t": "Defect la semnalul de viteză de la calculatorul motorului",
+      "d": "Unitatea servodirecției primește un semnal de viteză invalid, de care are nevoie ca să reducă asistența la viteză mare. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Calculatorul motorului sau cablajul CAN"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "7606b5cb"
+    },
+    "C1623": {
+      "t": "Timeout CAN de la senzorul de unghi al volanului",
+      "d": "Senzorul de unghi al volanului nu mai trimite date prin CAN. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Siguranța, alimentarea sau masa servodirecției"],
+        ["medium", "Cablaj CAN"],
+        ["low", "Unitatea servodirecției"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "66768487"
+    },
+    "C1628": {
+      "t": "Defect la semnalul de la bord (CAN)",
+      "d": "Unitatea servodirecției primește un semnal invalid de la bord. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Bordul sau cablajul CAN"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "e7895d30"
+    },
+    "C1646": {
+      "t": "Semnal lipsă sau invalid de la calculatorul cutiei de viteze (TCM) (CAN)",
+      "d": "Unitatea servodirecției nu primește date valide de la calculatorul cutiei de viteze (TCM) prin CAN; folosește datele de motor și viteză ca să decidă cât să asiste. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["high", "Cablaj sau conectori CAN"],
+        ["medium", "Alimentarea sau masa pentru calculatorul cutiei de viteze (TCM)"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "600ee810"
+    },
+    "C1656": {
+      "t": "Defect la semnalul de la bord (CAN)",
+      "d": "Unitatea servodirecției primește un semnal invalid de la bord. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Bordul sau cablajul CAN"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "e7895d30"
+    },
+    "C1687": {
+      "t": "Defect la semnalul controlului stabilității (VSM)",
+      "d": "Nu ajung date de la controlul stabilității (VSM/ESC) la unitatea servodirecției. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul CAN între servodirecție și ESC"],
+        ["medium", "Alimentarea sau masa servodirecției"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "f17a6b5d"
+    },
+    "C1688": {
+      "t": "Defect la semnalul controlului stabilității (VSM)",
+      "d": "Controlul stabilității (VSM/ESC) trimite date invalide către unitatea servodirecției. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul CAN între servodirecție și ESC"],
+        ["medium", "Alimentarea sau masa servodirecției"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "5ad9bb44"
+    },
+    "C1692": {
+      "t": "Defect la semnalul controlului stabilității (VSM)",
+      "d": "Semnalul controlului stabilității (VSM/ESC) pe CAN este invalid. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul CAN între servodirecție și ESC"],
+        ["medium", "Alimentarea sau masa servodirecției"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "c3519160"
+    },
+    "C1693": {
+      "t": "Defect la semnalul controlului stabilității (VSM)",
+      "d": "Semnalul controlului stabilității (VSM/ESC) pe CAN este invalid. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul CAN între servodirecție și ESC"],
+        ["medium", "Alimentarea sau masa servodirecției"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins"
+      ],
+      "from": "c3519160"
+    },
+    "C1704": {
+      "t": "Defect la releul de siguranță al servodirecției",
+      "d": "Unitatea de control a servodirecției a găsit un defect intern și poate opri asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul sau conectorul unității"],
+        ["medium", "Unitatea de control a servodirecției"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins",
+        "Volan greu"
+      ],
+      "from": "9118722e"
+    },
+    "C1705": {
+      "t": "Defect hardware al unității servodirecției",
+      "d": "Unitatea de control a servodirecției a găsit un defect intern și poate opri asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul sau conectorul unității"],
+        ["medium", "Unitatea de control a servodirecției"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins",
+        "Volan greu"
+      ],
+      "from": "9a7f624d"
+    },
+    "C2112": {
+      "t": "Defect la releul electrovalvelor din unitatea hidraulică",
+      "d": "Unitatea de control ABS/ESC a găsit un defect în propria electronică sau hidraulică. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare. Verifică întâi siguranțele și conectorul; altfel unitatea trebuie de obicei reparată sau înlocuită.",
+      "c": [
+        ["medium", "Defect intern al unității ABS/ESC (HECU)"],
+        ["low", "Siguranță arsă sau conexiune de alimentare/masă proastă"]
+      ],
+      "s": [
+        "Martorii ABS și ESC aprinși"
+      ],
+      "from": "90bbe8a8"
+    },
+    "C2227": {
+      "t": "Supratemperatură estimată la discurile de frână",
+      "d": "Unitatea ESC estimează că discurile de frână s-au încălzit foarte tare din cauza intervențiilor repetate ale controlului tracțiunii sau stabilității și își limitează intervențiile până se răcesc. De obicei dispare singur.",
+      "c": [
+        ["high", "Patinare îndelungată pe suprafață alunecoasă sau condus agresiv"],
+        ["low", "Frână care rămâne frecată"]
+      ],
+      "s": [
+        "Limitare temporară ESC/TCS"
+      ],
+      "from": "22a071b2"
+    },
+    "C2380": {
+      "t": "Defect la electrovalvele ABS/ESC",
+      "d": "Unitatea de control ABS/ESC a găsit un defect în propria electronică sau hidraulică. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare. Verifică întâi siguranțele și conectorul; altfel unitatea trebuie de obicei reparată sau înlocuită.",
+      "c": [
+        ["medium", "Defect intern al unității ABS/ESC (HECU)"],
+        ["low", "Siguranță arsă sau conexiune de alimentare/masă proastă"]
+      ],
+      "s": [
+        "Martorii ABS și ESC aprinși"
+      ],
+      "from": "97dc2536"
+    },
+    "C2400": {
+      "t": "Defect la semnalul motorului servodirecției",
+      "d": "Motorul electric de asistare sau cablajul lui are un defect. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul dintre unitate și motor"],
+        ["medium", "Motorul de asistare"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins",
+        "Volan greu"
+      ],
+      "from": "8dd7d6f9"
+    },
+    "C2401": {
+      "t": "Defect la circuitul motorului servodirecției",
+      "d": "Motorul electric de asistare sau cablajul lui are un defect. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul dintre unitate și motor"],
+        ["medium", "Motorul de asistare"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins",
+        "Volan greu"
+      ],
+      "from": "9da80577"
+    },
+    "C2402": {
+      "t": "Defect electric la motorul pompei ABS",
+      "d": "Unitatea de control ABS/ESC a găsit un defect în propria electronică sau hidraulică. Unitatea ABS/ESC a dezactivat, din motive de siguranță, ABS-ul, controlul tracțiunii și al stabilității; frânarea normală funcționează în continuare. Verifică întâi siguranțele și conectorul; altfel unitatea trebuie de obicei reparată sau înlocuită.",
+      "c": [
+        ["medium", "Defect intern al unității ABS/ESC (HECU)"],
+        ["low", "Siguranță arsă sau conexiune de alimentare/masă proastă"]
+      ],
+      "s": [
+        "Martorii ABS și ESC aprinși"
+      ],
+      "from": "83a6b8d2"
+    },
+    "C2412": {
+      "t": "Defect la alimentarea motorului servodirecției",
+      "d": "Motorul electric de asistare sau cablajul lui are un defect. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul dintre unitate și motor"],
+        ["medium", "Motorul de asistare"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins",
+        "Volan greu"
+      ],
+      "from": "cc1337a6"
+    },
+    "C2413": {
+      "t": "Defect al unității servodirecției (curent motor)",
+      "d": "Unitatea de control a servodirecției a găsit un defect intern și poate opri asistența. Când servodirecția își limitează sau oprește asistența, volanul devine greu, dar direcția funcționează în continuare mecanic.",
+      "c": [
+        ["medium", "Cablajul sau conectorul unității"],
+        ["medium", "Unitatea de control a servodirecției"]
+      ],
+      "s": [
+        "Martorul servodirecției aprins",
+        "Volan greu"
+      ],
+      "from": "65de719e"
+    },
+    "P0741@engine": {
+      "t": "Ambreiajul convertizorului: performanță slabă sau blocat decuplat",
+      "d": "Ambreiajul de blocare (damper) al convertizorului nu cuplează cum este comandat. Cutia poate trece într-o treaptă de avarie. Hyundai recomandă înlocuirea cutiei dacă revine după verificările de bază. Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "00794d43"
+    },
+    "P0741@transmission": {
+      "t": "Ambreiajul convertizorului: performanță slabă sau blocat decuplat",
+      "d": "Ambreiajul de blocare (damper) al convertizorului nu cuplează cum este comandat. Cutia poate trece într-o treaptă de avarie. Hyundai recomandă înlocuirea cutiei dacă revine după verificările de bază. Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "00794d43"
+    },
+    "P0743@engine": {
+      "t": "Electrovalva ambreiajului convertizorului: defect electric",
+      "d": "Electrovalva care comandă ambreiajul de blocare al convertizorului are un defect electric. Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "7e926e96"
+    },
+    "P0743@transmission": {
+      "t": "Electrovalva ambreiajului convertizorului: defect electric",
+      "d": "Electrovalva care comandă ambreiajul de blocare al convertizorului are un defect electric. Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "7e926e96"
+    },
+    "P0748@engine": {
+      "t": "Defect la electrovalva de control al presiunii (VFS)",
+      "d": "Electrovalva care stabilește presiunea hidraulică din cutie are un defect. Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "9b1b5764"
+    },
+    "P0748@transmission": {
+      "t": "Defect la electrovalva de control al presiunii (VFS)",
+      "d": "Electrovalva care stabilește presiunea hidraulică din cutie are un defect. Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "9b1b5764"
+    },
+    "P0753@engine": {
+      "t": "Defect la electrovalva A (frâna UD)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva A comandă frâna underdrive (UD). Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "9579a1cf"
+    },
+    "P0753@transmission": {
+      "t": "Defect la electrovalva A (frâna UD)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva A comandă frâna underdrive (UD). Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "9579a1cf"
+    },
+    "P0758@engine": {
+      "t": "Defect la electrovalva B (frâna 2-6)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva B comandă frâna treptelor 2/6. Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "e9509888"
+    },
+    "P0758@transmission": {
+      "t": "Defect la electrovalva B (frâna 2-6)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva B comandă frâna treptelor 2/6. Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "e9509888"
+    },
+    "P0763@engine": {
+      "t": "Defect la electrovalva C (ambreiajul 3-5-R)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva C comandă ambreiajul treptelor 3/5/marșarier. Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "a8927456"
+    },
+    "P0763@transmission": {
+      "t": "Defect la electrovalva C (ambreiajul 3-5-R)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva C comandă ambreiajul treptelor 3/5/marșarier. Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "a8927456"
+    },
+    "P0768@engine": {
+      "t": "Defect la electrovalva D (ambreiajul overdrive)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva D comandă ambreiajul overdrive (OD). Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "7f55bd59"
+    },
+    "P0768@transmission": {
+      "t": "Defect la electrovalva D (ambreiajul overdrive)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva D comandă ambreiajul overdrive (OD). Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "7f55bd59"
+    },
+    "P0773@engine": {
+      "t": "Defect la electrovalva E (SS-A)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva E este electrovalva de schimbare SS-A (pornit/oprit). Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "0ebc872f"
+    },
+    "P0773@transmission": {
+      "t": "Defect la electrovalva E (SS-A)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva E este electrovalva de schimbare SS-A (pornit/oprit). Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "0ebc872f"
+    },
+    "P1326": {
+      "t": "Sistemul de detectare prin senzorul de detonație: posibilă uzură a cuzineților de bielă",
+      "d": "Motoarele cu software KSDS (Knock Sensor Detection System) ascultă prin senzorul de detonație vibrația pe care o produce uzura incipientă a cuzineților de bielă. Când o detectează, martorul de motor clipește și motorul intră în modul de avarie ca să se protejeze. Oprește-te curând și mergi la dealer: Hyundai/Kia acoperă problema prin campanii și garanții extinse la multe motoare Theta, Nu și Gamma GDI. Nu toate modelele 2010-2016 au KSDS.",
+      "c": [
+        ["high", "Uzura cuzineților de bielă"],
+        ["low", "Interferențe pe cablajul senzorului de detonație (verificate întâi de dealer)"]
+      ],
+      "s": [
+        "Martorul de motor clipește",
+        "Mod de avarie: turația limitată la aproximativ 2000 rot/min",
+        "Posibil zgomot de bătaie"
+      ],
+      "from": "4451c76f"
+    },
+    "P1326@engine": {
+      "t": "Sistemul de detectare prin senzorul de detonație: posibilă uzură a cuzineților de bielă",
+      "d": "Motoarele cu software KSDS (Knock Sensor Detection System) ascultă prin senzorul de detonație vibrația pe care o produce uzura incipientă a cuzineților de bielă. Când o detectează, martorul de motor clipește și motorul intră în modul de avarie ca să se protejeze. Oprește-te curând și mergi la dealer: Hyundai/Kia acoperă problema prin campanii și garanții extinse la multe motoare Theta, Nu și Gamma GDI. Nu toate modelele 2010-2016 au KSDS.",
+      "c": [
+        ["high", "Uzura cuzineților de bielă"],
+        ["low", "Interferențe pe cablajul senzorului de detonație (verificate întâi de dealer)"]
+      ],
+      "s": [
+        "Martorul de motor clipește",
+        "Mod de avarie: turația limitată la aproximativ 2000 rot/min",
+        "Posibil zgomot de bătaie"
+      ],
+      "from": "4451c76f"
+    },
+    "P1529": {
+      "t": "Calculatorul cutiei de viteze cere aprinderea martorului de motor",
+      "d": "Acest cod spune doar că calculatorul cutiei de viteze a memorat un defect și i-a cerut calculatorului motorului să aprindă martorul. Defectul real este în calculatorul cutiei: citește și codurile lui (Toate modulele). Apare mai ales la Hyundai/Kia mai vechi.",
+      "c": [
+        ["medium", "Orice defect memorat în calculatorul cutiei, adesea un senzor de turație"]
+      ],
+      "s": [
+        "Depinde de defectul cutiei: schimbări bruște sau mod de avarie"
+      ],
+      "from": "2f02d3ee"
+    },
+    "P1676": {
+      "t": "Mesaj invalid de la unitatea de imobilizator",
+      "d": "Imobilizatorul (SMARTRA) verifică cipul din cheie înainte ca calculatorul motorului să permită pornirea. Calculatorul motorului a primit un mesaj defect de la unitatea de imobilizator SMARTRA. Se aplică mașinilor cu imobilizator.",
+      "c": [
+        ["medium", "Unitatea SMARTRA"],
+        ["medium", "Cablaj sau conector între SMARTRA și calculatorul motorului"]
+      ],
+      "s": [
+        "Posibilă nepornire"
+      ],
+      "from": "3917d9f9"
+    },
+    "P1690": {
+      "t": "Niciun răspuns de la unitatea de imobilizator",
+      "d": "Imobilizatorul (SMARTRA) verifică cipul din cheie înainte ca calculatorul motorului să permită pornirea. Calculatorul motorului nu primește răspuns de la unitatea de imobilizator SMARTRA. La i30 FD, un conector de imobilizator oxidat în stâlpul A este o cauză cunoscută. Se aplică mașinilor cu imobilizator.",
+      "c": [
+        ["medium", "Unitatea SMARTRA"],
+        ["medium", "Conector sau cablaj oxidat"],
+        ["low", "Circuitul bobinei antenei"]
+      ],
+      "s": [
+        "Demarorul se învârte, dar motorul nu pornește, adesea intermitent"
+      ],
+      "from": "26e3f098"
+    },
+    "P1691": {
+      "t": "Bobina antenei imobilizatorului întreruptă sau în scurtcircuit",
+      "d": "Imobilizatorul (SMARTRA) verifică cipul din cheie înainte ca calculatorul motorului să permită pornirea. Bobina antenei din jurul contactului, care citește cipul cheii, are circuitul întrerupt sau în scurtcircuit. Se aplică mașinilor cu imobilizator.",
+      "c": [
+        ["high", "Bobina antenei"],
+        ["medium", "Cablaj sau conector spre unitatea SMARTRA"]
+      ],
+      "s": [
+        "Nu pornește"
+      ],
+      "from": "9e3cf445"
+    },
+    "P1694": {
+      "t": "Cerere invalidă de la calculatorul motorului către imobilizator",
+      "d": "Imobilizatorul (SMARTRA) verifică cipul din cheie înainte ca calculatorul motorului să permită pornirea. Linia de comunicație dintre calculatorul motorului și unitatea SMARTRA a transmis o cerere invalidă. Se aplică mașinilor cu imobilizator.",
+      "c": [
+        ["medium", "Cablajul dintre calculatorul motorului și SMARTRA"],
+        ["low", "Calculatorul motorului"]
+      ],
+      "s": [
+        "Posibilă nepornire"
+      ],
+      "from": "3130e48c"
+    },
+    "P1695": {
+      "t": "Memoria imobilizatorului din calculatorul motorului neconsistentă",
+      "d": "Imobilizatorul (SMARTRA) verifică cipul din cheie înainte ca calculatorul motorului să permită pornirea. Datele de imobilizator salvate în calculatorul motorului (numărul de chei, starea PIN) nu se potrivesc. De obicei se rezolvă prin reînvățarea tuturor cheilor; calculatorul se înlocuiește doar dacă codul revine. Se aplică mașinilor cu imobilizator.",
+      "c": [
+        ["high", "Date de imobilizator corupte"]
+      ],
+      "s": [
+        "Pornirea poate fi imposibilă"
+      ],
+      "from": "49a5e9b2"
+    },
+    "P1696": {
+      "t": "Autentificarea cheii a eșuat",
+      "d": "Imobilizatorul (SMARTRA) verifică cipul din cheie înainte ca calculatorul motorului să permită pornirea. Cheia a fost citită, dar nu a fost acceptată: nu este învățată pe această mașină sau transponderul ei este defect. Se aplică mașinilor cu imobilizator.",
+      "c": [
+        ["high", "Cheie neînvățată pe această mașină"],
+        ["medium", "Transponderul cheii defect"]
+      ],
+      "s": [
+        "Demarorul se învârte fără pornire, sau pornește doar uneori"
+      ],
+      "from": "a5d90ffc"
+    },
+    "P1699": {
+      "t": "Modul de pornire fără chei învățate folosit de prea multe ori",
+      "d": "Imobilizatorul (SMARTRA) verifică cipul din cheie înainte ca calculatorul motorului să permită pornirea. Un calculator de motor nou sau înlocuit permite un număr limitat de porniri înainte de învățarea cheilor. Limita a fost atinsă. Se aplică mașinilor cu imobilizator.",
+      "c": [
+        ["high", "Calculator de motor înlocuit, dar cheile nu au fost învățate"]
+      ],
+      "s": [
+        "Nu pornește"
+      ],
+      "from": "fc56b7f2"
+    },
+    "P2709@engine": {
+      "t": "Defect la electrovalva F (SS-B)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva F este electrovalva de schimbare SS-B (pornit/oprit). Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "b187e8ac"
+    },
+    "P2709@transmission": {
+      "t": "Defect la electrovalva F (SS-B)",
+      "d": "La cutiile automate cu 6 trepte Hyundai/Kia, electrovalva F este electrovalva de schimbare SS-B (pornit/oprit). Cutia poate trece într-o treaptă de avarie.  Verifică cablajul dintre calculator și cutie înaintea electrovalvei sau a blocului de valve.",
+      "c": [
+        ["medium", "Electrovalva"],
+        ["medium", "Cablajul intern al blocului de valve sau cablajul exterior al cutiei"],
+        ["low", "Calculatorul motorului/cutiei"]
+      ],
+      "s": [
+        "Martorul de motor aprins",
+        "Schimbări bruște sau blocat într-o treaptă"
+      ],
+      "from": "b187e8ac"
+    },
+    "U1111": {
+      "t": "Defect la senzorul de baterie",
+      "d": "Calculatorul motorului a găsit un defect la senzorul de baterie de pe borna negativă, pe care îl folosește ca să controleze alternatorul. Un cablu de masă suplimentar prins pe borna negativă (pentru accesorii) este o cauză cunoscută: Kia cere să nu se adauge. Doar la mașinile cu senzor de baterie.",
+      "c": [
+        ["high", "Cablu de masă suplimentar pe borna negativă"],
+        ["medium", "Senzorul de baterie sau conectorul lui"],
+        ["low", "Cablaj"]
+      ],
+      "s": [
+        "Alternatorul încarcă greșit",
+        "Sistemul start-stop (ISG) funcționează anormal"
+      ],
+      "from": "0e6bfd93"
+    },
+    "U1112": {
+      "t": "Defect de comunicație cu senzorul de baterie",
+      "d": "Calculatorul motorului nu poate comunica cu senzorul de baterie prin legătura pe un fir (LIN). Un cablu de masă suplimentar prins pe borna negativă (pentru accesorii) este o cauză cunoscută: Kia cere să nu se adauge. Doar la mașinile cu senzor de baterie.",
+      "c": [
+        ["high", "Cablu de masă suplimentar pe borna negativă"],
+        ["medium", "Senzorul de baterie sau conectorul lui"],
+        ["low", "Cablaj"]
+      ],
+      "s": [
+        "Alternatorul încarcă greșit",
+        "Sistemul start-stop (ISG) funcționează anormal"
+      ],
+      "from": "cb3bd7db"
+    }
+  }
+}
