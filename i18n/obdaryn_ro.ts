@@ -1670,6 +1670,13 @@
     </message>
 </context>
 <context>
+    <name>ModuleDiscovery</name>
+    <message>
+        <source>Found by module discovery</source>
+        <translation>Găsit prin descoperirea modulelor</translation>
+    </message>
+</context>
+<context>
     <name>ModulesPage</name>
     <message>
         <source>All modules</source>
@@ -2754,6 +2761,34 @@
     <message>
         <source>Not OBD compliant</source>
         <translation>Neconform OBD</translation>
+    </message>
+    <message>
+        <source>EOBD (Europe)</source>
+        <translation>EOBD (Europa)</translation>
+    </message>
+    <message>
+        <source>JOBD (Japan)</source>
+        <translation>JOBD (Japonia)</translation>
+    </message>
+    <message>
+        <source>OBDBr-1 (Brazil)</source>
+        <translation>OBDBr-1 (Brazilia)</translation>
+    </message>
+    <message>
+        <source>OBDBr-2 (Brazil)</source>
+        <translation>OBDBr-2 (Brazilia)</translation>
+    </message>
+    <message>
+        <source>KOBD (Korea)</source>
+        <translation>KOBD (Coreea)</translation>
+    </message>
+    <message>
+        <source>IOBD I (India)</source>
+        <translation>IOBD I (India)</translation>
+    </message>
+    <message>
+        <source>IOBD II (India)</source>
+        <translation>IOBD II (India)</translation>
     </message>
     <message>
         <source>Not available</source>
@@ -3962,14 +3997,15 @@
     </message>
     <message>
         <source>Code explanations</source>
+        <extracomment>Help, supported cars. %1 is a list of language names in their own language, e.g. &quot;English and Română&quot;</extracomment>
         <translation>Explicații de coduri</translation>
     </message>
     <message numerus="yes">
-        <source>%n manufacturer code(s), in English and Romanian.</source>
+        <source>%n manufacturer code(s). Languages: %1.</source>
         <translation>
-            <numerusform>%n cod de producător, în engleză și română.</numerusform>
-            <numerusform>%n coduri de producător, în engleză și română.</numerusform>
-            <numerusform>%n de coduri de producător, în engleză și română.</numerusform>
+            <numerusform>%n cod de producător. Limbi: %1.</numerusform>
+            <numerusform>%n coduri de producător. Limbi: %1.</numerusform>
+            <numerusform>%n de coduri de producător. Limbi: %1.</numerusform>
         </translation>
     </message>
     <message>

@@ -2,6 +2,7 @@
 
 #include "UpdateChecker.h"
 
+#include <QHash>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QNetworkAccessManager>
@@ -71,8 +72,13 @@ bool UpdateChecker::available() const
 
 QString UpdateChecker::downloadUrl() const
 {
-    return m_language == QLatin1String("ro") ? QStringLiteral("https://obdaryn.eu/ro/descarca/")
-                                             : QStringLiteral("https://obdaryn.eu/download/");
+    // The website's own languages, which need not match the app's: a language
+    // the site doesn't have yet gets the English page. Add a line here when
+    // the site gains a language (site/src/i18n).
+    static const QHash<QString, QString> pages = {
+        {QStringLiteral("ro"), QStringLiteral("https://obdaryn.eu/ro/descarca/")},
+    };
+    return pages.value(m_language, QStringLiteral("https://obdaryn.eu/download/"));
 }
 
 void UpdateChecker::setLanguage(const QString &code)

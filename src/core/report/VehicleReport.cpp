@@ -662,7 +662,9 @@ QString html(const ReportInput &in, Target target)
     return QStringLiteral("<!DOCTYPE html>\n<html lang=\"%1\"><head><meta charset=\"utf-8\">"
                           "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
                           "<title>%2</title>%5<style>%3</style></head><body>%4</body></html>\n")
-        .arg(in.language == QLatin1String("ro") ? QStringLiteral("ro") : QStringLiteral("en"), esc(title), style, body, favicon);
+        // HTML wants "pt-BR", Qt names it "pt_BR".
+        .arg(esc(in.language.isEmpty() ? QStringLiteral("en") : QString(in.language).replace(QLatin1Char('_'), QLatin1Char('-'))),
+             esc(title), style, body, favicon);
 }
 
 QByteArray logoSvg(bool small)

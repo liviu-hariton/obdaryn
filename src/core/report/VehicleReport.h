@@ -32,7 +32,7 @@ struct ReportInput
     QDateTime createdAt;       ///< when the report was made
     QString scanTime;          ///< when the codes were read, localized ("14:03")
     QString brand;             ///< vehicle profile / brand pack id, e.g. "hyundai-kia"
-    QString language;          ///< "en" / "ro": language of the code explanations
+    QString language;          ///< UI language code ("en", "ro"...): language of the code explanations
 
     QString adapter;           ///< "ELM327 v1.5"
     QString protocol;          ///< "ISO 15765-4 CAN (11 bit, 500 kbit/s)"

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
 """
-Builds src/core/data/dtc_generic_ro.json, the Romanian layer over the obdex
-generic codes: a title for every code and, for the most common codes, the full
-explanation (description, causes, symptoms).
+Builds src/core/data/dtc_generic_<lang>.json, a translation layer over the
+obdex generic codes for one UI language: a title for as many codes as are
+translated and, for the most common codes, the full explanation (description,
+causes, symptoms). The app finds every such file at runtime.
 
-    python3 tools/build_generic_ro.py TITLES.json [FULL.json ...]
+    python3 tools/build_generic_layer.py LANG TITLES.json [FULL.json ...]
+    python3 tools/build_generic_layer.py ro ro_titles.json ro_full.json
 
+LANG is the Qt language code used for the UI (i18n/obdaryn_<LANG>.ts).
 TITLES.json: {"P0420": "Eficiența catalizatorului sub prag, banc 1", ...}
 FULL.json:   {"P0420": {"t": ..., "d": ..., "c": [[likelihood, text]], "s": [...]}}
 
@@ -21,10 +24,10 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 EN = json.loads((ROOT / "src/core/data/dtc_generic.json").read_text(encoding="utf-8"))["codes"]
-OUT = ROOT / "src/core/data/dtc_generic_ro.json"
 
 
-def main(paths):
+def main(lang, paths):
+    out_path = ROOT / f"src/core/data/dtc_generic_{lang}.json"
     codes = {}
     errors = []
     for path in paths:
@@ -46,12 +49,19 @@ def main(paths):
             entry.update({k: value[k] for k in ("d", "c", "s") if k in value})
     for err in errors:
         print("warning:", err)
-    out = {"source": {"name": "obdex (Romanian translation for Obdaryn)", "license": "CC0-1.0 source; translation GPL-3.0-or-later"},
+    # Keep the source name of an existing layer ("obdex (Romanian translation
+    # for Obdaryn)"); a new language gets a neutral one.
+    name = f"obdex ({lang} translation for Obdaryn)"
+    if out_path.exists():
+        name = json.loads(out_path.read_text(encoding="utf-8")).get("source", {}).get("name", name)
+    out = {"source": {"name": name, "license": "CC0-1.0 source; translation GPL-3.0-or-later"},
            "codes": dict(sorted(codes.items()))}
-    OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    out_path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     full = sum(1 for e in codes.values() if "d" in e)
-    print(f"wrote {len(codes)} titles ({full} with full text) to {OUT}; {len(EN) - len(codes)} codes without Romanian")
+    print(f"wrote {len(codes)} titles ({full} with full text) to {out_path}; {len(EN) - len(codes)} codes without '{lang}' text")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    if len(sys.argv) < 3 or sys.argv[1] == "en" or sys.argv[1].endswith(".json"):
+        sys.exit("usage: build_generic_layer.py LANG TITLES.json [FULL.json ...]  (LANG: ro, de, pt_BR...; not en)")
+    main(sys.argv[1], sys.argv[2:])

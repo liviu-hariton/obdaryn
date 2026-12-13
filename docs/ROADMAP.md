@@ -14,6 +14,7 @@ The ordering follows what DIY owners most often say existing apps lack, or keep 
 - [x] Clearing codes: refused while the engine runs, with the consequences explained first
 - [x] Adapter console (raw traffic) for troubleshooting
 - [x] Built-in demo car; English and Romanian with runtime switching
+- [x] Any number of UI languages: found from the embedded translations, no code change to add one (`docs/TRANSLATING.md`)
 
 ## v0.2 — every module, not just the engine (in progress)
 

@@ -5,6 +5,8 @@
 #include "obd/ModuleAddressing.h"
 #include "obd/ObdClient.h"
 
+#include <QCoreApplication>
+
 namespace obdaryn {
 
 namespace {
@@ -129,7 +131,7 @@ VehicleProfile ModuleDiscovery::asProfile(const VehicleProfile &known) const
             m.rx = d.rx;
             m.dtc = DiagProtocol::Auto;
             m.verified = false;
-            m.source = QStringLiteral("Found by module discovery");
+            m.source = QCoreApplication::translate("ModuleDiscovery", "Found by module discovery");
         }
         p.modules << m;
     }

@@ -24,7 +24,7 @@
 - **Record and replay.** Record a session (a drive, a fault that comes and goes) and replay it later without the car: every screen works as if it were connected. Export the live data as CSV for a spreadsheet.
 - **Adapter health.** What your adapter really supports (most are ELM327-compatible clones, which is usually fine), how fast it answers, and automatic reconnection when the Wi-Fi link drops or the adapter falls asleep. When the ignition goes off, Obdaryn waits and picks up again by itself.
 - **Adapter console.** Every command and answer, for troubleshooting.
-- **English and Romanian**, switchable at runtime; metric, UK or US units.
+- **English and Romanian**, switchable at runtime, and ready for more languages ([docs/TRANSLATING.md](docs/TRANSLATING.md)); metric, UK or US units.
 - **Update check, if you want one.** Off until you turn it on in Settings: once a day Obdaryn asks obdaryn.eu for the newest version number and, when there is one, links to the download page. It installs nothing by itself.
 
 ![Obdaryn overview, dark theme, connected to the built-in demo car](docs/images/overview-dark.png)
@@ -74,8 +74,8 @@ In CLion, open the folder and add `-DCMAKE_PREFIX_PATH=/opt/homebrew/opt/qt` to 
 | `src/core` | Transport, ELM327 session, safety guard and OBD decoders (QtCore + QtNetwork only) |
 | `src/app` | Qt Quick desktop app: controllers, models and QML screens |
 | `tests` | Qt Test unit tests that run against recorded replies and the built-in simulator |
-| `i18n` | Translations (`obdaryn_ro.ts`) |
-| `tools` | Data import scripts (obdex codes, OBDb values, Romanian code texts), the first real-car test (`first-contact.sh`), and the release, website and screenshot scripts (`make-release.sh`, `publish-release.sh`, `deploy-site.sh`, `capture-site-images.sh`, `capture-readme-images.sh`) |
+| `i18n` | Translations, one `obdaryn_<language>.ts` each; to add a language, see [docs/TRANSLATING.md](docs/TRANSLATING.md) |
+| `tools` | Data import scripts (obdex codes, OBDb values, translated code texts), the first real-car test (`first-contact.sh`), and the release, website and screenshot scripts (`make-release.sh`, `publish-release.sh`, `deploy-site.sh`, `capture-site-images.sh`, `capture-readme-images.sh`) |
 | `docs` | Architecture, car-interaction guide, roadmap, user guide (English and Romanian) |
 | `site` | The obdaryn.eu website (Astro, static), built from the app's own data, including a page per trouble code and an [`llms.txt`](https://obdaryn.eu/llms.txt) for AI agents; see [docs/RELEASE.md](docs/RELEASE.md#the-website) |
 

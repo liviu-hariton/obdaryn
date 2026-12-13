@@ -6,8 +6,7 @@
     <string>en</string>
     <key>CFBundleLocalizations</key>
     <array>
-        <string>en</string>
-        <string>ro</string>
+        <string>en</string>${OBDARYN_BUNDLE_LOCALIZATIONS}
     </array>
     <key>CFBundleExecutable</key>
     <string>${MACOSX_BUNDLE_EXECUTABLE_NAME}</string>

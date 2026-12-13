@@ -115,10 +115,10 @@ Every pack follows the same rules and links its sources per code. Counts are dis
 - **Not yet confirmed** for the 2010–2017 Swift and later; no workshop manual for those is public. The 2008 SX4 already reports network faults as standard U-codes, and newer cars may too.
 - **Left out:** P1615 and P1616 (meaning differs between models), the 4WD low switch codes (one model only), and the 1.3 DDiS diesel codes (one source, and some clash with the petrol meanings). See `tools/brand_packs/suzuki.py`.
 - **Modules:** `vehicles/suzuki.json` lists only the standard OBD-II addresses so far (engine, gearbox and 7E4 confirmed from OBDb's recordings), so ABS and airbag codes wait for their addresses.
-## Romanian for generic codes
+## Generic codes in other languages
 
-`src/core/data/dtc_generic_ro.json` is a Romanian layer over the obdex codes:
+Each UI language can have a layer over the obdex codes, `src/core/data/dtc_generic_<code>.json`; the app finds every such file at runtime. `src/core/data/dtc_generic_ro.json` is the Romanian one:
 - **Titles:** all 9,533 codes have a Romanian title.
 - **Full text:** the 132 most common codes also have a Romanian description, causes and symptoms. Numbers are in Romanian format.
 
-The layer is built by `tools/build_generic_ro.py` from translation files (`{"P0420": "title"}` or full entries). It refuses entries that drop causes or symptoms. To improve a translation, edit the JSON, or rebuild from your own translation files.
+A layer is built by `tools/build_generic_layer.py <code>` from translation files (`{"P0420": "title"}` or full entries). It refuses entries that drop causes or symptoms. To improve a translation, edit the JSON, or rebuild from your own translation files.

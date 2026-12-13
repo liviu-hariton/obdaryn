@@ -179,17 +179,18 @@ QString PidTable::describeStatus(quint8 pid, const QByteArray &raw)
         default:   return QStringLiteral("0x%1").arg(a, 2, 16, QLatin1Char('0'));
         }
     case 0x1C: { // which OBD standard the car was certified to
+        // Standard names stay as they are; only the region in brackets is translated.
         switch (a) {
         case 1:  return QStringLiteral("OBD-II (CARB)");
         case 2:  return QStringLiteral("OBD (EPA)");
         case 3:  return QStringLiteral("OBD + OBD-II");
         case 4:  return QStringLiteral("OBD-I");
         case 5:  return t(QT_TRANSLATE_NOOP("PidStatus", "Not OBD compliant"));
-        case 6:  return QStringLiteral("EOBD (Europe)");
+        case 6:  return t(QT_TRANSLATE_NOOP("PidStatus", "EOBD (Europe)"));
         case 7:  return QStringLiteral("EOBD + OBD-II");
         case 8:  return QStringLiteral("EOBD + OBD");
         case 9:  return QStringLiteral("EOBD + OBD + OBD-II");
-        case 10: return QStringLiteral("JOBD (Japan)");
+        case 10: return t(QT_TRANSLATE_NOOP("PidStatus", "JOBD (Japan)"));
         case 11: return QStringLiteral("JOBD + OBD-II");
         case 12: return QStringLiteral("JOBD + EOBD");
         case 13: return QStringLiteral("JOBD + EOBD + OBD-II");
@@ -202,11 +203,11 @@ QString PidTable::describeStatus(quint8 pid, const QByteArray &raw)
         case 24: return QStringLiteral("HD EOBD-I N");
         case 25: return QStringLiteral("HD EOBD-II");
         case 26: return QStringLiteral("HD EOBD-II N");
-        case 28: return QStringLiteral("OBDBr-1 (Brazil)");
-        case 29: return QStringLiteral("OBDBr-2 (Brazil)");
-        case 30: return QStringLiteral("KOBD (Korea)");
-        case 31: return QStringLiteral("IOBD I (India)");
-        case 32: return QStringLiteral("IOBD II (India)");
+        case 28: return t(QT_TRANSLATE_NOOP("PidStatus", "OBDBr-1 (Brazil)"));
+        case 29: return t(QT_TRANSLATE_NOOP("PidStatus", "OBDBr-2 (Brazil)"));
+        case 30: return t(QT_TRANSLATE_NOOP("PidStatus", "KOBD (Korea)"));
+        case 31: return t(QT_TRANSLATE_NOOP("PidStatus", "IOBD I (India)"));
+        case 32: return t(QT_TRANSLATE_NOOP("PidStatus", "IOBD II (India)"));
         case 33: return QStringLiteral("HD EOBD-VI");
         default: return QStringLiteral("%1").arg(a);
         }

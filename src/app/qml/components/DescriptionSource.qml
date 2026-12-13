@@ -39,7 +39,7 @@ ColumnLayout {
                           ? qsTr("The meaning is confirmed by an official %1 document.").arg(src.info.brandName)
                           : qsTr("The meaning is confirmed by at least two independent sources."))
                : qsTr("Description: obdex database (CC0)."))
-              + " " + (src.info.language === "en" && App.language !== "en" ? qsTr("Available in English for now.") + " " : "")
+              + " " + (src.info.language !== App.language ? qsTr("Available in English for now.") + " " : "")
               + qsTr("Guidance only; confirm with a workshop before replacing parts.")
         color: Theme.textFaint
         font.family: Theme.sans

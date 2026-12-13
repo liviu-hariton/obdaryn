@@ -14,7 +14,9 @@ C.ComboBox {
     implicitHeight: 36
     textRole: "label"
     valueRole: "value"
-    currentIndex: Math.max(0, indexOfValue(value))
+    // Reading `count` re-runs this when the list fills or changes: set at the
+    // same time as `value`, the model may arrive after the first evaluation.
+    currentIndex: count >= 0 ? Math.max(0, indexOfValue(value)) : 0
     onActivated: box.picked(currentValue)
     activeFocusOnTab: true
     font.family: Theme.sans

@@ -21,6 +21,7 @@ qt_add_library(obdaryn_core STATIC
     obd/ManufacturerData.h    obd/ManufacturerData.cpp obd/ManufacturerNames.cpp
     obd/ManufacturerReader.h  obd/ManufacturerReader.cpp
     vehicles/ModuleCatalog.h  vehicles/ModuleCatalog.cpp
+    i18n/Languages.h          i18n/Languages.cpp
     safety/RequestGuard.h     safety/RequestGuard.cpp
     transport/Transport.h
     transport/TcpTransport.h  transport/TcpTransport.cpp
@@ -47,6 +48,9 @@ obdaryn_set_warnings(obdaryn_core)
 file(GLOB OBDARYN_VEHICLE_PROFILES "${CMAKE_CURRENT_SOURCE_DIR}/data/vehicles/*.json")
 file(GLOB OBDARYN_DTC_BRANDS "${CMAKE_CURRENT_SOURCE_DIR}/data/dtc/brands/*.json")
 file(GLOB OBDARYN_OBDB_PACKS "${CMAKE_CURRENT_SOURCE_DIR}/data/obdb/*.json")
+# Translations of the generic code explanations, one file per language
+# (dtc_generic_<code>.json); DtcDatabase finds them at runtime.
+file(GLOB OBDARYN_DTC_LAYERS "${CMAKE_CURRENT_SOURCE_DIR}/data/dtc_generic_*.json")
 # The logo mark: used by the app (Logo.qml) and by the reports.
 file(GLOB OBDARYN_BRAND "${CMAKE_CURRENT_SOURCE_DIR}/data/brand/*.svg")
 qt_add_resources(obdaryn_core "obdaryn_core_data"
@@ -54,7 +58,7 @@ qt_add_resources(obdaryn_core "obdaryn_core_data"
     BASE "${CMAKE_CURRENT_SOURCE_DIR}"
     FILES
         data/dtc_generic.json
-        data/dtc_generic_ro.json
+        ${OBDARYN_DTC_LAYERS}
         ${OBDARYN_VEHICLE_PROFILES}
         ${OBDARYN_DTC_BRANDS}
         ${OBDARYN_OBDB_PACKS}

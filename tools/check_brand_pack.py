@@ -12,7 +12,8 @@ code misleads people about safety systems:
   * every entry names its module and its public sources ("src": [{"u": url, "o": true if official}]);
   * "confidence" is "official" (a Hyundai/Kia document states it; at least one
     source) or "two-sources" (independent sources agree; at least two);
-  * English text is required, Romanian is expected (warned when missing);
+  * English text is required; every other language the pack carries ("ro",
+    "de"... keys) is expected in every entry (warned when missing);
   * text is written for Obdaryn in its own words: never paste manual text.
 
 Exits 1 on errors, so it can run in CI.
@@ -47,6 +48,12 @@ def main(path):
     for key in ("brand", "label", "codes"):
         if key not in pack:
             errors.append(f"top-level '{key}' missing")
+    # The pack's languages: the text of an entry sits under one key per
+    # language, the only object values in an entry (the app reads them the same way).
+    langs = {k for e in pack.get("codes", {}).values() for k, v in e.items() if isinstance(v, dict)}
+    for label_key in (k for k in pack if k.startswith("label_")):
+        if label_key[6:] not in langs:
+            warnings.append(f"'{label_key}' names a language no entry has")
     for code, e in pack.get("codes", {}).items():
         if not CODE.match(code):
             errors.append(f"{code}: not a valid trouble code")
@@ -73,10 +80,11 @@ def main(path):
         if unknown:
             errors.append(f"{code}: unknown flags {sorted(unknown)}")
         check_text(code, "en", e.get("en"), errors)
-        if "ro" in e:
-            check_text(code, "ro", e["ro"], errors)
-        else:
-            warnings.append(f"{code}: no Romanian text")
+        for lang in sorted(langs - {"en"}):
+            if lang in e:
+                check_text(code, lang, e[lang], errors)
+            else:
+                warnings.append(f"{code}: no '{lang}' text")
 
     for w in warnings:
         print("warning:", w)

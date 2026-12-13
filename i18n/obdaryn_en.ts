@@ -123,10 +123,10 @@
         </translation>
     </message>
     <message numerus="yes">
-        <source>%n manufacturer code(s), in English and Romanian.</source>
+        <source>%n manufacturer code(s). Languages: %1.</source>
         <translation>
-            <numerusform>%n manufacturer code, in English and Romanian.</numerusform>
-            <numerusform>%n manufacturer codes, in English and Romanian.</numerusform>
+            <numerusform>%n manufacturer code. Languages: %1.</numerusform>
+            <numerusform>%n manufacturer codes. Languages: %1.</numerusform>
         </translation>
     </message>
     <message numerus="yes">

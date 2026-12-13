@@ -87,7 +87,7 @@
 - **Translatable strings.**
   - QML uses `qsTr()`.
   - C++ uses `tr()` in QObject classes, or `QT_TRANSLATE_NOOP` plus `QCoreApplication::translate()` in tables.
-  - Romanian translations live in `i18n/obdaryn_ro.ts` and are edited with Qt Linguist or `tools/translate_ro.py`.
+  - Each language is `i18n/obdaryn_<code>.ts`, edited with Qt Linguist or `tools/fill_translations.py`. The languages are listed once, in `OBDARYN_LANGUAGES` (top-level `CMakeLists.txt`); the app finds the embedded translations at runtime (`src/core/i18n/Languages.h`). Data text (code explanations, module notes) is looked up by language code with an English fallback. Never compare against a language code. See `docs/TRANSLATING.md`.
 - **Callbacks.** Asynchronous APIs take a callback that is **always called exactly once**, even on errors or disconnects.
 - **No GUI in core.** `obdaryn_core` must stay free of QtGui and QtQuick, so it can back a CLI or a mobile app.
 

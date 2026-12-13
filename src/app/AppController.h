@@ -193,6 +193,10 @@ class AppController : public QObject
 
     // App
     Q_PROPERTY(QString language READ language NOTIFY languageChanged)
+    /// The UI languages this build has: [{ value: "en", label: "English" },
+    /// { value: "ro", label: "Română" }...], each named in its own language.
+    /// Found from the embedded translations; see docs/TRANSLATING.md.
+    Q_PROPERTY(QVariantList languages READ languages CONSTANT)
     Q_PROPERTY(QString appVersion READ appVersion CONSTANT)
     /// The opt-in check for a newer version (Settings, and Obdaryn → Check for Updates).
     Q_PROPERTY(obdaryn::UpdateChecker *updates READ updates CONSTANT)
@@ -390,6 +394,7 @@ public:
     QString units() const;
     void setUnits(const QString &units);
     QString language() const { return m_language; }
+    QVariantList languages() const;
     QString appVersion() const;
     UpdateChecker *updates() const { return m_updates; }
     QString buildInfo() const;

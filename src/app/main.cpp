@@ -78,7 +78,7 @@ int main(int argc, char *argv[])
     // ---- Developer capture mode -------------------------------------------
     // Renders one screen to a PNG and quits; used for design reviews and docs.
     //   OBDARYN_CAPTURE=out.png  OBDARYN_PAGE=0..10  OBDARYN_DEMO=1
-    //   OBDARYN_APPEARANCE=light|dark  OBDARYN_LANG=en|ro  OBDARYN_DELAY_MS=4000  OBDARYN_SIZE=WxH
+    //   OBDARYN_APPEARANCE=light|dark  OBDARYN_LANG=en|ro|...  OBDARYN_DELAY_MS=4000  OBDARYN_SIZE=WxH
     //   OBDARYN_SCAN_MODULES=1  OBDARYN_RECORD=1 (record once the first scan ends;
     //   OBDARYN_RECORD_AFTER_MS=5000 waits that long first, so two demo recordings differ)
     //   OBDARYN_DISCOVER_MODULES=1 (search every address for modules once the first scan ends, then scan them)

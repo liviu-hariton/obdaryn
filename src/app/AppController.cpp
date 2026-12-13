@@ -9,6 +9,7 @@
 
 #include "elm327/AdapterCheck.h"
 #include "elm327/ConnectionKeeper.h"
+#include "i18n/Languages.h"
 #include "obd/DtcDatabase.h"
 #include "vehicles/ModuleCatalog.h"
 #include "obd/Pids.h"
@@ -179,11 +180,12 @@ AppController::AppController(QQmlEngine *engine, QObject *parent)
 
     Units::setSystem(Units::fromKey(QSettings().value(QStringLiteral("ui/units")).toString()));
 
-    // Language: saved choice, else Romanian when the system is Romanian, else English.
+    // Language: the saved choice, else the first of the system's preferred
+    // languages that Obdaryn has, else English.
     QSettings settings;
     QString lang = settings.value(kLanguageKey).toString();
     if (lang.isEmpty())
-        lang = QLocale::system().language() == QLocale::Romanian ? QStringLiteral("ro") : QStringLiteral("en");
+        lang = Languages::systemDefault(Languages::available());
     setLanguage(lang);
 }
 
@@ -558,9 +560,17 @@ QVariantList AppController::supportedCars() const
         lines << QVariantMap{{QStringLiteral("label"), tr("All modules")},
                              {QStringLiteral("text"), tr("%n module(s) at the brand's own addresses, %1 of them confirmed on real cars.", "", modules)
                                                           .arg(confirmed)}};
-        if (const int codes = DtcDatabase::instance().brandSize(p.id); codes > 0)
+        if (const int codes = DtcDatabase::instance().brandSize(p.id); codes > 0) {
+            // The pack's languages, each in its own name as in Settings
+            // ("English and Română"): Qt cannot name a language in another one.
+            QStringList names;
+            for (const QString &code : DtcDatabase::instance().brandLanguages(p.id))
+                names << Languages::nativeName(code);
+            //: Help, supported cars. %1 is a list of language names in their own language, e.g. "English and Română"
             lines << QVariantMap{{QStringLiteral("label"), tr("Code explanations")},
-                                 {QStringLiteral("text"), tr("%n manufacturer code(s), in English and Romanian.", "", codes)}};
+                                 {QStringLiteral("text"), tr("%n manufacturer code(s). Languages: %1.", "", codes)
+                                                              .arg(QLocale().createSeparatedList(names))}};
+        }
         for (const QString &make : p.makes) {
             const QStringList models = ManufacturerData::instance().modelsOf(make);
             if (models.isEmpty())
@@ -1917,9 +1927,19 @@ void AppController::copyToClipboard(const QString &text) const
 // ---------------------------------------------------------------------------
 // Language
 
+QVariantList AppController::languages() const
+{
+    QVariantList list;
+    for (const QString &code : Languages::available())
+        list << QVariantMap{{QStringLiteral("value"), code}, {QStringLiteral("label"), Languages::nativeName(code)}};
+    return list;
+}
+
 void AppController::setLanguage(const QString &code)
 {
-    const QString lang = code == QLatin1String("ro") ? QStringLiteral("ro") : QStringLiteral("en");
+    // Any embedded language; an unknown or removed one (an old setting, a
+    // typo in OBDARYN_LANG) falls back to the closest match, else English.
+    const QString lang = Languages::resolve(code, Languages::available());
 
     QCoreApplication::removeTranslator(&m_appTranslator);
     QCoreApplication::removeTranslator(&m_qtTranslator);
@@ -1927,13 +1947,14 @@ void AppController::setLanguage(const QString &code)
     // forms ("1 code" / "2 codes"); every other language translates everything.
     if (m_appTranslator.load(QStringLiteral(":/i18n/obdaryn_%1.qm").arg(lang)))
         QCoreApplication::installTranslator(&m_appTranslator);
-    if (lang != QLatin1String("en")) {
+    if (lang != Languages::source()) {
         // Qt's own strings (standard dialogs).
         if (m_qtTranslator.load(QStringLiteral("qtbase_%1").arg(lang),
                                 QLibraryInfo::path(QLibraryInfo::TranslationsPath)))
             QCoreApplication::installTranslator(&m_qtTranslator);
     }
-    QLocale::setDefault(QLocale(lang == QLatin1String("ro") ? QLocale::Romanian : QLocale::English));
+    // Numbers, dates and sorting follow the language ("1,8 l" in Romanian).
+    QLocale::setDefault(QLocale(lang));
 
     m_language = lang;
     if (m_updates)

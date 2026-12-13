@@ -66,10 +66,30 @@ Item {
                 SettingRow {
                     label: qsTr("Language")
                     description: qsTr("Switches the whole app, trouble-code explanations included.")
-                    Segmented {
-                        model: [{ value: "en", label: "English" }, { value: "ro", label: "Română" }]
-                        value: App.language
-                        onPicked: v => App.setLanguage(v)
+                    // The languages this build ships, each named in its own
+                    // language. A few fit side by side like Appearance; past
+                    // three, a list keeps the row from growing off the page.
+                    Loader {
+                        sourceComponent: App.languages.length <= 3 ? languageSegments : languageList
+                    }
+                    Component {
+                        id: languageSegments
+                        Segmented {
+                            model: App.languages
+                            value: App.language
+                            onPicked: v => App.setLanguage(v)
+                        }
+                    }
+                    Component {
+                        id: languageList
+                        Dropdown {
+                            implicitWidth: 220
+                            implicitHeight: 32 // the height of the segmented rows around it
+                            model: App.languages
+                            value: App.language
+                            Accessible.name: qsTr("Language")
+                            onPicked: v => App.setLanguage(v)
+                        }
                     }
                 }
                 SettingRow {

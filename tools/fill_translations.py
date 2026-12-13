@@ -3,16 +3,19 @@
 """
 Fills a Qt Linguist .ts file from a Python dictionary of translations.
 
-Qt Linguist is the normal way to edit i18n/obdaryn_ro.ts. This script exists for
-bulk work, e.g. after many new strings were added:
+Qt Linguist is the normal way to edit i18n/obdaryn_<lang>.ts. This script
+exists for bulk work, e.g. after many new strings were added:
 
     python3 tools/fill_translations.py i18n/obdaryn_ro.ts my_translations.py [RO]
 
-The dictionary file must define RO = {"English source": "translation", ...}
-(or another dictionary named by the third argument, e.g. EN for the English
-file, which only needs plural forms: ["%n code", "%n codes"]).
-Plural messages (qsTr("%n stored", "", n)) take a list of 3 forms for Romanian:
-[one, few, other] -> ["%n memorat", "%n memorate", "%n de memorate"].
+The dictionary file must define a dictionary named after the language code in
+capitals (RO for obdaryn_ro.ts, DE for obdaryn_de.ts, PT_BR for obdaryn_pt_BR.ts),
+or the one named by the third argument: {"English source": "translation", ...}.
+The English file only needs plural forms: EN = {"%n code(s)": ["%n code", "%n codes"]}.
+Plural messages (qsTr("%n stored", "", n)) take one form per plural form of the
+language, in the order the .ts file lists them (lupdate writes the right number
+of empty <numerusform> entries): Romanian has 3, [one, few, other] ->
+["%n memorat", "%n memorate", "%n de memorate"]; German has 2; Polish has 3.
 
 Only messages still marked "unfinished" are touched, so translations made in
 Qt Linguist are never overwritten. Prints the sources that are still missing.
@@ -23,7 +26,9 @@ import sys
 import xml.etree.ElementTree as ET
 
 
-def main(ts_path, dict_path, dict_name="RO"):
+def main(ts_path, dict_path, dict_name=None):
+    if dict_name is None:  # i18n/obdaryn_pt_BR.ts -> PT_BR
+        dict_name = ts_path.rsplit("/", 1)[-1].removeprefix("obdaryn_").removesuffix(".ts").upper()
     translations = runpy.run_path(dict_path)[dict_name]
     tree = ET.parse(ts_path)
     missing = []

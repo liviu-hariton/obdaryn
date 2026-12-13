@@ -18,6 +18,15 @@ else()
     set(OBDARYN_MIN_MACOS "14.4")
 endif()
 
+# macOS reads the app's languages from Info.plist (standard menus and dialogs
+# follow them): one <string> per entry of OBDARYN_LANGUAGES. Apple names
+# regional variants with '-' ("pt-BR"), Qt with '_'.
+set(OBDARYN_BUNDLE_LOCALIZATIONS "")
+foreach(lang IN LISTS OBDARYN_LANGUAGES)
+    string(REPLACE "_" "-" lang "${lang}")
+    string(APPEND OBDARYN_BUNDLE_LOCALIZATIONS "\n        <string>${lang}</string>")
+endforeach()
+
 qt_add_executable(obdaryn
     main.cpp
     IconProvider.h IconProvider.cpp
@@ -112,9 +121,10 @@ target_link_libraries(obdaryn PRIVATE
     obdaryn_core
     Qt6::Gui Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg)
 
-# Translations: `cmake --build build --target obdaryn_lupdate` refreshes
-# i18n/obdaryn_ro.ts from the sources; the .qm files are built and embedded
-# under :/i18n automatically.
+# Translations: `cmake --build build --target Obdaryn_lupdate` refreshes
+# i18n/obdaryn_<language>.ts from the sources (and creates the file for a
+# language just added to OBDARYN_LANGUAGES); the .qm files are built and
+# embedded under :/i18n, where the app finds them (obdaryn::Languages).
 qt_add_translations(obdaryn
     SOURCE_TARGETS obdaryn obdaryn_core
     TS_FILE_DIR "${PROJECT_SOURCE_DIR}/i18n"

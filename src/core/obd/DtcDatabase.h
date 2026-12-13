@@ -8,6 +8,7 @@
 #include <QJsonObject>
 #include <QList>
 #include <QPair>
+#include <QSet>
 #include <QString>
 #include <QStringList>
 
@@ -36,7 +37,7 @@ struct DtcInfo {
     // Where the text comes from.
     QString source;              ///< "generic" (obdex) or a brand pack id, e.g. "hyundai-kia"
     QString sourceLabel;         ///< "obdex" / "Obdaryn Hyundai/Kia pack"
-    QString language;            ///< language of title/description ("en", "ro")
+    QString language;            ///< language of title/description ("en", "ro", ...)
     QString confidence;          ///< brand packs: "official" or "two-sources"
     QString module;              ///< brand packs: module category the code belongs to
     QStringList references;      ///< brand packs: public sources for the meaning
@@ -49,12 +50,14 @@ struct DtcInfo {
  *
  * Two layers:
  *  - Generic codes from the obdex database (CC0-1.0, independently written,
- *    not SAE J2012 text), compiled in from data/dtc_generic.json, with a
- *    Romanian layer (data/dtc_generic_ro.json): every title, and the full
- *    explanation for the most common codes.
+ *    not SAE J2012 text), compiled in from data/dtc_generic.json, with one
+ *    translation layer per language (data/dtc_generic_<code>.json, e.g.
+ *    dtc_generic_ro.json). A layer may hold only titles for some codes and the
+ *    full explanation for others; whatever it lacks stays in English.
  *  - Brand packs (data/dtc/brands/<brand>.json), keyed by the vehicle-profile
  *    id (e.g. "hyundai-kia"). They describe manufacturer-specific codes such as
- *    C1611 or B1650 in English and Romanian, written for Obdaryn from public
+ *    C1611 or B1650 in English and any other languages the pack carries
+ *    ("en", "ro"... keys in each entry), written for Obdaryn from public
  *    sources that each entry lists. Keys are "C1604" or, when the meaning
  *    differs per module, "C1604@steering". A brand entry is used when the code is
  *    manufacturer-specific, when the generic layer doesn't know it, or when
@@ -66,7 +69,8 @@ public:
     static DtcDatabase &instance();
 
     /// @param brand    vehicle-profile id of the car ("hyundai-kia"), or empty
-    /// @param language "en" or "ro"; brand text falls back to English
+    /// @param language a UI language code ("en", "ro"...); text the data does
+    ///                 not have in that language falls back to English
     /// @param module   category of the module that reported the code ("abs",
     ///                 "steering", ...), or empty when unknown. Manufacturer codes
     ///                 can mean different things in different modules (Hyundai
@@ -77,6 +81,11 @@ public:
     int size() const { return int(m_codes.size()); }
     /// Number of codes a brand pack describes (0 if there is none).
     int brandSize(const QString &brand) const { return int(m_brands.value(brand).codes.size()); }
+    /// Languages a brand pack has text in ("en" first, then the others), for
+    /// the supported-cars help.
+    QStringList brandLanguages(const QString &brand) const;
+    /// Languages with a translation layer over the generic codes ("ro"...).
+    QStringList genericLanguages() const { return m_layers.keys(); }
     /// Credit line for the About screen.
     QString attribution() const { return m_attribution; }
 
@@ -84,6 +93,9 @@ public:
     bool loadFile(const QString &path);
     /// Loads a brand pack file. Used at start-up and by tests.
     bool loadBrandFile(const QString &path);
+    /// Loads a translation layer over the generic codes for `language`
+    /// (same structure as dtc_generic_ro.json). Used at start-up and by tests.
+    bool loadLayerFile(const QString &language, const QString &path);
 
 private:
     DtcDatabase();
@@ -94,9 +106,12 @@ private:
         QHash<QString, QString> localizedLabels; ///< "ro" → label ("label_ro" in JSON)
         QString brandName;
         QJsonObject codes;
+        QSet<QString> languages;                 ///< language keys found in the entries
     };
     QJsonObject m_codes;
-    QJsonObject m_codesRo;     ///< Romanian layer over the generic codes (title, sometimes full text)
+    /// Translation layers over the generic codes, by language: "ro" → codes
+    /// (a title for each, sometimes the full text).
+    QHash<QString, QJsonObject> m_layers;
     QHash<QString, BrandPack> m_brands;
     QString m_attribution;
 };

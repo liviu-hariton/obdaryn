@@ -22,9 +22,11 @@ DtcDatabase::DtcDatabase()
 {
     // Parsed once, on first use (≈ 10 k entries, a few hundred ms at most).
     loadFile(QStringLiteral(":/obdaryn/data/dtc_generic.json"));
-    QFile ro(QStringLiteral(":/obdaryn/data/dtc_generic_ro.json"));
-    if (ro.open(QIODevice::ReadOnly))
-        m_codesRo = QJsonDocument::fromJson(ro.readAll()).object().value(QStringLiteral("codes")).toObject();
+    // Translation layers: dtc_generic_<language>.json, one per language.
+    const QDir data(QStringLiteral(":/obdaryn/data"));
+    const QString layerPrefix = QStringLiteral("dtc_generic_");
+    for (const QString &name : data.entryList({layerPrefix + QStringLiteral("*.json")}, QDir::Files))
+        loadLayerFile(name.mid(layerPrefix.size()).chopped(5), data.filePath(name)); // drop ".json"
     const QDir brands(QStringLiteral(":/obdaryn/data/dtc/brands"));
     for (const QString &name : brands.entryList({QStringLiteral("*.json")}, QDir::Files))
         loadBrandFile(brands.filePath(name));
@@ -50,6 +52,29 @@ bool DtcDatabase::loadFile(const QString &path)
     return !codes.isEmpty();
 }
 
+bool DtcDatabase::loadLayerFile(const QString &language, const QString &path)
+{
+    QFile file(path);
+    if (language.isEmpty() || !file.open(QIODevice::ReadOnly))
+        return false;
+    const QJsonObject codes = QJsonDocument::fromJson(file.readAll()).object().value(QStringLiteral("codes")).toObject();
+    if (codes.isEmpty())
+        return false;
+    m_layers.insert(language, codes);
+    return true;
+}
+
+QStringList DtcDatabase::brandLanguages(const QString &brand) const
+{
+    const auto it = m_brands.constFind(brand);
+    if (it == m_brands.cend())
+        return {};
+    QStringList others(it->languages.cbegin(), it->languages.cend());
+    others.removeAll(QStringLiteral("en"));
+    others.sort();
+    return QStringList{QStringLiteral("en")} + others;
+}
+
 bool DtcDatabase::loadBrandFile(const QString &path)
 {
     QFile file(path);
@@ -73,6 +98,13 @@ bool DtcDatabase::loadBrandFile(const QString &path)
         const QString key = it.key();
         const qsizetype at = key.indexOf(QLatin1Char('@'));
         pack.codes.insert(at < 0 ? key.toUpper() : key.left(at).toUpper() + key.mid(at), it.value());
+        // The text of an entry sits under one key per language ("en", "ro"...):
+        // the only values in an entry that are objects.
+        const QJsonObject entry = it.value().toObject();
+        for (auto field = entry.begin(); field != entry.end(); ++field) {
+            if (field.value().isObject())
+                pack.languages.insert(field.key());
+        }
     }
     return !codes.isEmpty();
 }
@@ -152,14 +184,15 @@ DtcInfo DtcDatabase::lookup(const QString &rawCode, const QString &brand, const 
 
     fillFrom(info, generic);
     info.language = QStringLiteral("en");
-    if (language == QLatin1String("ro")) {
-        // Romanian title for every code; full text where it has been translated.
-        const QJsonObject ro = m_codesRo.value(info.code).toObject();
-        if (ro.contains(QStringLiteral("d"))) {
-            fillFrom(info, ro);
-            info.language = QStringLiteral("ro");
-        } else if (ro.contains(QStringLiteral("t"))) {
-            info.title = ro.value(QStringLiteral("t")).toString();
+    if (const auto layer = m_layers.constFind(language); layer != m_layers.cend()) {
+        // The translated title where the layer has one; the full text only
+        // where the whole explanation has been translated (no half-English mix).
+        const QJsonObject layered = layer->value(info.code).toObject();
+        if (layered.contains(QStringLiteral("d"))) {
+            fillFrom(info, layered);
+            info.language = language;
+        } else if (layered.contains(QStringLiteral("t"))) {
+            info.title = layered.value(QStringLiteral("t")).toString();
         }
     }
     info.source = QStringLiteral("generic");
