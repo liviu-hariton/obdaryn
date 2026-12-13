@@ -4973,8 +4973,2112 @@
         <translation>Module</translation>
     </message>
     <message>
+        <source>Stats</source>
+        <translation>Statistici</translation>
+    </message>
+    <message>
         <source>Unknown</source>
         <translation>Necunoscut</translation>
+    </message>
+    <message>
+        <source>%1 V battery state of charge</source>
+        <translation>Nivelul de încărcare al bateriei de %1 V</translation>
+    </message>
+    <message>
+        <source>%1 v battery state of charge</source>
+        <translation>Nivelul de încărcare al bateriei de %1 V</translation>
+    </message>
+    <message>
+        <source>%1 V battery state of health</source>
+        <translation>Starea bateriei de %1 V (SOH)</translation>
+    </message>
+    <message>
+        <source>%1 v battery state of health</source>
+        <translation>Starea bateriei de %1 V (SOH)</translation>
+    </message>
+    <message>
+        <source>%1V battery charge</source>
+        <translation>Încărcarea bateriei de %1 V</translation>
+    </message>
+    <message>
+        <source>%1v battery charge</source>
+        <translation>Încărcarea bateriei de %1 V</translation>
+    </message>
+    <message>
+        <source>%1V battery state of charge</source>
+        <translation>Nivelul de încărcare al bateriei de %1 V</translation>
+    </message>
+    <message>
+        <source>%1V battery state of charge raw</source>
+        <translation>Nivelul de încărcare al bateriei de %1 V (brut)</translation>
+    </message>
+    <message>
+        <source>%1V battery temperature</source>
+        <translation>Temperatura bateriei de %1 V</translation>
+    </message>
+    <message>
+        <source>%1v battery voltage</source>
+        <translation>Tensiunea bateriei de %1 V</translation>
+    </message>
+    <message>
+        <source>%1V relay on/off request</source>
+        <translation>Releul de %1 V: comandă pornit/oprit</translation>
+    </message>
+    <message>
+        <source>%1V relay status</source>
+        <translation>Starea releului de %1 V</translation>
+    </message>
+    <message>
+        <source>Aux battery SOC</source>
+        <translation>Nivelul de încărcare al bateriei auxiliare</translation>
+    </message>
+    <message>
+        <source>Aux battery SOH</source>
+        <translation>Starea bateriei auxiliare (SOH)</translation>
+    </message>
+    <message>
+        <source>Aux battery state of charge</source>
+        <translation>Nivelul de încărcare al bateriei auxiliare</translation>
+    </message>
+    <message>
+        <source>Aux battery state of health</source>
+        <translation>Starea bateriei auxiliare (SOH)</translation>
+    </message>
+    <message>
+        <source>Auxiliary battery current</source>
+        <translation>Curentul bateriei auxiliare</translation>
+    </message>
+    <message>
+        <source>Auxiliary battery state of charge</source>
+        <translation>Nivelul de încărcare al bateriei auxiliare</translation>
+    </message>
+    <message>
+        <source>Auxiliary battery temperature</source>
+        <translation>Temperatura bateriei auxiliare</translation>
+    </message>
+    <message>
+        <source>Auxiliary battery voltage</source>
+        <translation>Tensiunea bateriei auxiliare</translation>
+    </message>
+    <message>
+        <source>Auxiliary battery voltage, vehicle control unit</source>
+        <translation>Tensiunea bateriei auxiliare, după calculatorul vehiculului</translation>
+    </message>
+    <message>
+        <source>Battery auxiliary voltage</source>
+        <translation>Tensiunea bateriei auxiliare</translation>
+    </message>
+    <message>
+        <source>Battery capacity, battery sensor</source>
+        <translation>Capacitatea bateriei (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery charge flag, battery sensor</source>
+        <translation>Indicator de încărcare a bateriei (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery current</source>
+        <translation>Curentul bateriei</translation>
+    </message>
+    <message>
+        <source>Battery current, battery sensor</source>
+        <translation>Curentul bateriei (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery health aging flag, battery sensor</source>
+        <translation>Indicator de uzură a bateriei (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery is in use to crank the engine flag, battery sensor</source>
+        <translation>Indicator: bateria pornește motorul (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery quiescent current flag, battery sensor</source>
+        <translation>Indicator de curent de repaus (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery sensor invalid condition flag, battery sensor</source>
+        <translation>Indicator de stare invalidă a senzorului bateriei</translation>
+    </message>
+    <message>
+        <source>Battery state of charge, battery sensor</source>
+        <translation>Nivelul de încărcare al bateriei (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery state of function, battery sensor</source>
+        <translation>Capacitatea de funcționare a bateriei (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery state of health, battery sensor</source>
+        <translation>Starea bateriei, SOH (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery temperature, battery sensor</source>
+        <translation>Temperatura bateriei (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery voltage, battery sensor</source>
+        <translation>Tensiunea bateriei (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Battery work time total</source>
+        <translation>Timpul total de funcționare a bateriei</translation>
+    </message>
+    <message>
+        <source>Cluster Voltage</source>
+        <translation>Tensiunea la bord</translation>
+    </message>
+    <message>
+        <source>Control module voltage</source>
+        <translation>Tensiunea calculatorului</translation>
+    </message>
+    <message>
+        <source>Control module voltage after ignition</source>
+        <translation>Tensiunea calculatorului după contact</translation>
+    </message>
+    <message>
+        <source>Control module voltage after ignition, raw count</source>
+        <translation>Tensiunea calculatorului după contact (valoare brută)</translation>
+    </message>
+    <message>
+        <source>Control module voltage, raw count</source>
+        <translation>Tensiunea calculatorului (valoare brută)</translation>
+    </message>
+    <message>
+        <source>Desired alternator voltage duty cycle, battery sensor</source>
+        <translation>Factorul de umplere cerut pentru tensiunea alternatorului (senzorul bateriei)</translation>
+    </message>
+    <message>
+        <source>Ignition voltage</source>
+        <translation>Tensiunea de contact</translation>
+    </message>
+    <message>
+        <source>Response error from battery sensor flag, battery sensor</source>
+        <translation>Indicator de eroare de răspuns a senzorului bateriei</translation>
+    </message>
+    <message>
+        <source>Supply voltage</source>
+        <translation>Tensiunea de alimentare</translation>
+    </message>
+    <message>
+        <source>System voltage</source>
+        <translation>Tensiunea sistemului</translation>
+    </message>
+    <message>
+        <source>Available charge power</source>
+        <translation>Puterea de încărcare disponibilă</translation>
+    </message>
+    <message>
+        <source>Available discharge power</source>
+        <translation>Puterea de descărcare disponibilă</translation>
+    </message>
+    <message>
+        <source>Battery cell voltage deviation</source>
+        <translation>Diferența de tensiune între celulele bateriei</translation>
+    </message>
+    <message>
+        <source>Battery DC voltage</source>
+        <translation>Tensiunea DC a bateriei</translation>
+    </message>
+    <message>
+        <source>Battery fan duty feedback</source>
+        <translation>Ventilatorul bateriei: factorul de umplere măsurat</translation>
+    </message>
+    <message>
+        <source>Battery fan feedback</source>
+        <translation>Ventilatorul bateriei: valoarea măsurată</translation>
+    </message>
+    <message>
+        <source>Battery fan status</source>
+        <translation>Starea ventilatorului bateriei</translation>
+    </message>
+    <message>
+        <source>Battery heater %1 temperature</source>
+        <translation>Temperatura încălzitorului %1 al bateriei</translation>
+    </message>
+    <message>
+        <source>Battery inlet temperature</source>
+        <translation>Temperatura la intrarea în baterie</translation>
+    </message>
+    <message>
+        <source>Battery main relay</source>
+        <translation>Releul principal al bateriei</translation>
+    </message>
+    <message>
+        <source>Battery main relay status</source>
+        <translation>Starea releului principal al bateriei</translation>
+    </message>
+    <message>
+        <source>Battery management state</source>
+        <translation>Starea sistemului de gestionare a bateriei</translation>
+    </message>
+    <message>
+        <source>Battery management system ignition</source>
+        <translation>Contactul sistemului de gestionare a bateriei (BMS)</translation>
+    </message>
+    <message>
+        <source>Battery management system main relay</source>
+        <translation>Releul principal al sistemului de gestionare a bateriei (BMS)</translation>
+    </message>
+    <message>
+        <source>Battery max temperature</source>
+        <translation>Temperatura maximă a bateriei</translation>
+    </message>
+    <message>
+        <source>Battery min temp</source>
+        <translation>Temperatura minimă a bateriei</translation>
+    </message>
+    <message>
+        <source>Battery min temperature</source>
+        <translation>Temperatura minimă a bateriei</translation>
+    </message>
+    <message>
+        <source>Battery mod %1 temp</source>
+        <translation>Temperatura modulului %1 al bateriei</translation>
+    </message>
+    <message>
+        <source>Battery module %1 temperature</source>
+        <translation>Temperatura modulului %1 al bateriei</translation>
+    </message>
+    <message>
+        <source>Battery pack B%1</source>
+        <translation>Pachetul de baterii B%1</translation>
+    </message>
+    <message>
+        <source>Battery state of charge</source>
+        <translation>Nivelul de încărcare al bateriei</translation>
+    </message>
+    <message>
+        <source>Battery temperature</source>
+        <translation>Temperatura bateriei</translation>
+    </message>
+    <message>
+        <source>Battery temperature at cooling input</source>
+        <translation>Temperatura bateriei la intrarea răcirii</translation>
+    </message>
+    <message>
+        <source>Battery temperature at the power relay assembly</source>
+        <translation>Temperatura bateriei la blocul releelor de putere</translation>
+    </message>
+    <message>
+        <source>Battery temperature at WCS input</source>
+        <translation>Temperatura bateriei la intrarea WCS</translation>
+    </message>
+    <message>
+        <source>Battery temperature, power relay assembly</source>
+        <translation>Temperatura bateriei la blocul releelor de putere</translation>
+    </message>
+    <message>
+        <source>Cell voltage %1</source>
+        <translation>Tensiunea celulei %1</translation>
+    </message>
+    <message>
+        <source>High voltage battery, max current</source>
+        <translation>Bateria de înaltă tensiune, curent maxim</translation>
+    </message>
+    <message>
+        <source>High voltage battery, max voltage</source>
+        <translation>Bateria de înaltă tensiune, tensiune maximă</translation>
+    </message>
+    <message>
+        <source>High voltage battery, state of charge</source>
+        <translation>Bateria de înaltă tensiune, nivel de încărcare</translation>
+    </message>
+    <message>
+        <source>High voltage battery, target current</source>
+        <translation>Bateria de înaltă tensiune, curent țintă</translation>
+    </message>
+    <message>
+        <source>High voltage battery, target voltage</source>
+        <translation>Bateria de înaltă tensiune, tensiune țintă</translation>
+    </message>
+    <message>
+        <source>High voltage battery, voltage</source>
+        <translation>Bateria de înaltă tensiune, tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery charge</source>
+        <translation>Încărcarea bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery charge (dash)</source>
+        <translation>Încărcarea bateriei de înaltă tensiune (afișată la bord)</translation>
+    </message>
+    <message>
+        <source>HV battery charge (displayed)</source>
+        <translation>Încărcarea bateriei de înaltă tensiune (afișată)</translation>
+    </message>
+    <message>
+        <source>HV battery charge, dashboard</source>
+        <translation>Încărcarea bateriei de înaltă tensiune (afișată la bord)</translation>
+    </message>
+    <message>
+        <source>HV battery charge, displayed</source>
+        <translation>Încărcarea bateriei de înaltă tensiune (afișată)</translation>
+    </message>
+    <message>
+        <source>HV battery charging</source>
+        <translation>Bateria de înaltă tensiune se încarcă</translation>
+    </message>
+    <message>
+        <source>HV battery current</source>
+        <translation>Curentul bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery DC voltage</source>
+        <translation>Tensiunea DC a bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery fan</source>
+        <translation>Ventilatorul bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery fan status</source>
+        <translation>Starea ventilatorului bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery health</source>
+        <translation>Starea bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery heater %1 raw</source>
+        <translation>Încălzitorul %1 al bateriei de înaltă tensiune (brut)</translation>
+    </message>
+    <message>
+        <source>HV battery heater %1 temperature</source>
+        <translation>Temperatura încălzitorului %1 al bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery heater %1 temperature raw</source>
+        <translation>Temperatura încălzitorului %1 al bateriei de înaltă tensiune (brut)</translation>
+    </message>
+    <message>
+        <source>HV battery heater %1 temperature, raw byte</source>
+        <translation>Temperatura încălzitorului %1 al bateriei de înaltă tensiune (octet brut)</translation>
+    </message>
+    <message>
+        <source>HV battery max deteriation cell id</source>
+        <translation>Celula cea mai uzată a bateriei de înaltă tensiune (nr.)</translation>
+    </message>
+    <message>
+        <source>HV battery max deterioration cell id</source>
+        <translation>Celula cea mai uzată a bateriei de înaltă tensiune (nr.)</translation>
+    </message>
+    <message>
+        <source>HV battery min deteriation</source>
+        <translation>Uzura minimă a celulelor bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery min deteriation cell id</source>
+        <translation>Celula cea mai puțin uzată a bateriei de înaltă tensiune (nr.)</translation>
+    </message>
+    <message>
+        <source>HV battery min deterioration</source>
+        <translation>Uzura minimă a celulelor bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery min deterioration cell id</source>
+        <translation>Celula cea mai puțin uzată a bateriei de înaltă tensiune (nr.)</translation>
+    </message>
+    <message>
+        <source>HV battery module %1 voltage</source>
+        <translation>Tensiunea modulului %1 al bateriei de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery remaining energy</source>
+        <translation>Energia rămasă în bateria de înaltă tensiune</translation>
+    </message>
+    <message>
+        <source>HV battery state of health</source>
+        <translation>Starea bateriei de înaltă tensiune (SOH)</translation>
+    </message>
+    <message>
+        <source>HV battery temperature (max)</source>
+        <translation>Temperatura bateriei de înaltă tensiune (maximă)</translation>
+    </message>
+    <message>
+        <source>HV battery temperature (min)</source>
+        <translation>Temperatura bateriei de înaltă tensiune (minimă)</translation>
+    </message>
+    <message>
+        <source>HV battery temperature (module %1)</source>
+        <translation>Temperatura bateriei de înaltă tensiune (modulul %1)</translation>
+    </message>
+    <message>
+        <source>HV battery temperature, maximum</source>
+        <translation>Temperatura bateriei de înaltă tensiune, maximă</translation>
+    </message>
+    <message>
+        <source>HV battery temperature, minimum</source>
+        <translation>Temperatura bateriei de înaltă tensiune, minimă</translation>
+    </message>
+    <message>
+        <source>HV battery temperature, module %1</source>
+        <translation>Temperatura bateriei de înaltă tensiune, modulul %1</translation>
+    </message>
+    <message>
+        <source>HV battery voltage (DC)</source>
+        <translation>Tensiunea bateriei de înaltă tensiune (DC)</translation>
+    </message>
+    <message>
+        <source>HV battery voltage, DC</source>
+        <translation>Tensiunea bateriei de înaltă tensiune, DC</translation>
+    </message>
+    <message>
+        <source>HV cell deviation (voltage)</source>
+        <translation>Diferența de tensiune între celule (înaltă tensiune)</translation>
+    </message>
+    <message>
+        <source>HV cell deviation, voltage</source>
+        <translation>Diferența de tensiune între celule (înaltă tensiune)</translation>
+    </message>
+    <message>
+        <source>HV cell voltage deviation</source>
+        <translation>Diferența de tensiune între celule (înaltă tensiune)</translation>
+    </message>
+    <message>
+        <source>Isolation resistance</source>
+        <translation>Rezistența de izolație</translation>
+    </message>
+    <message>
+        <source>Least deteriorated cell number</source>
+        <translation>Numărul celulei cel mai puțin uzate</translation>
+    </message>
+    <message>
+        <source>Maximum cell voltage</source>
+        <translation>Tensiunea maximă a unei celule</translation>
+    </message>
+    <message>
+        <source>Maximum cell voltage id</source>
+        <translation>Celula cu tensiunea maximă (nr.)</translation>
+    </message>
+    <message>
+        <source>Maximum cell voltage no</source>
+        <translation>Celula cu tensiunea maximă (nr.)</translation>
+    </message>
+    <message>
+        <source>Minimum cell deterioration</source>
+        <translation>Uzura minimă a celulelor</translation>
+    </message>
+    <message>
+        <source>Minimum cell voltage</source>
+        <translation>Tensiunea minimă a unei celule</translation>
+    </message>
+    <message>
+        <source>Minimum cell voltage id</source>
+        <translation>Celula cu tensiunea minimă (nr.)</translation>
+    </message>
+    <message>
+        <source>Minimum cell voltage no</source>
+        <translation>Celula cu tensiunea minimă (nr.)</translation>
+    </message>
+    <message>
+        <source>Most deteriorated cell number</source>
+        <translation>Numărul celulei celei mai uzate</translation>
+    </message>
+    <message>
+        <source>Niro_airbag h/wire duty</source>
+        <translation>Semnalul cablat de la airbag (factor de umplere)</translation>
+    </message>
+    <message>
+        <source>Niro_auxiliary battery voltage</source>
+        <translation>Tensiunea bateriei auxiliare</translation>
+    </message>
+    <message>
+        <source>Niro_available charge power</source>
+        <translation>Puterea de încărcare disponibilă</translation>
+    </message>
+    <message>
+        <source>Niro_available discharge power</source>
+        <translation>Puterea de descărcare disponibilă</translation>
+    </message>
+    <message>
+        <source>Niro_battery cell voltage deviation</source>
+        <translation>Diferența de tensiune între celulele bateriei</translation>
+    </message>
+    <message>
+        <source>Niro_battery DC voltage</source>
+        <translation>Tensiunea DC a bateriei</translation>
+    </message>
+    <message>
+        <source>Niro_battery fan feedback</source>
+        <translation>Ventilatorul bateriei: valoarea măsurată</translation>
+    </message>
+    <message>
+        <source>Niro_battery fan status</source>
+        <translation>Starea ventilatorului bateriei</translation>
+    </message>
+    <message>
+        <source>Niro_battery inlet temperature</source>
+        <translation>Temperatura la intrarea în baterie</translation>
+    </message>
+    <message>
+        <source>Niro_battery max temperature</source>
+        <translation>Temperatura maximă a bateriei</translation>
+    </message>
+    <message>
+        <source>Niro_battery min temperature</source>
+        <translation>Temperatura minimă a bateriei</translation>
+    </message>
+    <message>
+        <source>Niro_battery module %1 temperature</source>
+        <translation>Temperatura modulului %1 al bateriei</translation>
+    </message>
+    <message>
+        <source>Niro_battery unknown %1 raw</source>
+        <translation>Valoare necunoscută a bateriei %1 (brut)</translation>
+    </message>
+    <message>
+        <source>Niro_battery unknown %1 temperature</source>
+        <translation>Temperatură necunoscută a bateriei %1</translation>
+    </message>
+    <message>
+        <source>Niro_battery, current</source>
+        <translation>Curentul bateriei</translation>
+    </message>
+    <message>
+        <source>Niro_bms ignition</source>
+        <translation>Contactul sistemului de gestionare a bateriei (BMS)</translation>
+    </message>
+    <message>
+        <source>Niro_bms main relay</source>
+        <translation>Releul principal al sistemului de gestionare a bateriei (BMS)</translation>
+    </message>
+    <message>
+        <source>Niro_cell voltage %1</source>
+        <translation>Tensiunea celulei %1</translation>
+    </message>
+    <message>
+        <source>Niro_cumulative charge, current</source>
+        <translation>Sarcina totală încărcată</translation>
+    </message>
+    <message>
+        <source>Niro_cumulative discharge, current</source>
+        <translation>Sarcina totală descărcată</translation>
+    </message>
+    <message>
+        <source>Niro_cumulative energy charged</source>
+        <translation>Energia totală încărcată</translation>
+    </message>
+    <message>
+        <source>Niro_cumulative energy discharged</source>
+        <translation>Energia totală descărcată</translation>
+    </message>
+    <message>
+        <source>Niro_drive motor speed %1</source>
+        <translation>Turația motorului electric de tracțiune %1</translation>
+    </message>
+    <message>
+        <source>Niro_inverter capacitor voltage</source>
+        <translation>Tensiunea condensatorului invertorului</translation>
+    </message>
+    <message>
+        <source>Niro_isolation resistance</source>
+        <translation>Rezistența de izolație</translation>
+    </message>
+    <message>
+        <source>Niro_maximum cell voltage</source>
+        <translation>Tensiunea maximă a unei celule</translation>
+    </message>
+    <message>
+        <source>Niro_maximum cell voltage no.</source>
+        <translation>Celula cu tensiunea maximă (nr.)</translation>
+    </message>
+    <message>
+        <source>Niro_maximum deterioration</source>
+        <translation>Uzura maximă a celulelor</translation>
+    </message>
+    <message>
+        <source>Niro_maximum deterioration cell no.</source>
+        <translation>Celula cea mai uzată (nr.)</translation>
+    </message>
+    <message>
+        <source>Niro_maximum deterioration raw</source>
+        <translation>Uzura maximă a celulelor (brut)</translation>
+    </message>
+    <message>
+        <source>Niro_minimum cell voltage</source>
+        <translation>Tensiunea minimă a unei celule</translation>
+    </message>
+    <message>
+        <source>Niro_minimum cell voltage no.</source>
+        <translation>Celula cu tensiunea minimă (nr.)</translation>
+    </message>
+    <message>
+        <source>Niro_minimum deterioration</source>
+        <translation>Uzura minimă a celulelor</translation>
+    </message>
+    <message>
+        <source>Niro_minimum deterioration cell no.</source>
+        <translation>Celula cea mai puțin uzată (nr.)</translation>
+    </message>
+    <message>
+        <source>Niro_minimum deterioration raw</source>
+        <translation>Uzura minimă a celulelor (brut)</translation>
+    </message>
+    <message>
+        <source>Niro_rpm unknown</source>
+        <translation>Turație necunoscută</translation>
+    </message>
+    <message>
+        <source>Niro_state of charge battery management system</source>
+        <translation>Nivelul de încărcare după sistemul de gestionare a bateriei</translation>
+    </message>
+    <message>
+        <source>State of charge</source>
+        <translation>Nivelul de încărcare</translation>
+    </message>
+    <message>
+        <source>A/C charger current</source>
+        <translation>Curentul încărcătorului AC</translation>
+    </message>
+    <message>
+        <source>A/C charging counter</source>
+        <translation>Numărul de încărcări AC</translation>
+    </message>
+    <message>
+        <source>A/C charging time</source>
+        <translation>Durata încărcării AC</translation>
+    </message>
+    <message>
+        <source>A/C charging time, after plug-in</source>
+        <translation>Durata încărcării AC de la conectare</translation>
+    </message>
+    <message>
+        <source>AC charging state</source>
+        <translation>Starea încărcării AC</translation>
+    </message>
+    <message>
+        <source>AC inlet temperature %1</source>
+        <translation>Temperatura prizei de încărcare AC %1</translation>
+    </message>
+    <message>
+        <source>Accumulated normal charging energy</source>
+        <translation>Energia totală din încărcarea normală</translation>
+    </message>
+    <message>
+        <source>Charge mode A/C maximum current limit</source>
+        <translation>Încărcare AC: limita maximă de curent</translation>
+    </message>
+    <message>
+        <source>Charge mode DC maximum current limit</source>
+        <translation>Încărcare DC: limita maximă de curent</translation>
+    </message>
+    <message>
+        <source>Charge mode DC target voltage</source>
+        <translation>Încărcare DC: tensiunea țintă</translation>
+    </message>
+    <message>
+        <source>Charger AC input current, RMS</source>
+        <translation>Curentul AC la intrarea încărcătorului (RMS)</translation>
+    </message>
+    <message>
+        <source>Charger AC input current, root mean square</source>
+        <translation>Curentul AC la intrarea încărcătorului (RMS)</translation>
+    </message>
+    <message>
+        <source>Charger AC input voltage, instant</source>
+        <translation>Tensiunea AC la intrarea încărcătorului (instantanee)</translation>
+    </message>
+    <message>
+        <source>Charger AC input voltage, RMS</source>
+        <translation>Tensiunea AC la intrarea încărcătorului (RMS)</translation>
+    </message>
+    <message>
+        <source>Charger AC input voltage, root mean square</source>
+        <translation>Tensiunea AC la intrarea încărcătorului (RMS)</translation>
+    </message>
+    <message>
+        <source>Charger temperature a</source>
+        <translation>Temperatura încărcătorului A</translation>
+    </message>
+    <message>
+        <source>Charger temperature b</source>
+        <translation>Temperatura încărcătorului B</translation>
+    </message>
+    <message>
+        <source>Charging socket connected</source>
+        <translation>Cablul de încărcare conectat</translation>
+    </message>
+    <message>
+        <source>Charging station target current</source>
+        <translation>Curentul țintă al stației de încărcare</translation>
+    </message>
+    <message>
+        <source>Charging station target voltage</source>
+        <translation>Tensiunea țintă a stației de încărcare</translation>
+    </message>
+    <message>
+        <source>Charging?</source>
+        <translation>Se încarcă?</translation>
+    </message>
+    <message>
+        <source>Control pilot duty cycle</source>
+        <translation>Factorul de umplere al semnalului pilot (CP)</translation>
+    </message>
+    <message>
+        <source>Control pilot voltage</source>
+        <translation>Tensiunea semnalului pilot (CP)</translation>
+    </message>
+    <message>
+        <source>Cumulative charge current</source>
+        <translation>Sarcina totală încărcată</translation>
+    </message>
+    <message>
+        <source>Cumulative DC charging time</source>
+        <translation>Durata totală a încărcărilor DC</translation>
+    </message>
+    <message>
+        <source>Cumulative discharge current</source>
+        <translation>Sarcina totală descărcată</translation>
+    </message>
+    <message>
+        <source>Cumulative energy charged</source>
+        <translation>Energia totală încărcată</translation>
+    </message>
+    <message>
+        <source>Cumulative energy discharged</source>
+        <translation>Energia totală descărcată</translation>
+    </message>
+    <message>
+        <source>DC charger current capability</source>
+        <translation>Curentul maxim al încărcătorului DC</translation>
+    </message>
+    <message>
+        <source>DC charging counter</source>
+        <translation>Numărul de încărcări DC</translation>
+    </message>
+    <message>
+        <source>DC charging state</source>
+        <translation>Starea încărcării DC</translation>
+    </message>
+    <message>
+        <source>DC charging time, after plug-in</source>
+        <translation>Durata încărcării DC de la conectare</translation>
+    </message>
+    <message>
+        <source>DC inlet temperature %1</source>
+        <translation>Temperatura prizei de încărcare DC %1</translation>
+    </message>
+    <message>
+        <source>Discharge mode A/C maximum current limit</source>
+        <translation>Descărcare AC: limita maximă de curent</translation>
+    </message>
+    <message>
+        <source>Discharge mode A/C target voltage</source>
+        <translation>Descărcare AC: tensiunea țintă</translation>
+    </message>
+    <message>
+        <source>Discharge mode DC maximum current limit</source>
+        <translation>Descărcare DC: limita maximă de curent</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, current</source>
+        <translation>Stația de încărcare, curent</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, current, max</source>
+        <translation>Stația de încărcare, curent maxim</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, current, min</source>
+        <translation>Stația de încărcare, curent minim</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, power, delivered</source>
+        <translation>Stația de încărcare, putere livrată</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, power, main</source>
+        <translation>Stația de încărcare, putere principală</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, power, max</source>
+        <translation>Stația de încărcare, putere maximă</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, regulation tolerance</source>
+        <translation>Stația de încărcare, toleranța de reglare</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, target current</source>
+        <translation>Stația de încărcare, curent țintă</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, target voltage</source>
+        <translation>Stația de încărcare, tensiune țintă</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, voltage</source>
+        <translation>Stația de încărcare, tensiune</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, voltage, max</source>
+        <translation>Stația de încărcare, tensiune maximă</translation>
+    </message>
+    <message>
+        <source>Electric vehicle supply equipment, voltage, min</source>
+        <translation>Stația de încărcare, tensiune minimă</translation>
+    </message>
+    <message>
+        <source>Estimated charging power</source>
+        <translation>Puterea de încărcare estimată</translation>
+    </message>
+    <message>
+        <source>EVSE target current</source>
+        <translation>Curentul țintă al stației de încărcare</translation>
+    </message>
+    <message>
+        <source>EVSE target voltage</source>
+        <translation>Tensiunea țintă a stației de încărcare</translation>
+    </message>
+    <message>
+        <source>Normal charge port</source>
+        <translation>Priza de încărcare normală</translation>
+    </message>
+    <message>
+        <source>Normal charge port state</source>
+        <translation>Starea prizei de încărcare normale</translation>
+    </message>
+    <message>
+        <source>Normal charging energy, total</source>
+        <translation>Energia totală din încărcarea normală</translation>
+    </message>
+    <message>
+        <source>Normal charging, count</source>
+        <translation>Numărul de încărcări normale</translation>
+    </message>
+    <message>
+        <source>Number of DC charges</source>
+        <translation>Numărul de încărcări DC</translation>
+    </message>
+    <message>
+        <source>Number of quick charging</source>
+        <translation>Numărul de încărcări rapide</translation>
+    </message>
+    <message>
+        <source>Number of standard charging</source>
+        <translation>Numărul de încărcări normale</translation>
+    </message>
+    <message>
+        <source>On-board charger, AC current a</source>
+        <translation>Încărcătorul de bord, curent AC A</translation>
+    </message>
+    <message>
+        <source>On-board charger, AC current b</source>
+        <translation>Încărcătorul de bord, curent AC B</translation>
+    </message>
+    <message>
+        <source>On-board charger, AC frequency</source>
+        <translation>Încărcătorul de bord, frecvența AC</translation>
+    </message>
+    <message>
+        <source>On-board charger, AC input current sensor a signal voltage</source>
+        <translation>Încărcătorul de bord, tensiunea senzorului de curent AC A</translation>
+    </message>
+    <message>
+        <source>On-board charger, AC input current sensor b signal voltage</source>
+        <translation>Încărcătorul de bord, tensiunea senzorului de curent AC B</translation>
+    </message>
+    <message>
+        <source>On-board charger, AC total current</source>
+        <translation>Încărcătorul de bord, curent AC total</translation>
+    </message>
+    <message>
+        <source>On-board charger, AC voltage a</source>
+        <translation>Încărcătorul de bord, tensiune AC A</translation>
+    </message>
+    <message>
+        <source>On-board charger, AC voltage b</source>
+        <translation>Încărcătorul de bord, tensiune AC B</translation>
+    </message>
+    <message>
+        <source>On-board charger, charge mode DC target current</source>
+        <translation>Încărcătorul de bord, curent DC țintă la încărcare</translation>
+    </message>
+    <message>
+        <source>On-board charger, charge mode DC target voltage</source>
+        <translation>Încărcătorul de bord, tensiune DC țintă la încărcare</translation>
+    </message>
+    <message>
+        <source>On-board charger, charging AC current</source>
+        <translation>Încărcătorul de bord, curent AC la încărcare</translation>
+    </message>
+    <message>
+        <source>On-board charger, charging AC voltage</source>
+        <translation>Încărcătorul de bord, tensiune AC la încărcare</translation>
+    </message>
+    <message>
+        <source>On-board charger, charging DC current</source>
+        <translation>Încărcătorul de bord, curent DC la încărcare</translation>
+    </message>
+    <message>
+        <source>On-board charger, charging DC voltage</source>
+        <translation>Încărcătorul de bord, tensiune DC la încărcare</translation>
+    </message>
+    <message>
+        <source>On-board charger, DC current a</source>
+        <translation>Încărcătorul de bord, curent DC A</translation>
+    </message>
+    <message>
+        <source>On-board charger, DC current b</source>
+        <translation>Încărcătorul de bord, curent DC B</translation>
+    </message>
+    <message>
+        <source>On-board charger, DC current total</source>
+        <translation>Încărcătorul de bord, curent DC total</translation>
+    </message>
+    <message>
+        <source>On-board charger, DC voltage</source>
+        <translation>Încărcătorul de bord, tensiune DC</translation>
+    </message>
+    <message>
+        <source>On-board charger, DC voltage raw</source>
+        <translation>Încărcătorul de bord, tensiune DC (brut)</translation>
+    </message>
+    <message>
+        <source>On-board charger, DC voltage, raw bytes</source>
+        <translation>Încărcătorul de bord, tensiune DC (octeți bruți)</translation>
+    </message>
+    <message>
+        <source>On-board charger, discharging AC current</source>
+        <translation>Încărcătorul de bord, curent AC la descărcare</translation>
+    </message>
+    <message>
+        <source>On-board charger, discharging DC current</source>
+        <translation>Încărcătorul de bord, curent DC la descărcare</translation>
+    </message>
+    <message>
+        <source>On-board charger, raw byte %1</source>
+        <translation>Încărcătorul de bord, octetul brut %1</translation>
+    </message>
+    <message>
+        <source>On-board charger, raw bytes %1 to %2</source>
+        <translation>Încărcătorul de bord, octeții bruți %1-%2</translation>
+    </message>
+    <message>
+        <source>On-board charger, temperature a</source>
+        <translation>Încărcătorul de bord, temperatura A</translation>
+    </message>
+    <message>
+        <source>On-board charger, temperature b</source>
+        <translation>Încărcătorul de bord, temperatura B</translation>
+    </message>
+    <message>
+        <source>Proximity detection voltage</source>
+        <translation>Tensiunea de detectare a cablului (PP)</translation>
+    </message>
+    <message>
+        <source>Quick charging energy, total</source>
+        <translation>Energia totală din încărcarea rapidă</translation>
+    </message>
+    <message>
+        <source>Quick charging, count</source>
+        <translation>Numărul de încărcări rapide</translation>
+    </message>
+    <message>
+        <source>Rapid charge port</source>
+        <translation>Priza de încărcare rapidă</translation>
+    </message>
+    <message>
+        <source>Rapid charge port state</source>
+        <translation>Starea prizei de încărcare rapide</translation>
+    </message>
+    <message>
+        <source>Total charge (current)</source>
+        <translation>Sarcina totală încărcată</translation>
+    </message>
+    <message>
+        <source>Total charge (energy)</source>
+        <translation>Energia totală încărcată</translation>
+    </message>
+    <message>
+        <source>Total charge current</source>
+        <translation>Sarcina totală încărcată</translation>
+    </message>
+    <message>
+        <source>Total charge energy</source>
+        <translation>Energia totală încărcată</translation>
+    </message>
+    <message>
+        <source>Total charge, current</source>
+        <translation>Sarcina totală încărcată</translation>
+    </message>
+    <message>
+        <source>Total charge, energy</source>
+        <translation>Energia totală încărcată</translation>
+    </message>
+    <message>
+        <source>Total DC charging time</source>
+        <translation>Durata totală a încărcărilor DC</translation>
+    </message>
+    <message>
+        <source>Total discharge (current)</source>
+        <translation>Sarcina totală descărcată</translation>
+    </message>
+    <message>
+        <source>Total discharge (energy)</source>
+        <translation>Energia totală descărcată</translation>
+    </message>
+    <message>
+        <source>Total discharge current</source>
+        <translation>Sarcina totală descărcată</translation>
+    </message>
+    <message>
+        <source>Total discharge energy</source>
+        <translation>Energia totală descărcată</translation>
+    </message>
+    <message>
+        <source>Total discharge, current</source>
+        <translation>Sarcina totală descărcată</translation>
+    </message>
+    <message>
+        <source>Total discharge, energy</source>
+        <translation>Energia totală descărcată</translation>
+    </message>
+    <message>
+        <source>Airbag hard-wire duty</source>
+        <translation>Semnalul cablat de la airbag (factor de umplere)</translation>
+    </message>
+    <message>
+        <source>AUX amps LDC</source>
+        <translation>Curentul convertorului DC-DC (LDC)</translation>
+    </message>
+    <message>
+        <source>Drive motor speed</source>
+        <translation>Turația motorului electric de tracțiune</translation>
+    </message>
+    <message>
+        <source>Drive motor speed %1</source>
+        <translation>Turația motorului electric de tracțiune %1</translation>
+    </message>
+    <message>
+        <source>Drive motor speed, vehicle control unit</source>
+        <translation>Turația motorului electric de tracțiune, după calculatorul vehiculului</translation>
+    </message>
+    <message>
+        <source>Electric oil pump, actual speed</source>
+        <translation>Pompa electrică de ulei, turația reală</translation>
+    </message>
+    <message>
+        <source>Electric oil pump, commanded speed</source>
+        <translation>Pompa electrică de ulei, turația cerută</translation>
+    </message>
+    <message>
+        <source>Electric oil pump, current DC</source>
+        <translation>Pompa electrică de ulei, curent DC</translation>
+    </message>
+    <message>
+        <source>Electric oil pump, current IQ</source>
+        <translation>Pompa electrică de ulei, curent Iq</translation>
+    </message>
+    <message>
+        <source>Electric water pump, actual rotation speed</source>
+        <translation>Pompa electrică de apă, turația reală</translation>
+    </message>
+    <message>
+        <source>Electric water pump, commanded rotation speed</source>
+        <translation>Pompa electrică de apă, turația cerută</translation>
+    </message>
+    <message>
+        <source>Electric water pump, current DC</source>
+        <translation>Pompa electrică de apă, curent DC</translation>
+    </message>
+    <message>
+        <source>Electric water pump, voltage DC</source>
+        <translation>Pompa electrică de apă, tensiune DC</translation>
+    </message>
+    <message>
+        <source>Engine clutch pressure command</source>
+        <translation>Presiunea cerută a ambreiajului motorului</translation>
+    </message>
+    <message>
+        <source>Heat sink temperature</source>
+        <translation>Temperatura radiatorului electronicii</translation>
+    </message>
+    <message>
+        <source>Inverter capacitor voltage</source>
+        <translation>Tensiunea condensatorului invertorului</translation>
+    </message>
+    <message>
+        <source>Inverter temperature</source>
+        <translation>Temperatura invertorului</translation>
+    </message>
+    <message>
+        <source>Inverter temperature raw</source>
+        <translation>Temperatura invertorului (brut)</translation>
+    </message>
+    <message>
+        <source>Inverter temperature, raw bytes</source>
+        <translation>Temperatura invertorului (octeți bruți)</translation>
+    </message>
+    <message>
+        <source>Low-voltage dc-dc converter, input voltage</source>
+        <translation>Convertorul DC-DC de joasă tensiune, tensiunea de intrare</translation>
+    </message>
+    <message>
+        <source>Low-voltage dc-dc converter, output current</source>
+        <translation>Convertorul DC-DC de joasă tensiune, curentul de ieșire</translation>
+    </message>
+    <message>
+        <source>Low-voltage dc-dc converter, output voltage</source>
+        <translation>Convertorul DC-DC de joasă tensiune, tensiunea de ieșire</translation>
+    </message>
+    <message>
+        <source>Low-voltage dc-dc converter, temperature</source>
+        <translation>Convertorul DC-DC de joasă tensiune, temperatura</translation>
+    </message>
+    <message>
+        <source>Motor actual torque</source>
+        <translation>Cuplul real al motorului electric</translation>
+    </message>
+    <message>
+        <source>Motor phase current</source>
+        <translation>Curentul de fază al motorului electric</translation>
+    </message>
+    <message>
+        <source>Motor RPM</source>
+        <translation>Turația motorului electric</translation>
+    </message>
+    <message>
+        <source>Motor temperature</source>
+        <translation>Temperatura motorului electric</translation>
+    </message>
+    <message>
+        <source>Oil pump PWM</source>
+        <translation>Pompa de ulei (PWM)</translation>
+    </message>
+    <message>
+        <source>Accelerator pedal position</source>
+        <translation>Poziția pedalei de accelerație</translation>
+    </message>
+    <message>
+        <source>Adaptation value for lower stop of wastegate actuator</source>
+        <translation>Valoarea învățată a opritorului inferior al actuatorului wastegate</translation>
+    </message>
+    <message>
+        <source>Camshaft exhaust position, actual</source>
+        <translation>Poziția arborelui cu came de evacuare, reală</translation>
+    </message>
+    <message>
+        <source>Camshaft exhaust position, commanded</source>
+        <translation>Poziția arborelui cu came de evacuare, cerută</translation>
+    </message>
+    <message>
+        <source>Camshaft intake position, actual</source>
+        <translation>Poziția arborelui cu came de admisie, reală</translation>
+    </message>
+    <message>
+        <source>Camshaft intake position, commanded</source>
+        <translation>Poziția arborelui cu came de admisie, cerută</translation>
+    </message>
+    <message>
+        <source>Commanded torque</source>
+        <translation>Cuplul cerut</translation>
+    </message>
+    <message>
+        <source>Coolant</source>
+        <translation>Lichid de răcire</translation>
+    </message>
+    <message>
+        <source>Coolant fan high speed</source>
+        <translation>Ventilatorul de răcire, treapta mare</translation>
+    </message>
+    <message>
+        <source>Coolant fan high speed (%1.%2)</source>
+        <translation>Ventilatorul de răcire, treapta mare (%1.%2)</translation>
+    </message>
+    <message>
+        <source>Coolant fan high speed, %1.%2</source>
+        <translation>Ventilatorul de răcire, treapta mare, %1.%2</translation>
+    </message>
+    <message>
+        <source>Coolant fan low speed</source>
+        <translation>Ventilatorul de răcire, treapta mică</translation>
+    </message>
+    <message>
+        <source>Coolant fan low speed (%1.%2)</source>
+        <translation>Ventilatorul de răcire, treapta mică (%1.%2)</translation>
+    </message>
+    <message>
+        <source>Coolant fan low speed, %1.%2</source>
+        <translation>Ventilatorul de răcire, treapta mică, %1.%2</translation>
+    </message>
+    <message>
+        <source>Coolant temperature</source>
+        <translation>Temperatura lichidului de răcire</translation>
+    </message>
+    <message>
+        <source>Coolant)</source>
+        <translation>Lichid de răcire</translation>
+    </message>
+    <message>
+        <source>Crankshaft torque</source>
+        <translation>Cuplul la arborele cotit</translation>
+    </message>
+    <message>
+        <source>Emission-relevant misfires, cylinder #%1</source>
+        <translation>Rateuri relevante pentru emisii, cilindrul #%1</translation>
+    </message>
+    <message>
+        <source>Engine coolant fan high speed, on/off</source>
+        <translation>Ventilatorul de răcire, treapta mare, pornit/oprit</translation>
+    </message>
+    <message>
+        <source>Engine coolant fan low speed</source>
+        <translation>Ventilatorul de răcire, treapta mică</translation>
+    </message>
+    <message>
+        <source>Engine Oil Temperature</source>
+        <translation>Temperatura uleiului de motor</translation>
+    </message>
+    <message>
+        <source>Engine running time total</source>
+        <translation>Timpul total de funcționare a motorului</translation>
+    </message>
+    <message>
+        <source>Engine status byte</source>
+        <translation>Octetul de stare al motorului</translation>
+    </message>
+    <message>
+        <source>Engine, actual torque</source>
+        <translation>Motorul, cuplul real</translation>
+    </message>
+    <message>
+        <source>Exhaust cam oil control valve duty</source>
+        <translation>Electrovalva de ulei a camei de evacuare (factor de umplere)</translation>
+    </message>
+    <message>
+        <source>Idle control mode</source>
+        <translation>Modul de control al ralantiului</translation>
+    </message>
+    <message>
+        <source>Ignition</source>
+        <translation>Contact</translation>
+    </message>
+    <message>
+        <source>Ignition retard due to knock control %1</source>
+        <translation>Întârzierea aprinderii de la controlul detonației %1</translation>
+    </message>
+    <message>
+        <source>Intake Air Temperature</source>
+        <translation>Temperatura aerului admis</translation>
+    </message>
+    <message>
+        <source>Intake air temperature sensor voltage</source>
+        <translation>Tensiunea senzorului de temperatură a aerului admis</translation>
+    </message>
+    <message>
+        <source>Intake cam oil control valve duty</source>
+        <translation>Electrovalva de ulei a camei de admisie (factor de umplere)</translation>
+    </message>
+    <message>
+        <source>Intake camshaft position actual</source>
+        <translation>Poziția reală a arborelui cu came de admisie</translation>
+    </message>
+    <message>
+        <source>Intake camshaft position commanded</source>
+        <translation>Poziția cerută a arborelui cu came de admisie</translation>
+    </message>
+    <message>
+        <source>Knock learn cyl %1</source>
+        <translation>Detonație, valoare învățată, cilindrul %1</translation>
+    </message>
+    <message>
+        <source>Knock learn cylinder %1</source>
+        <translation>Detonație, valoare învățată, cilindrul %1</translation>
+    </message>
+    <message>
+        <source>Knock learn, cylinder %1</source>
+        <translation>Detonație, valoare învățată, cilindrul %1</translation>
+    </message>
+    <message>
+        <source>Knock retard cyl %1</source>
+        <translation>Întârzierea aprinderii la detonație, cilindrul %1</translation>
+    </message>
+    <message>
+        <source>Knock retard cylinder #%1</source>
+        <translation>Întârzierea aprinderii la detonație, cilindrul #%1</translation>
+    </message>
+    <message>
+        <source>Knock retard cylinder %1</source>
+        <translation>Întârzierea aprinderii la detonație, cilindrul %1</translation>
+    </message>
+    <message>
+        <source>Malfunction indicator</source>
+        <translation>Martorul de defect (MIL)</translation>
+    </message>
+    <message>
+        <source>Manifold absolute pressure sensor voltage</source>
+        <translation>Tensiunea senzorului de presiune absolută din galerie (MAP)</translation>
+    </message>
+    <message>
+        <source>Manifold pressure sensor voltage</source>
+        <translation>Tensiunea senzorului de presiune din galerie</translation>
+    </message>
+    <message>
+        <source>Max adaptation value for lower mechanical stop of the boost pressure actuator during engine running</source>
+        <translation>Valoarea maximă învățată a opritorului inferior al actuatorului de presiune turbo, cu motorul pornit</translation>
+    </message>
+    <message>
+        <source>Max adaptation value for lower mechanical stop of the boost pressure actuator during engine stop</source>
+        <translation>Valoarea maximă învățată a opritorului inferior al actuatorului de presiune turbo, cu motorul oprit</translation>
+    </message>
+    <message>
+        <source>Min adaptation value for lower mechanical stop of the boost pressure actuator during engine running</source>
+        <translation>Valoarea minimă învățată a opritorului inferior al actuatorului de presiune turbo, cu motorul pornit</translation>
+    </message>
+    <message>
+        <source>Min adaptation value for lower mechanical stop of the boost pressure actuator during engine stop</source>
+        <translation>Valoarea minimă învățată a opritorului inferior al actuatorului de presiune turbo, cu motorul oprit</translation>
+    </message>
+    <message>
+        <source>Misfire count #%1</source>
+        <translation>Rateuri #%1</translation>
+    </message>
+    <message>
+        <source>Misfires total counter, all cylinders</source>
+        <translation>Total rateuri, toți cilindrii</translation>
+    </message>
+    <message>
+        <source>Misfires total counter, cylinder #%1</source>
+        <translation>Total rateuri, cilindrul #%1</translation>
+    </message>
+    <message>
+        <source>Nominal torque value</source>
+        <translation>Cuplul nominal</translation>
+    </message>
+    <message>
+        <source>Pressure sensor</source>
+        <translation>Senzor de presiune</translation>
+    </message>
+    <message>
+        <source>Relative accelerator pedal position sensor raw count</source>
+        <translation>Poziția relativă a pedalei de accelerație (valoare brută)</translation>
+    </message>
+    <message>
+        <source>Relative accelerator pedal position voltage</source>
+        <translation>Tensiunea senzorului pedalei de accelerație</translation>
+    </message>
+    <message>
+        <source>Relative accelerator pedal position voltage, raw</source>
+        <translation>Tensiunea senzorului pedalei de accelerație (brut)</translation>
+    </message>
+    <message>
+        <source>Relative accelerator pedal position voltage, raw count</source>
+        <translation>Tensiunea senzorului pedalei de accelerație (valoare brută)</translation>
+    </message>
+    <message>
+        <source>Requested torque limitation from traction control</source>
+        <translation>Limitarea de cuplu cerută de controlul tracțiunii</translation>
+    </message>
+    <message>
+        <source>Torque, actual</source>
+        <translation>Cuplul real</translation>
+    </message>
+    <message>
+        <source>Turbo boost gauge pressure</source>
+        <translation>Presiunea turbo (relativă)</translation>
+    </message>
+    <message>
+        <source>Turbo boost pressure</source>
+        <translation>Presiunea turbo</translation>
+    </message>
+    <message>
+        <source>Turbo boost pressure (gauge)</source>
+        <translation>Presiunea turbo (relativă)</translation>
+    </message>
+    <message>
+        <source>Turbo boost pressure, absolute</source>
+        <translation>Presiunea turbo, absolută</translation>
+    </message>
+    <message>
+        <source>Turbo boost pressure, gauge</source>
+        <translation>Presiunea turbo, relativă</translation>
+    </message>
+    <message>
+        <source>Variable valve timing temperature</source>
+        <translation>Temperatura distribuției variabile</translation>
+    </message>
+    <message>
+        <source>Waste gate duty</source>
+        <translation>Wastegate (factor de umplere)</translation>
+    </message>
+    <message>
+        <source>Waste gate position</source>
+        <translation>Poziția wastegate</translation>
+    </message>
+    <message>
+        <source>Waste gate position, raw</source>
+        <translation>Poziția wastegate (brut)</translation>
+    </message>
+    <message>
+        <source>Waste gate set point</source>
+        <translation>Poziția țintă a wastegate</translation>
+    </message>
+    <message>
+        <source>Waste gate setpoint</source>
+        <translation>Poziția țintă a wastegate</translation>
+    </message>
+    <message>
+        <source>Waste gate target</source>
+        <translation>Poziția țintă a wastegate</translation>
+    </message>
+    <message>
+        <source>Waste gate voltage</source>
+        <translation>Tensiunea wastegate</translation>
+    </message>
+    <message>
+        <source>Wastegate control PWM, wastegate actuator</source>
+        <translation>Comanda PWM a actuatorului wastegate</translation>
+    </message>
+    <message>
+        <source>Wastegate position raw, wastegate actuator</source>
+        <translation>Poziția actuatorului wastegate (brut)</translation>
+    </message>
+    <message>
+        <source>Wastegate position target raw, wastegate actuator</source>
+        <translation>Poziția țintă a actuatorului wastegate (brut)</translation>
+    </message>
+    <message>
+        <source>Wastegate position target, raw count</source>
+        <translation>Poziția țintă a wastegate (valoare brută)</translation>
+    </message>
+    <message>
+        <source>Wastegate position target, wastegate actuator</source>
+        <translation>Poziția țintă a actuatorului wastegate</translation>
+    </message>
+    <message>
+        <source>Wastegate position voltage</source>
+        <translation>Tensiunea senzorului de poziție wastegate</translation>
+    </message>
+    <message>
+        <source>Wastegate position, raw count</source>
+        <translation>Poziția wastegate (valoare brută)</translation>
+    </message>
+    <message>
+        <source>Wastegate position, wastegate actuator</source>
+        <translation>Poziția actuatorului wastegate</translation>
+    </message>
+    <message>
+        <source>Wide open throttle</source>
+        <translation>Clapetă complet deschisă</translation>
+    </message>
+    <message>
+        <source>Butane in liquefied petroleum gas</source>
+        <translation>Butan în GPL</translation>
+    </message>
+    <message>
+        <source>Cylinder %1 injection time %2nd pulse</source>
+        <translation>Durata injecției, cilindrul %1, impulsul %2</translation>
+    </message>
+    <message>
+        <source>Cylinder %1 injection time %2st pulse</source>
+        <translation>Durata injecției, cilindrul %1, impulsul %2</translation>
+    </message>
+    <message>
+        <source>Cylinder %1 injection time, %2nd pulse</source>
+        <translation>Durata injecției, cilindrul %1, impulsul %2</translation>
+    </message>
+    <message>
+        <source>Cylinder %1 injection time, %2st pulse</source>
+        <translation>Durata injecției, cilindrul %1, impulsul %2</translation>
+    </message>
+    <message>
+        <source>Diesel particulate filter odometer at last regeneration</source>
+        <translation>Filtrul de particule (DPF): kilometrajul la ultima regenerare</translation>
+    </message>
+    <message>
+        <source>Diesel particulate filter regeneration count</source>
+        <translation>Filtrul de particule (DPF): numărul de regenerări</translation>
+    </message>
+    <message>
+        <source>Diesel particulate filter regeneration state</source>
+        <translation>Filtrul de particule (DPF): starea regenerării</translation>
+    </message>
+    <message>
+        <source>Diesel particulate filter successful regeneration count</source>
+        <translation>Filtrul de particule (DPF): regenerări reușite</translation>
+    </message>
+    <message>
+        <source>Direct injection time %1nd pulse, cylinder %2</source>
+        <translation>Durata injecției directe, impulsul %1, cilindrul %2</translation>
+    </message>
+    <message>
+        <source>Direct injection time %1st pulse, cylinder %2</source>
+        <translation>Durata injecției directe, impulsul %1, cilindrul %2</translation>
+    </message>
+    <message>
+        <source>Distance since last DPF regeneration</source>
+        <translation>Distanța de la ultima regenerare DPF</translation>
+    </message>
+    <message>
+        <source>Distance since last gasoline particulate filter regeneration</source>
+        <translation>Distanța de la ultima regenerare a filtrului de particule (GPF)</translation>
+    </message>
+    <message>
+        <source>Exhaust gas temperature</source>
+        <translation>Temperatura gazelor de evacuare</translation>
+    </message>
+    <message>
+        <source>Exhaust gas temperature before gasoline particulate filter sensor %1</source>
+        <translation>Temperatura gazelor de evacuare înainte de GPF, senzorul %1</translation>
+    </message>
+    <message>
+        <source>Exhaust temperature %1, upstream of DPF</source>
+        <translation>Temperatura gazelor de evacuare %1, înainte de DPF</translation>
+    </message>
+    <message>
+        <source>Exhaust temperature %1, upstream of oxidation catalyst</source>
+        <translation>Temperatura gazelor de evacuare %1, înainte de catalizatorul de oxidare</translation>
+    </message>
+    <message>
+        <source>Fuel consumption since last DPF regeneration</source>
+        <translation>Consumul de combustibil de la ultima regenerare DPF</translation>
+    </message>
+    <message>
+        <source>Fuel level</source>
+        <translation>Nivelul combustibilului</translation>
+    </message>
+    <message>
+        <source>Fuel level input</source>
+        <translation>Nivelul combustibilului (semnal)</translation>
+    </message>
+    <message>
+        <source>Fuel rail low pressure</source>
+        <translation>Presiunea joasă a combustibilului din rampă</translation>
+    </message>
+    <message>
+        <source>Fuel temperature</source>
+        <translation>Temperatura combustibilului</translation>
+    </message>
+    <message>
+        <source>Fuel volume</source>
+        <translation>Combustibil în rezervor</translation>
+    </message>
+    <message>
+        <source>Gasoline direct injection time bank a, %1</source>
+        <translation>Durata injecției directe, bancul A, %1</translation>
+    </message>
+    <message>
+        <source>Gasoline direct injection time bank b, %1</source>
+        <translation>Durata injecției directe, bancul B, %1</translation>
+    </message>
+    <message>
+        <source>Gasoline particulate filter charge state</source>
+        <translation>Gradul de încărcare al filtrului de particule (GPF)</translation>
+    </message>
+    <message>
+        <source>Gasoline particulate filter inlet temperature sensor raw voltage</source>
+        <translation>Tensiunea brută a senzorului de temperatură la intrarea în GPF</translation>
+    </message>
+    <message>
+        <source>Gasoline particulate filter outlet temperature sensor raw voltage</source>
+        <translation>Tensiunea brută a senzorului de temperatură la ieșirea din GPF</translation>
+    </message>
+    <message>
+        <source>Injection Duration Cyl %1</source>
+        <translation>Durata injecției, cilindrul %1</translation>
+    </message>
+    <message>
+        <source>Injection duration, cylinder %1</source>
+        <translation>Durata injecției, cilindrul %1</translation>
+    </message>
+    <message>
+        <source>Injection impulse %1, cylinder %2</source>
+        <translation>Impulsul de injecție %1, cilindrul %2</translation>
+    </message>
+    <message>
+        <source>Injector correction factor %1</source>
+        <translation>Factorul de corecție al injectorului %1</translation>
+    </message>
+    <message>
+        <source>Liquefied petroleum gas electrical fuel pump PWM</source>
+        <translation>Pompa electrică de GPL (PWM)</translation>
+    </message>
+    <message>
+        <source>Liquefied petroleum gas low side temperature</source>
+        <translation>Temperatura GPL pe partea de joasă presiune</translation>
+    </message>
+    <message>
+        <source>Main injection volume</source>
+        <translation>Cantitatea injecției principale</translation>
+    </message>
+    <message>
+        <source>Odometer at last DPF regeneration</source>
+        <translation>Kilometrajul la ultima regenerare DPF</translation>
+    </message>
+    <message>
+        <source>Odometer at last gasoline particulate filter regeneration</source>
+        <translation>Kilometrajul la ultima regenerare a filtrului de particule (GPF)</translation>
+    </message>
+    <message>
+        <source>Pilot injection volume</source>
+        <translation>Cantitatea preinjecției</translation>
+    </message>
+    <message>
+        <source>Post injection volume</source>
+        <translation>Cantitatea postinjecției</translation>
+    </message>
+    <message>
+        <source>Rail pressure control valve</source>
+        <translation>Supapa de reglare a presiunii din rampă</translation>
+    </message>
+    <message>
+        <source>Regeneration demand counter by soot load</source>
+        <translation>Cereri de regenerare din cauza funinginii</translation>
+    </message>
+    <message>
+        <source>Successful regeneration state</source>
+        <translation>Starea ultimei regenerări reușite</translation>
+    </message>
+    <message>
+        <source>%1WD calculated clutch power</source>
+        <translation>%1WD: puterea calculată a ambreiajului</translation>
+    </message>
+    <message>
+        <source>%1WD calculated engine power</source>
+        <translation>%1WD: puterea calculată a motorului</translation>
+    </message>
+    <message>
+        <source>%1WD calculated, commanded torque</source>
+        <translation>%1WD: cuplul calculat, cerut</translation>
+    </message>
+    <message>
+        <source>%1WD clutch duty</source>
+        <translation>%1WD: ambreiajul (factor de umplere)</translation>
+    </message>
+    <message>
+        <source>%1WD clutch pressure</source>
+        <translation>%1WD: presiunea ambreiajului</translation>
+    </message>
+    <message>
+        <source>%1WD clutch stress</source>
+        <translation>%1WD: solicitarea ambreiajului</translation>
+    </message>
+    <message>
+        <source>%1WD clutch torque</source>
+        <translation>%1WD: cuplul ambreiajului</translation>
+    </message>
+    <message>
+        <source>%1WD clutch, actual pressure</source>
+        <translation>%1WD: presiunea reală a ambreiajului</translation>
+    </message>
+    <message>
+        <source>%1WD clutch, actual torque</source>
+        <translation>%1WD: cuplul real al ambreiajului</translation>
+    </message>
+    <message>
+        <source>%1WD delta speed between front and rear axle</source>
+        <translation>%1WD: diferența de turație între punțile față și spate</translation>
+    </message>
+    <message>
+        <source>%1WD engine RPM</source>
+        <translation>%1WD: turația motorului</translation>
+    </message>
+    <message>
+        <source>%1WD front axle ratio</source>
+        <translation>%1WD: raportul punții față</translation>
+    </message>
+    <message>
+        <source>%1WD max clutch stress</source>
+        <translation>%1WD: solicitarea maximă a ambreiajului</translation>
+    </message>
+    <message>
+        <source>%1WD pump current</source>
+        <translation>%1WD: curentul pompei</translation>
+    </message>
+    <message>
+        <source>%1WD pump PWM duty</source>
+        <translation>%1WD: pompa (factor de umplere PWM)</translation>
+    </message>
+    <message>
+        <source>%1WD steering wheel angle</source>
+        <translation>%1WD: unghiul volanului</translation>
+    </message>
+    <message>
+        <source>Clutch #%1 temperature</source>
+        <translation>Temperatura ambreiajului #%1</translation>
+    </message>
+    <message>
+        <source>Clutch fluid pressure</source>
+        <translation>Presiunea uleiului de ambreiaj</translation>
+    </message>
+    <message>
+        <source>Clutch solenoid duty</source>
+        <translation>Electrovalva ambreiajului (factor de umplere)</translation>
+    </message>
+    <message>
+        <source>Disconnector actuator motor current</source>
+        <translation>Decuplorul punții: curentul motorului actuatorului</translation>
+    </message>
+    <message>
+        <source>Disconnector disengage last time</source>
+        <translation>Decuplorul punții: ultima decuplare</translation>
+    </message>
+    <message>
+        <source>Disconnector end point</source>
+        <translation>Decuplorul punții: punctul final</translation>
+    </message>
+    <message>
+        <source>Disconnector inverter PWM duty</source>
+        <translation>Decuplorul punții: factorul de umplere PWM al invertorului</translation>
+    </message>
+    <message>
+        <source>Disconnector meet point</source>
+        <translation>Decuplorul punții: punctul de cuplare</translation>
+    </message>
+    <message>
+        <source>Disconnector stroke position</source>
+        <translation>Decuplorul punții: poziția cursei</translation>
+    </message>
+    <message>
+        <source>Disconnector zero count offset</source>
+        <translation>Decuplorul punții: decalajul punctului zero</translation>
+    </message>
+    <message>
+        <source>Dual-clutch transmission clutch %1, pressure sensor A</source>
+        <translation>Cutia cu dublu ambreiaj, ambreiajul %1, senzorul de presiune A</translation>
+    </message>
+    <message>
+        <source>Dual-clutch transmission clutch %1, pressure sensor a</source>
+        <translation>Cutia cu dublu ambreiaj, ambreiajul %1, senzorul de presiune A</translation>
+    </message>
+    <message>
+        <source>Dual-clutch transmission clutch %1, pressure sensor B</source>
+        <translation>Cutia cu dublu ambreiaj, ambreiajul %1, senzorul de presiune B</translation>
+    </message>
+    <message>
+        <source>Dual-clutch transmission clutch %1, pressure sensor b</source>
+        <translation>Cutia cu dublu ambreiaj, ambreiajul %1, senzorul de presiune B</translation>
+    </message>
+    <message>
+        <source>Dual-clutch transmission even shaft, gear engaged</source>
+        <translation>Cutia cu dublu ambreiaj, arborele pentru treptele pare: treapta cuplată</translation>
+    </message>
+    <message>
+        <source>Dual-clutch transmission fluid temperature %1</source>
+        <translation>Temperatura uleiului cutiei cu dublu ambreiaj %1</translation>
+    </message>
+    <message>
+        <source>Dual-clutch transmission line pressure, sensor C</source>
+        <translation>Cutia cu dublu ambreiaj, presiunea de linie, senzorul C</translation>
+    </message>
+    <message>
+        <source>Dual-clutch transmission line pressure, sensor c</source>
+        <translation>Cutia cu dublu ambreiaj, presiunea de linie, senzorul C</translation>
+    </message>
+    <message>
+        <source>Dual-clutch transmission odd shaft, gear engaged</source>
+        <translation>Cutia cu dublu ambreiaj, arborele pentru treptele impare: treapta cuplată</translation>
+    </message>
+    <message>
+        <source>Gear</source>
+        <translation>Treapta</translation>
+    </message>
+    <message>
+        <source>Gear selector</source>
+        <translation>Selectorul de viteze</translation>
+    </message>
+    <message>
+        <source>Next gear</source>
+        <translation>Treapta următoare</translation>
+    </message>
+    <message>
+        <source>Average wheel speed</source>
+        <translation>Viteza medie a roților</translation>
+    </message>
+    <message>
+        <source>Coverage driven length</source>
+        <translation>Distanța parcursă</translation>
+    </message>
+    <message>
+        <source>Front left wheel speed, high resolution</source>
+        <translation>Viteza roții față stânga (rezoluție mare)</translation>
+    </message>
+    <message>
+        <source>Front right wheel speed, high resolution</source>
+        <translation>Viteza roții față dreapta (rezoluție mare)</translation>
+    </message>
+    <message>
+        <source>Lateral acceleration</source>
+        <translation>Accelerația laterală</translation>
+    </message>
+    <message>
+        <source>Longitudinal acceleration</source>
+        <translation>Accelerația longitudinală</translation>
+    </message>
+    <message>
+        <source>Odometer</source>
+        <translation>Kilometraj</translation>
+    </message>
+    <message>
+        <source>Odometer (Imperial)</source>
+        <translation>Kilometraj (din mile)</translation>
+    </message>
+    <message>
+        <source>Odometer (Metric)</source>
+        <translation>Kilometraj</translation>
+    </message>
+    <message>
+        <source>Odometer in kilometers</source>
+        <translation>Kilometraj, în kilometri</translation>
+    </message>
+    <message>
+        <source>Odometer in miles</source>
+        <translation>Kilometraj, în mile</translation>
+    </message>
+    <message>
+        <source>Odometer variation %1</source>
+        <translation>Varianta de kilometraj %1</translation>
+    </message>
+    <message>
+        <source>Odometer, km</source>
+        <translation>Kilometraj, km</translation>
+    </message>
+    <message>
+        <source>Odometer, miles</source>
+        <translation>Kilometraj, mile</translation>
+    </message>
+    <message>
+        <source>Rear left wheel speed, high resolution</source>
+        <translation>Viteza roții spate stânga (rezoluție mare)</translation>
+    </message>
+    <message>
+        <source>Rear right wheel speed, high resolution</source>
+        <translation>Viteza roții spate dreapta (rezoluție mare)</translation>
+    </message>
+    <message>
+        <source>Total drive time</source>
+        <translation>Timpul total de mers</translation>
+    </message>
+    <message>
+        <source>Traction control switch</source>
+        <translation>Butonul controlului tracțiunii</translation>
+    </message>
+    <message>
+        <source>Traction control switch (raw)</source>
+        <translation>Butonul controlului tracțiunii (brut)</translation>
+    </message>
+    <message>
+        <source>Traction control switch, raw</source>
+        <translation>Butonul controlului tracțiunii (brut)</translation>
+    </message>
+    <message>
+        <source>Vehicle speed, high resolution</source>
+        <translation>Viteza vehiculului (rezoluție mare)</translation>
+    </message>
+    <message>
+        <source>Vehicle traction control</source>
+        <translation>Controlul tracțiunii</translation>
+    </message>
+    <message>
+        <source>Vehicle traction control switch</source>
+        <translation>Butonul controlului tracțiunii</translation>
+    </message>
+    <message>
+        <source>Vehicle traction control switch, raw</source>
+        <translation>Butonul controlului tracțiunii (brut)</translation>
+    </message>
+    <message>
+        <source>Wheel traction control switch</source>
+        <translation>Butonul controlului tracțiunii</translation>
+    </message>
+    <message>
+        <source>Wheel turn angle, absolute</source>
+        <translation>Unghiul de bracare a roților, absolut</translation>
+    </message>
+    <message>
+        <source>Yaw rate</source>
+        <translation>Viteza de rotație (yaw)</translation>
+    </message>
+    <message>
+        <source>Front left tire reading invalid?</source>
+        <translation>Citirea anvelopei față stânga invalidă?</translation>
+    </message>
+    <message>
+        <source>Front right tire reading invalid?</source>
+        <translation>Citirea anvelopei față dreapta invalidă?</translation>
+    </message>
+    <message>
+        <source>Rear left tire reading invalid?</source>
+        <translation>Citirea anvelopei spate stânga invalidă?</translation>
+    </message>
+    <message>
+        <source>Rear right tire reading invalid?</source>
+        <translation>Citirea anvelopei spate dreapta invalidă?</translation>
+    </message>
+    <message>
+        <source>Sensor #%1 odometer event #%2</source>
+        <translation>Senzorul #%1: kilometrajul la evenimentul #%2</translation>
+    </message>
+    <message>
+        <source>Sensor %1 pressure</source>
+        <translation>Presiunea senzorului %1</translation>
+    </message>
+    <message>
+        <source>Sensor %1 temperature</source>
+        <translation>Temperatura senzorului %1</translation>
+    </message>
+    <message>
+        <source>Tire alert front left</source>
+        <translation>Alertă anvelopă față stânga</translation>
+    </message>
+    <message>
+        <source>Tire alert front right</source>
+        <translation>Alertă anvelopă față dreapta</translation>
+    </message>
+    <message>
+        <source>Tire alert rear left</source>
+        <translation>Alertă anvelopă spate stânga</translation>
+    </message>
+    <message>
+        <source>Tire alert rear right</source>
+        <translation>Alertă anvelopă spate dreapta</translation>
+    </message>
+    <message>
+        <source>A/C compressor operation RPM</source>
+        <translation>Turația compresorului de aer condiționat</translation>
+    </message>
+    <message>
+        <source>Air conditioning compressor speed</source>
+        <translation>Turația compresorului de aer condiționat</translation>
+    </message>
+    <message>
+        <source>Air conditioning relay</source>
+        <translation>Releul aerului condiționat</translation>
+    </message>
+    <message>
+        <source>Ambient temperature, vehicle control unit</source>
+        <translation>Temperatura exterioară, după calculatorul vehiculului</translation>
+    </message>
+    <message>
+        <source>Climate compressor operation RPM, variant %1</source>
+        <translation>Turația compresorului de climatizare, varianta %1</translation>
+    </message>
+    <message>
+        <source>Defog light on</source>
+        <translation>Lampa de ceață aprinsă</translation>
+    </message>
+    <message>
+        <source>Evaporator temperature</source>
+        <translation>Temperatura evaporatorului</translation>
+    </message>
+    <message>
+        <source>Exterior lights state code</source>
+        <translation>Codul de stare al luminilor exterioare</translation>
+    </message>
+    <message>
+        <source>Exterior Temperature</source>
+        <translation>Temperatura exterioară</translation>
+    </message>
+    <message>
+        <source>Exterior temperature</source>
+        <translation>Temperatura exterioară</translation>
+    </message>
+    <message>
+        <source>Hazard switch (raw)</source>
+        <translation>Butonul de avarie (brut)</translation>
+    </message>
+    <message>
+        <source>Headlight high beam on</source>
+        <translation>Faza lungă aprinsă</translation>
+    </message>
+    <message>
+        <source>Headlight low beam on</source>
+        <translation>Faza scurtă aprinsă</translation>
+    </message>
+    <message>
+        <source>Headlight switch (raw &gt;%1)</source>
+        <translation>Comutatorul farurilor (brut &gt;%1)</translation>
+    </message>
+    <message>
+        <source>Headlight switch, raw</source>
+        <translation>Comutatorul farurilor (brut)</translation>
+    </message>
+    <message>
+        <source>Heat</source>
+        <translation>Încălzire</translation>
+    </message>
+    <message>
+        <source>Heated steering wheel</source>
+        <translation>Volan încălzit</translation>
+    </message>
+    <message>
+        <source>Heated steering wheel, alternate bit</source>
+        <translation>Volan încălzit (bit alternativ)</translation>
+    </message>
+    <message>
+        <source>Humidity sensor for automatic defogger</source>
+        <translation>Senzorul de umiditate pentru dezaburirea automată</translation>
+    </message>
+    <message>
+        <source>Interior Temperature</source>
+        <translation>Temperatura interioară</translation>
+    </message>
+    <message>
+        <source>Interior temperature</source>
+        <translation>Temperatura interioară</translation>
+    </message>
+    <message>
+        <source>Interior temperature, driver legs vent</source>
+        <translation>Temperatura la aerisirea de la picioarele șoferului</translation>
+    </message>
+    <message>
+        <source>Interior temperature, driver vent</source>
+        <translation>Temperatura la gura de aerisire a șoferului</translation>
+    </message>
+    <message>
+        <source>Interior temperature, front</source>
+        <translation>Temperatura interioară, față</translation>
+    </message>
+    <message>
+        <source>Left turn signal</source>
+        <translation>Semnalizarea stânga</translation>
+    </message>
+    <message>
+        <source>Left turn signal on? (raw &gt;%1)</source>
+        <translation>Semnalizarea stânga pornită? (brut &gt;%1)</translation>
+    </message>
+    <message>
+        <source>Left turn signal on?, raw</source>
+        <translation>Semnalizarea stânga pornită? (brut)</translation>
+    </message>
+    <message>
+        <source>Left turn signal on?, raw &gt;%1</source>
+        <translation>Semnalizarea stânga pornită? (brut &gt;%1)</translation>
+    </message>
+    <message>
+        <source>Lock switch</source>
+        <translation>Butonul de încuiere</translation>
+    </message>
+    <message>
+        <source>Low beams</source>
+        <translation>Faza scurtă</translation>
+    </message>
+    <message>
+        <source>Outdoor temperature</source>
+        <translation>Temperatura exterioară</translation>
+    </message>
+    <message>
+        <source>Parking sensor rear center left level</source>
+        <translation>Senzorul de parcare spate centru-stânga, nivel</translation>
+    </message>
+    <message>
+        <source>Parking sensor rear center right level</source>
+        <translation>Senzorul de parcare spate centru-dreapta, nivel</translation>
+    </message>
+    <message>
+        <source>Right turn signal</source>
+        <translation>Semnalizarea dreapta</translation>
+    </message>
+    <message>
+        <source>Right turn signal on? (raw &gt;%1)</source>
+        <translation>Semnalizarea dreapta pornită? (brut &gt;%1)</translation>
+    </message>
+    <message>
+        <source>Right turn signal on?, raw</source>
+        <translation>Semnalizarea dreapta pornită? (brut)</translation>
     </message>
 </context>
 <context>

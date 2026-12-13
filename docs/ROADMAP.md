@@ -38,7 +38,7 @@ The ordering follows what DIY owners most often say existing apps lack, or keep 
 - [x] **Manufacturer data packs.** OBDb signal sets for 52 Hyundai and Kia models (`tools/import_obdb.py`, CC BY-SA 4.0, a separate attributed data file): read-only `21xx` / `22xxxx` requests, verified (non-debug) commands only, filtered by model year. Live data gets a "Hyundai values" view: choose the model, find what the modules answer (remembered per VIN), then the values refresh at OBDb's suggested rates while on screen. The probe reads them too (`--model Elantra`), and `tools/first-contact.sh` asks for the model.
   - Decoder checked against OBDb's recordings of real 2012–2015 Elantras; signals that decode to impossible values there are left out.
   - [ ] Confirm the Elantra values against Car Scanner on the real car; report wrong definitions upstream to OBDb.
-  - [x] Romanian names for the common values (about 120 names and templates such as "Misfires, cylinder %1", and the groups); the rest stay as OBDb names them.
+  - [x] Romanian names for every value in the shipped packs (all 1,197 OBDb names, through templates such as "Misfires, cylinder %1", and the groups). Names from a later OBDb import stay as OBDb names them until they are added to `ManufacturerNames.cpp`.
   - [ ] Charting and pinning manufacturer values.
   - [ ] More brands (Toyota, Ford, VW group, Renault/Dacia) once their OBDb sets are checked.
 - [ ] **Brand pack loader.** A JSON schema, a contribute-back flow, and a "record which PIDs my car answers" mode.
