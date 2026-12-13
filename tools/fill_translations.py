@@ -60,6 +60,9 @@ def main(ts_path, dict_path, dict_name=None):
 
     tree.write(ts_path, encoding="utf-8", xml_declaration=True)
     print(f"filled {filled} messages; {len(missing)} still untranslated")
+    # ElementTree drops the DOCTYPE and writes entities differently; lupdate
+    # puts the file back in Qt's own format, so the diff shows only translations.
+    print("now run: cmake --build build --target Obdaryn_lupdate")
     if dict_name != "EN":  # the English file only carries plural forms
         for m in missing:
             print("  missing:", m)

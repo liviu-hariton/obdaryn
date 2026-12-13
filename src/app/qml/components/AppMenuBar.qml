@@ -187,7 +187,7 @@ P.MenuBar {
         }
         P.MenuItem {
             text: qsTr("Supported Cars")
-            onTriggered: bar.app.showHelpSection(1)
+            onTriggered: bar.app.showHelpSection("supported")
         }
         P.MenuSeparator {}
         P.MenuItem {

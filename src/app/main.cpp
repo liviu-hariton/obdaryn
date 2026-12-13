@@ -227,7 +227,7 @@ int main(int argc, char *argv[])
                 });
             }
         }
-        // OBDARYN_HELP_SECTION=3 scrolls the Help page to that section (0 = Start here).
+        // OBDARYN_HELP_SECTION=3 scrolls the Help page to that section (0 = Connect to the car).
         if (window && qEnvironmentVariableIsSet("OBDARYN_HELP_SECTION")) {
             const int section = qEnvironmentVariableIntValue("OBDARYN_HELP_SECTION");
             QTimer::singleShot(1500, window, [window, section] {

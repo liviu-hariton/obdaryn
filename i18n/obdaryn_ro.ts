@@ -969,24 +969,12 @@
         <translation>Ajutor</translation>
     </message>
     <message>
-        <source>How to connect, what to do in which state of the car, and what each screen tells you.</source>
-        <translation>Cum te conectezi, ce poți face în fiecare stare a mașinii și ce îți spune fiecare ecran.</translation>
-    </message>
-    <message>
-        <source>Start here</source>
-        <translation>Începe aici</translation>
-    </message>
-    <message>
         <source>The screens</source>
         <translation>Ecranele</translation>
     </message>
     <message>
         <source>Asks ABS, airbag, body and the other modules for their codes, using the module list of your car&apos;s brand. Search every address finds modules the list doesn&apos;t know (about a minute, ignition on).</source>
         <translation>Cere codurile de la ABS, airbag, caroserie și celelalte module, folosind lista de module a mărcii mașinii. Caută la toate adresele găsește modulele pe care lista nu le cunoaște (cam un minut, cu contactul pus).</translation>
-    </message>
-    <message>
-        <source>Every value the car reports, with its recent history. Pin values to the Overview. On Hyundai and Kia cars, the brand&apos;s own values too, from the OBDb community: choose the model, then Find values.</source>
-        <translation>Fiecare valoare raportată de mașină, cu istoricul recent. Fixează valori pe Prezentarea generală. La Hyundai și Kia, și valorile proprii ale mărcii, din comunitatea OBDb: alege modelul, apoi Caută valorile.</translation>
     </message>
     <message>
         <source>When something doesn&apos;t work</source>
@@ -1009,12 +997,16 @@
         <translation>Pe această pagină</translation>
     </message>
     <message>
-        <source>Plug the adapter into the OBD-II socket, under the dashboard on the driver&apos;s side.</source>
-        <translation>Introdu adaptorul în mufa OBD-II, sub bord, pe partea șoferului.</translation>
+        <source>How to connect, what to do in the three situations people usually open Obdaryn for, and what each screen tells you.</source>
+        <translation>Cum te conectezi, ce faci în cele trei situații pentru care oamenii deschid de obicei Obdaryn și ce îți spune fiecare ecran.</translation>
     </message>
     <message>
-        <source>Turn the ignition ON. The engine can stay off; start it for live data with the engine running.</source>
-        <translation>Pune contactul. Motorul poate rămâne oprit; pornește-l pentru date în timp real cu motorul pornit.</translation>
+        <source>Connect to the car</source>
+        <translation>Conectarea la mașină</translation>
+    </message>
+    <message>
+        <source>Plug the adapter into the OBD-II socket, under the dashboard on the driver&apos;s side.</source>
+        <translation>Introdu adaptorul în mufa OBD-II, sub bord, pe partea șoferului.</translation>
     </message>
     <message>
         <source>Join the adapter&apos;s Wi-Fi (usually &quot;V-LINK&quot;, no password). This computer has no internet while it&apos;s connected; that&apos;s normal.</source>
@@ -1023,10 +1015,6 @@
     <message>
         <source>Press Connect. The first time, macOS asks to let Obdaryn find devices on the local network: allow it.</source>
         <translation>Apasă Conectează. Prima dată, macOS cere permisiunea ca Obdaryn să caute dispozitive în rețeaua locală: permite-o.</translation>
-    </message>
-    <message>
-        <source>Close other OBD apps first (Car Scanner, Torque): a Wi-Fi adapter takes one connection at a time.</source>
-        <translation>Închide întâi alte aplicații OBD (Car Scanner, Torque): un adaptor Wi-Fi acceptă o singură conexiune odată.</translation>
     </message>
     <message>
         <source>No car nearby? Try the demo car, or replay a recording: every screen works with both.</source>
@@ -1117,10 +1105,6 @@
         <translation>Prezentare generală</translation>
     </message>
     <message>
-        <source>The check-engine light, readiness, battery, codes and the main live values at a glance. Save report… makes a PDF or web page to share.</source>
-        <translation>Martorul de motor, pregătirea ITP, bateria, codurile și principalele valori în timp real dintr-o privire. Salvează raportul… face un PDF sau o pagină web de trimis.</translation>
-    </message>
-    <message>
         <source>Trouble codes</source>
         <translation>Coduri de eroare</translation>
     </message>
@@ -1135,10 +1119,6 @@
     <message>
         <source>Readiness</source>
         <translation>Pregătire ITP</translation>
-    </message>
-    <message>
-        <source>Which self-tests have finished since codes were last cleared, and the self-test results with their limits.</source>
-        <translation>Ce autoteste s-au încheiat de la ultima ștergere a codurilor și rezultatele autotestelor cu limitele lor.</translation>
     </message>
     <message>
         <source>Freeze frame</source>
@@ -1157,24 +1137,113 @@
         <translation>Grafice</translation>
     </message>
     <message>
-        <source>Several values over time, or two recordings compared.</source>
-        <translation>Mai multe valori în timp sau două înregistrări comparate.</translation>
-    </message>
-    <message>
         <source>Trip</source>
         <translation>Călătorie</translation>
-    </message>
-    <message>
-        <source>Distance, fuel and consumption. Calibrate the fuel estimate with two fill-ups.</source>
-        <translation>Distanță, combustibil și consum. Calibrează estimarea consumului cu două alimentări.</translation>
     </message>
     <message>
         <source>Vehicle info</source>
         <translation>Informații vehicul</translation>
     </message>
     <message>
-        <source>The VIN and what it tells, software versions and the modules that answer.</source>
-        <translation>Seria de șasiu (VIN) și ce spune ea, versiunile de software și modulele care răspund.</translation>
+        <source>Turn the ignition ON. The engine can stay off; start it only when you want live data from a running engine.</source>
+        <translation>Pune contactul. Motorul poate rămâne oprit; pornește-l doar când vrei date în timp real cu motorul în funcțiune.</translation>
+    </message>
+    <message>
+        <source>Close other OBD apps (Car Scanner, Torque), on the phone too: a Wi-Fi adapter takes one connection at a time.</source>
+        <translation>Închide celelalte aplicații OBD (Car Scanner, Torque), și pe cele de pe telefon: un adaptor Wi-Fi acceptă o singură conexiune odată.</translation>
+    </message>
+    <message>
+        <source>Three common situations</source>
+        <translation>Trei situații obișnuite</translation>
+    </message>
+    <message>
+        <source>The check-engine light is on</source>
+        <translation>Martorul de motor e aprins</translation>
+    </message>
+    <message>
+        <source>Connect with the ignition ON. The Overview shows the light and how many codes are stored, pending or permanent.</source>
+        <translation>Conectează-te cu contactul pus. Prezentare generală arată martorul și câte coduri sunt memorate, în așteptare sau permanente.</translation>
+    </message>
+    <message>
+        <source>Open Trouble codes and select a code: what it means, likely causes and symptoms, whether it matters for the ITP, and a rough repair cost.</source>
+        <translation>Deschide Coduri de eroare și alege un cod: ce înseamnă, cauze și simptome probabile, dacă contează la ITP și un cost aproximativ al reparației.</translation>
+    </message>
+    <message>
+        <source>Look at the Freeze frame: the engine&apos;s state at the moment the fault was stored (temperature, speed, load) often narrows down the cause.</source>
+        <translation>Uită-te la Instantaneu: starea motorului în momentul în care a fost memorat defectul (temperatură, turație, sarcină) restrânge adesea cauza.</translation>
+    </message>
+    <message>
+        <source>Other warning lights (ABS, airbag) come from other modules: All modules reads them.</source>
+        <translation>Alți martori (ABS, airbag) vin de la alte module: Toate modulele le citește codurile.</translation>
+    </message>
+    <message>
+        <source>Fix the cause before you clear anything. Clearing only turns the light off, and it erases the freeze frame: see What clearing codes really does, below.</source>
+        <translation>Repară cauza înainte să ștergi ceva. Ștergerea doar stinge martorul și șterge instantaneul: vezi Ce face de fapt ștergerea codurilor, mai jos.</translation>
+    </message>
+    <message>
+        <source>Before the ITP</source>
+        <translation>Înainte de ITP</translation>
+    </message>
+    <message>
+        <source>Open Readiness. It says whether the car is ready for the emissions check, and which self-tests haven&apos;t finished yet.</source>
+        <translation>Deschide Pregătire ITP. Îți spune dacă mașina e pregătită pentru testul de emisii și ce autoteste nu s-au încheiat încă.</translation>
+    </message>
+    <message>
+        <source>Self-tests reset whenever codes are cleared or the battery is disconnected. If some haven&apos;t finished, drive normally for a few days, usually 50–150 km of mixed driving, and check again.</source>
+        <translation>Autotestele se resetează de fiecare dată când se șterg codurile sau se deconectează bateria. Dacă unele nu s-au încheiat, condu normal câteva zile, de obicei 50–150 km de drum mixt, și verifică din nou.</translation>
+    </message>
+    <message>
+        <source>Read test results shows the numbers behind the self-tests, each next to its limit. A result close to its limit points to a part that&apos;s wearing out, before the light comes on.</source>
+        <translation>Citește rezultatele testelor arată valorile din spatele autotestelor, fiecare lângă limita ei. Un rezultat aproape de limită indică o piesă care se uzează, înainte să se aprindă martorul.</translation>
+    </message>
+    <message>
+        <source>Never clear codes right before an inspection: the car fails the emissions check until the self-tests have run again.</source>
+        <translation>Nu șterge niciodată codurile chiar înainte de ITP: mașina pică testul de emisii până când autotestele rulează din nou.</translation>
+    </message>
+    <message>
+        <source>Checking a used car</source>
+        <translation>Verificarea unei mașini la mâna a doua</translation>
+    </message>
+    <message>
+        <source>Ask the seller to let you connect with the ignition ON, then choose Save report… (%1). The report holds everything Obdaryn read. Under Codes last cleared it gives the distance, warm-ups and engine hours since the codes were erased, and marks a recent clearing (not every car reports this). Normal after a repair; on a car for sale, ask why.</source>
+        <extracomment>%1 is the keyboard shortcut for Save report…, e.g. ⌘S</extracomment>
+        <translation>Roagă vânzătorul să te lase să te conectezi cu contactul pus, apoi alege Salvează raportul… (%1). Raportul cuprinde tot ce a citit Obdaryn. La Ultima ștergere a codurilor arată distanța, ciclurile de încălzire și orele de funcționare a motorului de la ștergere și marchează o ștergere recentă (nu orice mașină raportează asta). E normal după o reparație; la o mașină de vânzare, întreabă de ce.</translation>
+    </message>
+    <message>
+        <source>Unfinished self-tests on Readiness point the same way: codes cleared, or the battery disconnected, recently.</source>
+        <translation>Autotestele neîncheiate din Pregătire ITP spun același lucru: coduri șterse sau baterie deconectată de curând.</translation>
+    </message>
+    <message>
+        <source>On Vehicle info, the monitor counters say how often each emission self-test has finished. Clearing codes doesn&apos;t reset them, so low numbers on a high-mileage car hint at a recent reset of the engine computer.</source>
+        <translation>La Informații vehicul, contoarele monitoarelor arată de câte ori s-a încheiat fiecare autotest de emisii. Ștergerea codurilor nu le resetează, așa că numere mici la o mașină cu mulți kilometri sugerează o resetare recentă a calculatorului motorului.</translation>
+    </message>
+    <message>
+        <source>Run All modules too: airbag and ABS codes don&apos;t show on the Trouble codes screen.</source>
+        <translation>Rulează și Toate modulele: codurile de airbag și ABS nu apar pe ecranul Coduri de eroare.</translation>
+    </message>
+    <message>
+        <source>The check-engine light, readiness, battery, codes and the main live values at a glance. Save report… makes a PDF or web page to share with a buyer or a mechanic.</source>
+        <translation>Martorul de motor, pregătirea pentru ITP, bateria, codurile și principalele valori în timp real, dintr-o privire. Salvează raportul… face un PDF sau o pagină web de dat unui cumpărător sau mecanic.</translation>
+    </message>
+    <message>
+        <source>Which self-tests have finished since codes were last cleared. Read test results shows the self-test results (Mode 06) with their limits: a result close to its limit points to a part that&apos;s wearing out.</source>
+        <translation>Ce autoteste s-au încheiat de la ultima ștergere a codurilor. Citește rezultatele testelor arată rezultatele autotestelor (Mode 06) cu limitele lor: un rezultat aproape de limită indică o piesă care se uzează.</translation>
+    </message>
+    <message>
+        <source>Every value the car reports, with its recent history. Pin values to the Overview. On Hyundai and Kia cars, Hyundai values (or Kia values) lists what the car&apos;s modules report beyond the standard: choose the model, then Find values. These definitions come from the OBDb community and aren&apos;t checked on your car.</source>
+        <translation>Toate valorile raportate de mașină, cu istoricul recent. Fixează valori în Prezentare generală. La Hyundai și Kia, Valori Hyundai (sau Valori Kia) arată ce raportează modulele peste valorile standard: alege modelul, apoi Caută valorile. Aceste definiții vin de la comunitatea OBDb și nu sunt verificate pe mașina ta.</translation>
+    </message>
+    <message>
+        <source>Up to six values over time, one chart each on a shared time axis, live or from a recording. Compare two recordings to see a drive before and after a repair. Hover, or focus the charts and use the arrow keys, to read every value at one moment.</source>
+        <translation>Până la șase valori în timp, câte un grafic pentru fiecare, pe o axă de timp comună, în timp real sau dintr-o înregistrare. Compară două înregistrări ca să vezi un drum înainte și după o reparație. Treci cu mouse-ul sau dă focus graficelor și folosește săgețile ca să citești toate valorile dintr-un moment.</translation>
+    </message>
+    <message>
+        <source>Distance, fuel and consumption. On cars without an air-flow sensor, enter the engine size. Calibrate the fuel estimate with two fill-ups, and set a fuel price to see the cost.</source>
+        <translation>Distanța, combustibilul și consumul. La mașinile fără debitmetru, introdu capacitatea motorului. Calibrează estimarea consumului cu două alimentări și setează un preț al combustibilului ca să vezi costul.</translation>
+    </message>
+    <message>
+        <source>The VIN and what it tells, software versions, the modules that answer, and the monitor counters: how often each emission self-test finished. Clearing codes doesn&apos;t reset those, so low numbers on a high-mileage car hint at a recent reset.</source>
+        <translation>Seria de șasiu (VIN) și ce spune ea, versiunile software, modulele care răspund și contoarele monitoarelor: de câte ori s-a terminat fiecare autotest de emisii. Ștergerea codurilor nu le resetează, așa că numere mici la o mașină cu mulți kilometri sugerează o resetare recentă.</translation>
     </message>
     <message>
         <source>Adapter log</source>
@@ -1183,6 +1252,59 @@
     <message>
         <source>What the adapter supports, how fast it answers, and every command and answer, for troubleshooting.</source>
         <translation>Ce suportă adaptorul, cât de repede răspunde și fiecare comandă și răspuns, pentru depanare.</translation>
+    </message>
+    <message>
+        <source>Help, Settings</source>
+        <translation>Ajutor, Setări</translation>
+    </message>
+    <message>
+        <source>This page; language, appearance, units (metric, UK, US), and the update check (off until you turn it on).</source>
+        <translation>Această pagină; limba, aspectul, unitățile de măsură (metric, UK, SUA) și verificarea actualizărilor (oprită până o pornești).</translation>
+    </message>
+    <message>
+        <source>Recording and replaying</source>
+        <translation>Înregistrare și redare</translation>
+    </message>
+    <message>
+        <source>Press Record in the sidebar while connected. Obdaryn saves everything the car says to ~/Documents/Obdaryn/Recordings. On the connect screen, Replay a recording plays it back as if the car were there, and CSV exports its live data. Charts can show a recording, or compare two. Recordings include the VIN, so check them before sharing.</source>
+        <translation>Apasă Înregistrează în bara laterală cât timp ești conectat. Obdaryn salvează tot ce spune mașina în ~/Documents/Obdaryn/Recordings. Pe ecranul de conectare, Redă o înregistrare o redă ca și cum mașina ar fi acolo, iar CSV îi exportă datele în timp real. Graficele pot arăta o înregistrare sau pot compara două. Înregistrările conțin seria de șasiu (VIN), așa că verifică-le înainte să le trimiți cuiva.</translation>
+    </message>
+    <message>
+        <source>Keyboard shortcuts</source>
+        <translation>Scurtături de tastatură</translation>
+    </message>
+    <message>
+        <source>%1 to %2</source>
+        <extracomment>%1 and %2 are keyboard shortcuts, e.g. &quot;⌘1 to ⌘9&quot;</extracomment>
+        <translation>%1 până la %2</translation>
+    </message>
+    <message>
+        <source>Open a screen, in the order of the sidebar</source>
+        <translation>Deschide un ecran, în ordinea din bara laterală</translation>
+    </message>
+    <message>
+        <source>Scan the car again</source>
+        <translation>Scanează mașina din nou</translation>
+    </message>
+    <message>
+        <source>Save a report</source>
+        <translation>Salvează un raport</translation>
+    </message>
+    <message>
+        <source>Start or stop recording</source>
+        <translation>Pornește sau oprește înregistrarea</translation>
+    </message>
+    <message>
+        <source>Replay a recording</source>
+        <translation>Redă o înregistrare</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Setări</translation>
+    </message>
+    <message>
+        <source>The Car menu also has Scan All Modules, Read Self-Test Results and Clear Trouble Codes…, which asks for confirmation first.</source>
+        <translation>Meniul Mașină are și Scanează toate modulele, Citește rezultatele autotestelor și Șterge codurile de eroare…, care cere întâi confirmarea.</translation>
     </message>
     <message>
         <source>Can&apos;t reach the adapter</source>
@@ -1301,8 +1423,8 @@
         <translation>Seria de șasiu a mașinii, din 17 caractere.</translation>
     </message>
     <message>
-        <source>Obdaryn sends nothing online. It talks only to the adapter.</source>
-        <translation>Obdaryn nu trimite nimic pe internet. Comunică doar cu adaptorul.</translation>
+        <source>Obdaryn sends nothing about you or your car online. It talks to the adapter and, only if you turn on Check for updates in Settings, asks obdaryn.eu once a day for the newest version number.</source>
+        <translation>Obdaryn nu trimite online nimic despre tine sau mașina ta. Comunică cu adaptorul și, doar dacă pornești Caută actualizări în Setări, întreabă o dată pe zi obdaryn.eu care e cea mai nouă versiune.</translation>
     </message>
     <message>
         <source>Recordings and reports stay on this computer and include the VIN. Check them before sharing.</source>

@@ -87,10 +87,10 @@ C.ApplicationWindow {
             window.close()
     }
 
-    /// Help, scrolled to one of its sections (1 = Supported cars).
-    function showHelpSection(index) {
+    /// Help, scrolled to one of its sections, by name ("supported") or index.
+    function showHelpSection(which) {
         window.page = 11
-        Qt.callLater(() => helpPage.showSection(index))
+        Qt.callLater(() => helpPage.showSection(which))
     }
 
     // ---- The macOS menu bar ----------------------------------------------------
