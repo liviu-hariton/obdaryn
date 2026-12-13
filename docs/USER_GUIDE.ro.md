@@ -1,6 +1,6 @@
 # Ghidul utilizatorului Obdaryn
 
-Același ghid e și în aplicație, la **Ajutor** (⌘?). Pentru ce îi cere fiecare funcție mașinii și adaptorului, în detaliu, vezi [cum comunică Obdaryn cu mașina](CAR_INTERACTION.md) (în engleză).
+Cum te conectezi, ce faci în cele trei situații pentru care oamenii deschid de obicei aplicația (un martor aprins, ITP-ul care vine, o mașină la mâna a doua) și ce îți spune fiecare ecran. O versiune mai scurtă e și în aplicație, la **Ajutor** (⌘?). Pentru ce îi cere fiecare funcție mașinii și adaptorului, în detaliu, vezi [cum comunică Obdaryn cu mașina](CAR_INTERACTION.md) (în engleză).
 
 ## Instalarea și prima deschidere
 
@@ -8,31 +8,56 @@ Același ghid e și în aplicație, la **Ajutor** (⌘?). Pentru ce îi cere fie
 2. Deschide Obdaryn. Pentru că nu e încă notarizat de Apple, macOS spune că nu poate verifica aplicația de programe malițioase. Apasă **Gata**.
 3. Deschide **Configurări sistem → Confidențialitate și securitate**. La Securitate, lângă „Obdaryn a fost blocat”, apasă **Deschide oricum** și confirmă cu parola. Faci asta o singură dată; după aceea se deschide normal.
 
-## Primii pași
+## Conectarea la mașină
 
 Obdaryn citește ce raportează calculatoarele mașinii printr-un adaptor Wi-Fi compatibil ELM327, de exemplu [Vgate iCar Pro Wi-Fi](https://www.vgatemall.com/products-detail/i-14/), cel cu care e dezvoltat Obdaryn. Doar citește: nu poate modifica nimic în mașină.
 
 1. Pune adaptorul în priza OBD-II, sub bord, pe partea șoferului.
-2. Pune contactul. Motorul poate rămâne oprit; pornește-l pentru datele în timp real cu motorul în funcțiune.
-3. Conectează-te la rețeaua Wi-Fi a adaptorului (de obicei „V-LINK”, fără parolă). Cât timp e conectat, calculatorul nu are internet; e normal.
-4. Apasă **Conectează**. Prima dată, macOS îți cere să-i permiți lui Obdaryn să găsească dispozitive în rețeaua locală: permite.
-5. Închide mai întâi celelalte aplicații OBD (Car Scanner, Torque): un adaptor Wi-Fi acceptă o singură conexiune odată.
+2. Pune contactul. Motorul poate rămâne oprit; pornește-l doar când vrei date în timp real cu motorul în funcțiune.
+3. Închide celelalte aplicații OBD (Car Scanner, Torque), și pe cele de pe telefon: un adaptor Wi-Fi acceptă o singură conexiune odată.
+4. Conectează-te la rețeaua Wi-Fi a adaptorului (de obicei „V-LINK”, fără parolă). Cât timp e conectat, calculatorul nu are internet; e normal.
+5. Apasă **Conectează**. Prima dată, macOS îți cere să-i permiți lui Obdaryn să găsească dispozitive în rețeaua locală: permite.
 
 Nu ai mașina la îndemână? Încearcă **mașina demo** sau redă o înregistrare: toate ecranele merg cu amândouă.
+
+## Trei situații obișnuite
+
+### Martorul de motor e aprins
+
+1. Conectează-te cu contactul pus. **Prezentare generală** arată martorul și câte coduri sunt memorate, în așteptare sau permanente.
+2. Deschide **Coduri de eroare** și alege un cod: ce înseamnă, cauze și simptome probabile, dacă contează la ITP și un cost aproximativ al reparației.
+3. Uită-te la **Instantaneu**: starea motorului în momentul în care a fost memorat defectul (temperatură, turație, sarcină) restrânge adesea cauza.
+4. Alți martori (ABS, airbag) vin de la alte module: **Toate modulele** le citește codurile.
+5. Repară cauza înainte să ștergi ceva. Ștergerea doar stinge martorul și șterge instantaneul; vezi [ce face de fapt ștergerea codurilor](#ce-face-de-fapt-ștergerea-codurilor).
+
+### Înainte de ITP
+
+1. Deschide **Pregătire ITP**. Îți spune dacă mașina e pregătită pentru testul de emisii și ce autoteste nu s-au încheiat încă.
+2. Autotestele se resetează de fiecare dată când se șterg codurile sau se deconectează bateria. Dacă unele nu s-au încheiat, condu normal câteva zile, de obicei 50–150 km de drum mixt, și verifică din nou.
+3. **Citește rezultatele testelor** arată valorile din spatele autotestelor, fiecare lângă limita ei. Un rezultat aproape de limită indică o piesă care se uzează, înainte să se aprindă martorul.
+4. Nu șterge niciodată codurile chiar înainte de ITP: mașina pică testul de emisii până când autotestele rulează din nou.
+
+### Verificarea unei mașini la mâna a doua
+
+1. Roagă vânzătorul să te lase să te conectezi cu contactul pus, apoi apasă **Salvează raportul…** (⌘S). Raportul cuprinde tot ce a citit Obdaryn. La **Ultima ștergere a codurilor** arată distanța, ciclurile de încălzire și orele de funcționare a motorului de la ștergere și marchează o ștergere recentă (nu orice mașină raportează asta). E normal după o reparație; la o mașină de vânzare, întreabă de ce.
+2. Autotestele neîncheiate din **Pregătire ITP** spun același lucru: coduri șterse sau baterie deconectată de curând.
+3. La **Informații vehicul**, contoarele monitoarelor arată de câte ori s-a încheiat fiecare autotest de emisii. Ștergerea codurilor nu le resetează, așa că numere mici la o mașină cu mulți kilometri sugerează o resetare recentă a calculatorului motorului.
+4. Rulează și **Toate modulele**: codurile de airbag și ABS nu apar pe ecranul Coduri de eroare.
 
 ## Mașini compatibile
 
 Merge orice mașină cu priză OBD-II standard: în UE, mașinile pe benzină din 2001 și cele diesel din 2004; în SUA, toate mașinile din 1996. Pe toate, Obdaryn citește codurile de eroare, pregătirea pentru ITP, instantaneul, rezultatele autotestelor, datele în timp real și informațiile vehiculului, și șterge codurile când ceri.
 
-Pentru aceste mărci știe mai mult, din datele care vin cu aplicația:
+Pentru aceste mărci știe mai mult, din datele care vin cu aplicația. Fiecare are codurile de producător explicate, în română și engleză:
 
-| Marcă | Toate modulele | Explicații de coduri | Valori de producător |
-|---|---|---|---|
-| Ford | Lista de module a mărcii | Da, în română și engleză | |
-| Hyundai / Kia / Genesis | Lista de module a mărcii | Da, în română și engleză | Peste 50 de modele Hyundai și Kia (OBDb) |
-| Renault / Dacia | Lista de module a mărcii | Da, în română și engleză | |
-| Toyota / Lexus | Lista de module a mărcii | Da, în română și engleză | |
-| Grupul Volkswagen (VW, Audi, Škoda, SEAT, Cupra) | Lista de module a mărcii | Da, în română și engleză | |
+| Marcă | Toate modulele | Valori de producător |
+|---|---|---|
+| Ford | Lista de module a mărcii | |
+| Hyundai, Kia, Genesis | Lista de module a mărcii | Peste 50 de modele Hyundai și Kia (OBDb) |
+| Renault, Dacia, Alpine | Lista de module a mărcii | |
+| Suzuki | Adresele standard; **Caută la toate adresele** le găsește pe celelalte | |
+| Toyota, Lexus | Lista de module a mărcii | |
+| Grupul Volkswagen (VW, Audi, Škoda, SEAT, Cupra, Porsche) | Lista de module a mărcii | |
 
 Orice altă marcă primește tot ce e standard și o scanare a tuturor modulelor la adresele standard OBD-II. Adresele modulelor și valorile de producător vin din surse publice și ale comunității; cele neconfirmate încă pe o mașină reală sunt marcate ca atare. **Ajutor → Mașini compatibile** din aplicație arată numerele și modelele exacte din versiunea pe care o ai.
 
@@ -58,23 +83,37 @@ Cu contactul pus și motorul oprit, mașina își descarcă bateria. Ține astfe
 
 ## Ecranele
 
-| Ecran | La ce folosește |
-|---|---|
-| **Prezentare generală** | Martorul de motor, pregătirea pentru ITP, bateria, codurile și principalele valori în timp real, dintr-o privire. **Salvează raportul…** (⌘S) face un PDF sau o pagină web de dat unui cumpărător sau mecanic. |
-| **Coduri de eroare** | Codurile de la motor și transmisie, fiecare explicat: ce înseamnă, cauze probabile, dacă contează la ITP. |
-| **Toate modulele** | Cere codurile de la ABS, airbag, caroserie și celelalte module, folosind lista de module a mărcii mașinii. **Caută la toate adresele** găsește modulele pe care lista nu le cunoaște (cam un minut, cu contactul pus). |
-| **Pregătire ITP** | Ce autoteste s-au încheiat de la ultima ștergere a codurilor. **Citește rezultatele testelor** arată rezultatele autotestelor (Mode 06) cu limitele lor: un rezultat aproape de limită indică o piesă care se uzează. |
-| **Instantaneu** | Valorile senzorilor salvate când a fost memorat un defect. |
-| **Date în timp real** | Toate valorile raportate de mașină, cu istoricul recent. Fixează valori în Prezentare generală. La Hyundai și Kia, **Valori Hyundai** (sau **Valori Kia**) arată ce raportează modulele peste valorile standard: alege modelul, apoi **Caută valorile**. Aceste definiții vin de la comunitatea OBDb și nu sunt verificate pe mașina ta. |
-| **Grafice** | Până la șase valori în timp, câte un grafic pentru fiecare, pe o axă de timp comună, în timp real sau dintr-o înregistrare. Compară două înregistrări ca să vezi un drum înainte și după o reparație. Treci cu mouse-ul sau dă focus graficelor și folosește săgețile ca să citești toate valorile dintr-un moment. |
-| **Călătorie** | Distanța, combustibilul și consumul. La mașinile fără debitmetru, introdu capacitatea motorului. Calibrează estimarea consumului cu două alimentări și setează un preț al combustibilului ca să vezi costul. |
-| **Informații vehicul** | Seria de șasiu (VIN) și ce spune ea, versiunile software, modulele care răspund și contoarele monitoarelor: de câte ori s-a terminat fiecare autotest de emisii. Ștergerea codurilor nu le resetează, așa că numere mici la o mașină cu mulți kilometri sugerează o resetare recentă. |
-| **Jurnal adaptor** | Ce suportă adaptorul, cât de repede răspunde și fiecare comandă și răspuns, pentru depanare. |
-| **Ajutor**, **Setări** | Acest ghid; limba (română, engleză), aspectul, unitățile de măsură (metric, UK, SUA) și verificarea actualizărilor (oprită până o pornești). |
+În ordinea din bara laterală; ⌘1 până la ⌘9 le deschid pe primele nouă.
+
+- **Prezentare generală** (⌘1). Martorul de motor, pregătirea pentru ITP, bateria, codurile și principalele valori în timp real, dintr-o privire. **Salvează raportul…** (⌘S) face un PDF sau o pagină web de dat unui cumpărător sau mecanic.
+- **Coduri de eroare** (⌘2). Codurile de la motor și transmisie, fiecare explicat: ce înseamnă, cauze probabile, dacă contează la ITP.
+- **Toate modulele** (⌘3). Cere codurile de la ABS, airbag, caroserie și celelalte module, folosind lista de module a mărcii mașinii. **Caută la toate adresele** găsește modulele pe care lista nu le cunoaște (cam un minut, cu contactul pus).
+- **Pregătire ITP** (⌘4). Ce autoteste s-au încheiat de la ultima ștergere a codurilor. **Citește rezultatele testelor** arată rezultatele autotestelor (Mode 06) cu limitele lor: un rezultat aproape de limită indică o piesă care se uzează.
+- **Instantaneu** (⌘5). Valorile senzorilor salvate când a fost memorat un defect.
+- **Date în timp real** (⌘6). Toate valorile raportate de mașină, cu istoricul recent. Fixează valori în Prezentare generală. La Hyundai și Kia, **Valori Hyundai** (sau **Valori Kia**) arată ce raportează modulele peste valorile standard: alege modelul, apoi **Caută valorile**. Aceste definiții vin de la comunitatea OBDb și nu sunt verificate pe mașina ta.
+- **Grafice** (⌘7). Până la șase valori în timp, câte un grafic pentru fiecare, pe o axă de timp comună, în timp real sau dintr-o înregistrare. Compară două înregistrări ca să vezi un drum înainte și după o reparație. Treci cu mouse-ul sau dă focus graficelor și folosește săgețile ca să citești toate valorile dintr-un moment.
+- **Călătorie** (⌘8). Distanța, combustibilul și consumul. La mașinile fără debitmetru, introdu capacitatea motorului. Calibrează estimarea consumului cu două alimentări și setează un preț al combustibilului ca să vezi costul.
+- **Informații vehicul** (⌘9). Seria de șasiu (VIN) și ce spune ea, versiunile software, modulele care răspund și contoarele monitoarelor: de câte ori s-a terminat fiecare autotest de emisii. Ștergerea codurilor nu le resetează, așa că numere mici la o mașină cu mulți kilometri sugerează o resetare recentă.
+- **Jurnal adaptor**. Ce suportă adaptorul, cât de repede răspunde și fiecare comandă și răspuns, pentru depanare.
+- **Ajutor** (⌘?) și **Setări** (⌘,). Acest ghid; limba, aspectul, unitățile de măsură (metric, UK, SUA) și verificarea actualizărilor (oprită până o pornești).
 
 ### Înregistrare și redare
 
-Apasă **Înregistrează** în bara laterală cât timp ești conectat. Obdaryn salvează tot ce spune mașina în `~/Documents/Obdaryn/Recordings`. Pe ecranul de conectare, **Redă o înregistrare** o redă ca și cum mașina ar fi acolo, iar **CSV** îi exportă datele în timp real. Graficele pot arăta o înregistrare sau pot compara două. Înregistrările conțin seria de șasiu (VIN), așa că verifică-le înainte să le trimiți cuiva.
+Apasă **Înregistrează** în bara laterală cât timp ești conectat, sau ⇧⌘R. Obdaryn salvează tot ce spune mașina în `~/Documents/Obdaryn/Recordings`. Pe ecranul de conectare, **Redă o înregistrare** (⌘O) o redă ca și cum mașina ar fi acolo, iar **CSV** îi exportă datele în timp real. Graficele pot arăta o înregistrare sau pot compara două. Înregistrările conțin seria de șasiu (VIN), așa că verifică-le înainte să le trimiți cuiva.
+
+## Scurtături de tastatură
+
+| Taste | Ce fac |
+|---|---|
+| ⌘1 până la ⌘9 | Deschid un ecran, în ordinea din bara laterală |
+| ⌘R | Scanează mașina din nou |
+| ⌘S | Salvează un raport |
+| ⇧⌘R | Pornește sau oprește înregistrarea |
+| ⌘O | Redă o înregistrare |
+| ⌘, | Setări |
+| ⌘? | Ajutor |
+
+Meniul **Mașină** are și **Scanează toate modulele**, **Citește rezultatele autotestelor** și **Șterge codurile de eroare…**, care cere întâi confirmarea.
 
 ## Când ceva nu merge
 
