@@ -11,7 +11,7 @@
 # the opening line (version and macOS), the first-launch note and the checksum
 # around it. Without that file the release gets no changelog (it asks first).
 #
-# Usage: tools/publish-release.sh            (after tools/make-release.sh)
+# Usage: tools/publish-release.sh            (after tools/make-release.sh --notarize)
 #        tools/publish-release.sh --dry-run  (prints the release notes, publishes nothing)
 # Then deploy the site, so it names the new version: tools/deploy-site.sh
 set -euo pipefail
@@ -25,7 +25,7 @@ DRY_RUN=0
 [[ "${1:-}" == "--dry-run" ]] && DRY_RUN=1
 
 command -v gh >/dev/null || { echo "Install the GitHub CLI: brew install gh && gh auth login" >&2; exit 1; }
-[[ -f "$DMG" ]] || { echo "No $DMG: run tools/make-release.sh first." >&2; exit 1; }
+[[ -f "$DMG" ]] || { echo "No $DMG: run tools/make-release.sh --notarize first." >&2; exit 1; }
 if (( ! DRY_RUN )); then
   [[ -z "$(git -C "$DIR" status --porcelain --untracked-files=no)" ]] || { echo "Commit your changes first." >&2; exit 1; }
   # The notes are part of the tagged commit, so they must be committed too.
@@ -37,7 +37,13 @@ fi
 
 SHA="$(shasum -a 256 "$DMG" | cut -d' ' -f1)"
 INTRO="Obdaryn $VERSION for macOS 14.4 (Sonoma) or later, on Apple Silicon and Intel."
-FOOTER="The app isn't notarized yet: the first time, open it, then go to System Settings → Privacy & Security and click Open Anyway. Details: https://obdaryn.eu/download/
+# A stapled ticket is the proof that Apple notarized the disk image.
+if xcrun stapler validate -q "$DMG" >/dev/null 2>&1; then
+  FIRST_OPEN="The app is signed with a Developer ID and notarized by Apple."
+else
+  FIRST_OPEN="The app isn't notarized: the first time, open it, then go to System Settings → Privacy & Security and click Open Anyway."
+fi
+FOOTER="$FIRST_OPEN
 
 SHA-256 of Obdaryn-$VERSION.dmg:
 \`$SHA\`"
@@ -64,6 +70,7 @@ if [[ ! -f "$CHANGES_FILE" ]]; then
   [[ "$answer" == "y" || "$answer" == "Y" ]] || { echo "Cancelled. Write docs/releases/$VERSION.md, commit it, and run again."; exit 0; }
 fi
 
+echo "$FIRST_OPEN"
 echo "Publishing $TAG with $(basename "$DMG") (sha256 $SHA)"
 read -r -p "Continue? [y/N] " answer
 [[ "$answer" == "y" || "$answer" == "Y" ]] || { echo "Cancelled."; exit 0; }

@@ -5,8 +5,7 @@ Cum te conectezi, ce faci în cele trei situații pentru care oamenii deschid de
 ## Instalarea și prima deschidere
 
 1. Descarcă programul de instalare de pe [obdaryn.eu](https://obdaryn.eu/ro/descarca/), deschide-l și trage **Obdaryn** în **Aplicații**. Merge pe macOS 14.4 sau mai nou, pe Apple Silicon și Intel.
-2. Deschide Obdaryn. Pentru că nu e încă notarizat de Apple, macOS spune că nu poate verifica aplicația de programe malițioase. Apasă **Gata**.
-3. Deschide **Configurări sistem → Confidențialitate și securitate**. La Securitate, lângă „Obdaryn a fost blocat”, apasă **Deschide oricum** și confirmă cu parola. Faci asta o singură dată; după aceea se deschide normal.
+2. Deschide Obdaryn. Prima dată, macOS îți spune că aplicația a fost descărcată de pe internet. Apasă **Deschide**.
 
 ## Conectarea la mașină
 

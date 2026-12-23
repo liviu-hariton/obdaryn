@@ -93,7 +93,7 @@ Version 0.4, in active development. Tested on a real car: a 2015 Hyundai Elantra
 
 1. Download the installer from **[obdaryn.eu](https://obdaryn.eu/download/)** or the [GitHub releases](https://github.com/liviu-hariton/obdaryn/releases).
 2. Open it and drag **Obdaryn** to **Applications**.
-3. The app isn't notarized, so macOS blocks it the first time. Open it, click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
+3. Open Obdaryn. The app is notarized by Apple; the first time, macOS says it was downloaded from the internet. Click **Open**.
 
 It runs on macOS 14.4 (Sonoma) or later, on Apple Silicon and Intel, from one installer.
 

@@ -1,9 +1,8 @@
 # Making an installable Obdaryn (macOS)
 
-Everything happens on your Mac. Nothing is uploaded and no paid service is involved.
-
 ```bash
-tools/make-release.sh
+tools/make-release.sh              # ad-hoc signature, for your own Macs: nothing is uploaded, no paid account
+tools/make-release.sh --notarize   # Developer ID signature, notarized by Apple: for publishing (setup below)
 ```
 
 It builds with **the official Qt binaries**, not Homebrew's: Homebrew builds Qt and its libraries for the newest macOS only, so an installer made with them opens only on that version. Install the official Qt once, into `~/Qt` (the script looks for `~/Qt/6.12.0/macos`; set `QT=...` to use another folder). [aqtinstall](https://github.com/miurahr/aqtinstall) downloads it without a Qt account:
@@ -20,10 +19,10 @@ The script:
 1. builds a Release configuration in `build-release/` (configured fresh each time) for macOS 14.4 and later, as one universal binary for Apple Silicon and Intel, and runs the unit tests;
 2. copies `Obdaryn.app` to `dist/` and makes it self-contained with `macdeployqt` (the Qt frameworks and plugins go inside the app);
 3. removes the build's Qt library path, so a missing library can't hide behind the Qt installed on this Mac;
-4. leaves out the Qt modules the app never loads (about 48 MB: the other Qt Quick Controls styles, SQL and LocalStorage, Particles, VectorImage, the design helpers, the network-status and SVG icon plugins, and the TLS backends other than macOS's own, which the update check uses). The list is explicit in the script and came from tracing the packaged app through every screen and both report formats with `DYLD_PRINT_LIBRARIES=1`. Two checks follow: every Qt library a remaining binary links to must still be there, and every screen must open from the packaged app (their windows flash up for a moment);
+4. leaves out the Qt modules the app never loads (about 48 MB: the other Qt Quick Controls styles, SQL and LocalStorage, Particles, VectorImage, the design helpers, the network-status and SVG icon plugins, and the TLS backends other than macOS's own, which the update check uses). The list is explicit in the script and came from tracing the packaged app through every screen and both report formats with `DYLD_PRINT_LIBRARIES=1`. Two checks follow: every Qt library a remaining binary links to must still be there, and, once the app is signed, every screen must open from it (their windows flash up for a moment);
 5. checks that every binary in the app runs on macOS 14.4, and stops if one needs a newer macOS;
-6. signs the app ad hoc (`codesign --sign -`), which Apple Silicon requires before an app may run;
-7. makes `dist/Obdaryn-<version>.dmg` with the app and an Applications shortcut.
+6. signs the plugins, the Qt frameworks and then the app: ad hoc (`codesign --sign -`), which Apple Silicon requires before an app may run, or with the Developer ID when `--notarize` is given;
+7. makes `dist/Obdaryn-<version>.dmg` with the app and an Applications shortcut (installers of other versions stay in `dist/`).
 
 `macdeployqt` prints "Cannot resolve rpath" for some QML plugins (3D, virtual keyboard, PDF, timeline) and "no file at" for the Mimer, ODBC and PostgreSQL client libraries. Obdaryn never loads any of them, so those messages are expected.
 
@@ -32,7 +31,7 @@ The installer is about 58 MB. The website states the size (`fileLine` and the do
 ## Installing and the first launch
 
 1. Open the `.dmg` and drag **Obdaryn** to **Applications**.
-2. The app is signed ad hoc but not notarized, so macOS refuses it the first time. Open it, click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway** next to "Obdaryn was blocked". After that it opens normally. (Right-click → Open no longer bypasses this on macOS 15 and later.)
+2. Open it. A notarized copy (every release since 0.4.23) only asks you to confirm once that it was downloaded from the internet. An ad-hoc copy (0.4.22 and earlier, or `tools/make-release.sh` without `--notarize`) that was downloaded or came from another Mac is refused the first time: click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway** next to "Obdaryn was blocked". After that it opens normally. (Right-click → Open no longer bypasses this on macOS 15 and later.)
 3. The first time you connect to the adapter, macOS asks whether Obdaryn may find devices on the local network. Allow it.
 
 ## Which macOS versions it runs on
@@ -43,8 +42,8 @@ The Intel half has been run under Rosetta on an Apple Silicon Mac, not yet on an
 
 ## Publishing a release and the website
 
-1. `tools/make-release.sh` builds `dist/Obdaryn-<version>.dmg`.
-2. Write what changed in `docs/releases/<version>.md` and commit it: Markdown, starting with what's new and what's fixed, in plain words for car owners (see `docs/releases/0.4.19.md`). The publish script adds the opening line, the first-launch note and the checksum around it. `tools/publish-release.sh --dry-run` prints the finished notes without publishing anything.
+1. `tools/make-release.sh --notarize` builds `dist/Obdaryn-<version>.dmg`. Releases are always notarized: the website, the README and the user guide say so.
+2. Write what changed in `docs/releases/<version>.md` and commit it: Markdown, starting with what's new and what's fixed, in plain words for car owners (see `docs/releases/0.4.19.md`). The publish script adds the opening line, whether the installer is notarized, and the checksum around it. `tools/publish-release.sh --dry-run` prints the finished notes without publishing anything.
 3. `tools/publish-release.sh` tags the commit `v<version>` and creates the GitHub release with the `.dmg`, the notes and its SHA-256. Without a notes file it asks before publishing a release with no changelog. It needs the GitHub CLI, signed in once (`brew install gh`, `gh auth login`).
 4. `tools/deploy-site.sh` rebuilds the website so its download button names the new version, and copies it to obdaryn.eu. See [the website section](#the-website).
 
@@ -79,6 +78,26 @@ The site at https://obdaryn.eu lives in `site/` (Astro, static, English at `/` a
   iconutil -c icns src/app/macos/Obdaryn.iconset -o src/app/macos/Obdaryn.icns
   ```
 
-## Signing for other people
+## Developer ID signing and notarization
 
-Anyone can build and run their own copy as above. To hand out a `.dmg` that opens without warnings, the app must be signed with an Apple Developer ID and notarized by Apple (`macdeployqt -sign-for-notarization`, then `xcrun notarytool`). That needs a paid Apple Developer account, which this project doesn't use.
+`tools/make-release.sh --notarize` signs with a Developer ID certificate and has Apple notarize the result, so the app opens on other Macs without the Open Anyway step. This is for distribution outside the App Store: no App Store listing, no App Review, no sandbox. Notarization is an automated malware scan. It needs a paid Apple Developer account; without one, anyone can still build and run their own copy as above.
+
+One-time setup:
+
+1. **Certificate.** In Xcode → Settings → Accounts, select the team, then Manage Certificates → + → Developer ID Application. Only the team's Account Holder can create it. The certificate carries the team's legal name, which anyone can read in the app's signature. Back it up with its private key as a password-protected `.p12`, outside the repository.
+2. **Notary credentials.** Make an app-specific password at account.apple.com for an Apple Account in the team, then store it in the keychain. The command asks for the password, so it stays out of the shell history:
+
+   ```bash
+   xcrun notarytool store-credentials obdaryn --apple-id <apple-id> --team-id <team-id>
+   ```
+
+   The credentials belong to the team, not to one app: a profile already stored for another app works too, with `OBDARYN_NOTARY_PROFILE=<name>`.
+
+What `--notarize` adds:
+
+1. Before the build, it checks that the certificate and the credentials work.
+2. It signs every plugin and Qt framework, then the app, with the certificate, Apple's secure timestamp and the hardened runtime. The hardened runtime loads only libraries signed by the same team, which is why Qt's are signed again. There are no entitlements: without the one for JIT, QML runs in Qt's interpreter, and every screen opens on both architectures.
+3. It notarizes the app and staples the ticket to it, then makes the `.dmg` from the stapled app.
+4. It signs, notarizes and staples the `.dmg`. Gatekeeper (`spctl`) must accept both.
+
+If Apple rejects a file, the script prints Apple's log and stops. `OBDARYN_SIGN_IDENTITY` chooses between several certificates.

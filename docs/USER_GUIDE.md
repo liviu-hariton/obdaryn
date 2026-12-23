@@ -5,8 +5,7 @@ How to connect, what to do in the three situations people usually open Obdaryn f
 ## Install and open it the first time
 
 1. Download the installer from [obdaryn.eu](https://obdaryn.eu/download/), open it and drag **Obdaryn** to **Applications**. It runs on macOS 14.4 or later, on Apple Silicon and Intel.
-2. Open Obdaryn. Because it isn't notarized by Apple yet, macOS says it can't check the app for malicious software. Click **Done**.
-3. Open **System Settings → Privacy & Security**. Under Security, next to "Obdaryn was blocked", click **Open Anyway** and confirm with your password. You do this once; after that it opens normally.
+2. Open Obdaryn. The first time, macOS says it was downloaded from the internet. Click **Open**.
 
 ## Connect to the car
 

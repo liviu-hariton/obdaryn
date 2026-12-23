@@ -3,8 +3,7 @@
 //
 // "Your download has started": every Download button on a computer lands here.
 // The page starts the installer download from GitHub and, while it runs, shows
-// the one step macOS asks for the first time (the app isn't notarized yet), so
-// the warning doesn't come as a surprise. It isn't meant for search results.
+// how to open it the first time. It isn't meant for search results.
 import Base from "../layouts/Base.astro";
 import { dmgUrl, version } from "../data/site";
 import { routes, t, type Lang } from "../i18n/ui";
